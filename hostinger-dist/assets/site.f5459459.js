@@ -32,7 +32,7 @@
       mart: { word: 'supermart', label: 'Supermart', url: 'https://supermart-oneview-demo.vercel.app', stages: ['Ordered', 'Received', 'On shelf', 'Sold out'], kpi: ['Vendor orders', 'To receive', 'Udhaar to collect'], money: '₹14,690',
         cards: [['Atta 10 kg, 40 bags', 0], ['Cooking oil 1 L, 10 cases', 0], ['Biscuits, 25 boxes', 1], ['Tea 500 g, 60 packs', 2]],
         msg: ['Goods received, vendor balance updated', 'Barcode labels printed, stock is live', 'Fast seller, reorder suggested'] },
-      venue: { word: 'venue', label: 'Venue', url: 'https://green-heritage-oneview-demo.vercel.app', stages: ['Enquiry', 'Visit', 'Quoted', 'Booked'], kpi: ['Open enquiries', 'Visits this week', 'Advance due'], money: '₹3.5L',
+      venue: { word: 'venue', label: 'Venue', url: 'https://virtelon-venue-os.vercel.app', stages: ['Enquiry', 'Visit', 'Quoted', 'Booked'], kpi: ['Open enquiries', 'Visits this week', 'Advance due'], money: '₹3.5L',
         cards: [['Wedding, 14 Feb, 600 guests', 0], ['Reception, 2 Mar, lawn', 0], ['Engagement, 21 Jan, hall', 1], ['Tilak, 9 Feb, 250 guests', 2]],
         msg: ['Visit fixed, reminder set', 'Quotation sent on WhatsApp', 'Date blocked, advance receipt made'] },
       imp: { word: 'import business', label: 'Importer', url: 'https://infrared-oneview-demo.vercel.app', stages: ['PO sent', 'At sea', 'In godown', 'Delivered'], kpi: ['Open shipments', 'Arriving', 'Dealer dues'], money: '₹18.4L',

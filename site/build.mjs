@@ -25,7 +25,7 @@ const CSS = asset('site.css', 'css'); const JS = asset('site.js', 'js');
 /* ---------- shared data ---------- */
 const NAV = [['/products', 'OneView'], ['/industries', 'Live demos'], ['/work', 'Work'], ['/solutions', 'Services'], ['/company', 'About'], ['/tools', 'Free tools']];
 const DEMOS = [
-  { id: 'uniform', n: '01', name: 'Uniform factory', tag: 'Garments and school uniforms', url: 'https://essay-oneview-sample.vercel.app', img: null,
+  { id: 'uniform', n: '01', name: 'Uniform factory', tag: 'Garments and school uniforms', url: 'https://essay-oneview-sample.vercel.app', img: 'uniform',
     short: 'Size wise quotation with PDF, sales order, production stages, dispatch.',
     pain: 'Orders come on WhatsApp, sizes sit in Excel, and nobody knows which order is at which stage.',
     get: ['Quotation with size wise rates, sent as PDF from the phone', 'One order sheet for every school, house and size', 'Cutting, printing, stitching and packing tracked stage by stage', 'Dispatch and pending payment for every customer'] },
@@ -49,7 +49,7 @@ const DEMOS = [
     short: 'Enquiry, quotation, production, quality check, dispatch, bills.',
     pain: 'Sales, production, store and accounts each keep their own sheet, so the owner calls four people for one answer.',
     get: ['Enquiries, quotations and orders for the sales team', 'Production stages, packing and quality check', 'Raw material and purchase for the store', 'Dispatch with transport details, bills and payments'] },
-  { id: 'venue', n: '07', name: 'Wedding venue', tag: 'Banquets, hotels and resorts', url: 'https://green-heritage-oneview-demo.vercel.app', img: null,
+  { id: 'venue', n: '07', name: 'Wedding venue', tag: 'Banquets, hotels and resorts', url: 'https://virtelon-venue-os.vercel.app', img: 'venue',
     short: 'Enquiry, date availability, visit, quotation, booking, payment.',
     pain: 'Two people promise the same date to two families, and advance payments are tracked in a notebook.',
     get: ['Every enquiry with date, guests and budget', 'Date and shift availability at a glance', 'Site visits, quotations and follow ups', 'Bookings, advance receipts and pending payments'] }
