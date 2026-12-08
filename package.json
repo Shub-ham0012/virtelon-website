@@ -4,8 +4,9 @@
   "private": true,
   "description": "Virtelon Private Limited — marketing website. Static pages pre-rendered for Hostinger.",
   "scripts": {
-    "build": "node scripts/build-hostinger.mjs",
-    "preview": "node scripts/build-hostinger.mjs && node scripts/serve-dist.mjs hostinger-dist 4310",
+    "build": "node site/build.mjs",
+    "build:legacy": "node scripts/build-hostinger.mjs",
+    "preview": "node site/build.mjs && node scripts/serve-dist.mjs hostinger-dist 4310",
     "seo:audit": "node scripts/seo-audit.mjs"
   },
   "dependencies": {

@@ -4,7 +4,7 @@
 import { spawn, execFileSync } from 'node:child_process'; import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const ORIGIN = 'https://virtelon.com'; const PORT = 4310; const BASE = `http://127.0.0.1:${PORT}`;
-execFileSync('node', ['scripts/build-hostinger.mjs'], { stdio: 'inherit' });
+execFileSync('node', ['site/build.mjs'], { stdio: 'inherit' });
 const srv = spawn('node', ['scripts/serve-dist.mjs', 'hostinger-dist', String(PORT)], { stdio: 'ignore' });
 await new Promise(r => setTimeout(r, 600));
 const fails = []; const warn = []; const F = (u, m) => fails.push(`${u}: ${m}`);
