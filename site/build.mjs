@@ -23,7 +23,7 @@ const asset = (file, ext) => {
 const CSS = asset('site.css', 'css'); const JS = asset('site.js', 'js');
 
 /* ---------- shared data ---------- */
-const NAV = [['/products', 'OneView'], ['/industries', 'Live demos'], ['/work', 'Work'], ['/solutions', 'Services'], ['/company', 'About'], ['/tools', 'Free tools']];
+const NAV = [['/solutions', 'Services'], ['/work', 'Work'], ['/products', 'OneView'], ['/industries', 'Live demos'], ['/company', 'About'], ['/tools', 'Free tools']];
 const DEMOS = [
   { id: 'uniform', n: '01', name: 'Uniform factory', tag: 'Garments and school uniforms', url: 'https://essay-oneview-sample.vercel.app', img: 'uniform',
     short: 'Size wise quotation with PDF, sales order, production stages, dispatch.',
@@ -73,12 +73,12 @@ const LOG = [
   ['04 Dec', '142 feature release plan put on one page', 'The full nine release roadmap.'], ['28 Nov', 'Nine release software project signed', 'OneView\'s largest build so far.']
 ];
 const FAQ = [
-  ['What exactly does Virtelon make?', 'We make software for your business. It is called OneView. Your enquiries, orders, production, stock, dispatch and payments sit in one app that opens on your phone, tablet and computer. We also make websites and run digital marketing.'],
-  ['Is it ready made or made for me?', 'Made for you. We start from a working base for your industry, then change it to match how your business already runs. You can open that base today on the live demos page.'],
-  ['How do you charge?', 'A one time price for the software. There is no per user fee, so you can add your whole team. Message us on WhatsApp with your business type and we will share a clear quote.'],
+  ['What exactly does Virtelon make?', 'Four things for business owners. Software that runs your business from one app (we call it OneView), websites, ads and marketing, and reels and content. Most owners start with one and add the rest later.'],
+  ['Is the software ready made or made for me?', 'Made for you. We start from a working base for your industry, then change it to match how your business already runs. You can open that base today on the live demos page.'],
+  ['How do you charge?', 'Software is a one time price with no per user fee, so you can add your whole team. Marketing and content are a simple monthly plan. Message us on WhatsApp with your business type and we will share a clear quote.'],
   ['Who owns the software and the data?', 'You do. The code and the database stay in your own account. If you ever stop working with us, everything stays with you.'],
   ['Will it work with Tally or Busy?', 'Yes, by export. OneView gives you files that your accountant can bring into Tally or Busy. We tell you clearly what is possible before you pay.'],
-  ['How long does it take?', 'We build in releases. The first release usually reaches your team in a few weeks, and you start using it while we build the next one.'],
+  ['How long does software take?', 'We build in parts. The first part usually reaches your team in a few weeks, and you start using it while we build the next one.'],
   ['Can my staff use it in Hindi?', 'Yes. Staff screens can be in Hindi, and each person sees only what their role needs.']
 ];
 
@@ -115,7 +115,7 @@ ${noindex ? '' : `<link rel="canonical" href="${url}">`}
 <meta property="og:image" content="${ORIGIN}/assets/social-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Virtelon. Run your business from one screen.">
+<meta property="og:image:alt" content="Virtelon. More customers. Less chaos.">
 <meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(p.title)}">
@@ -144,14 +144,14 @@ ${p.body}
 </main>
 <footer class="site"><div class="wrap">
   <div class="fgrid">
-    <div><b>Virtelon</b>We make software that runs your business from one screen. Also websites and digital marketing. Built in India.</div>
-    <div><b>Explore</b><a href="/products">OneView</a><a href="/industries">Live demos</a><a href="/work">Work</a><a href="/solutions">Services</a></div>
+    <div><b>Virtelon</b>Growth partner for Indian businesses. Software, websites, ads and content from one team. Built in India.</div>
+    <div><b>Explore</b><a href="/solutions">Services</a><a href="/work">Work</a><a href="/products">OneView</a><a href="/industries">Live demos</a></div>
     <div><b>Company</b><a href="/company">About</a><a href="/tools">Free tools</a><a href="/whatsapp-tool">WhatsApp link maker</a><a href="/roi-calculator">Missed lead calculator</a></div>
     <div><b>Contact</b><a href="${WA_MAIN}">WhatsApp +91 92202 45244</a><a href="mailto:contact@virtelon.com">contact@virtelon.com</a><a href="https://www.instagram.com/virtelon.pvt.ltd/" rel="noopener">Instagram</a><a href="/start">Start a project</a></div>
   </div>
   <div class="legal">© 2026 Virtelon Private Limited · CIN U63122BR2025PTC073368</div>
 </div></footer>
-<div class="dock"><a class="pill o" href="/industries">Live demos</a><a class="pill wa" href="${WA_MAIN}">WhatsApp</a></div>
+<div class="dock"><a class="pill o" href="/work">Our work</a><a class="pill wa" href="${WA_MAIN}">WhatsApp</a></div>
 <script src="${JS}" defer></script>
 </body>
 </html>
@@ -166,7 +166,7 @@ const demoCard = (d) => `<a class="demo rv" href="${d.url}" target="_blank" rel=
 const form = (id, tall) => `<form class="form${tall ? ' tall' : ''}" data-lead data-ok="${id}-ok" novalidate>
   <input name="name" placeholder="Your name" autocomplete="name" aria-label="Your name" required>
   <input name="phone" placeholder="WhatsApp number" inputmode="tel" autocomplete="tel" aria-label="WhatsApp number" required>
-  <select name="business" aria-label="Business type"><option>Manufacturing</option><option>Trading or distribution</option><option>Retail or supermart</option><option>Venue, hotel or restaurant</option><option>Clinic or healthcare</option><option>Website or marketing</option><option>Other</option></select>
+  <select name="business" aria-label="Business type"><option>Manufacturing</option><option>Trading or distribution</option><option>Retail or supermart</option><option>Venue, hotel or restaurant</option><option>Clinic or healthcare</option><option>I need a website</option><option>I need marketing or ads</option><option>Other</option></select>
   ${tall ? '<textarea name="message" placeholder="What do you need? (optional)" aria-label="What do you need"></textarea>' : ''}
   <input class="hp" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
   <button class="pill g big" type="submit">Send →</button>
@@ -204,22 +204,58 @@ const steps = `<div class="steps">
 /* ---------- pages ---------- */
 const pages = [];
 
+const SERVICES = [
+  ['01', 'Software', 'One app for your orders, stock, staff and payments. Made for your business. We call it OneView.', '15+ working apps you can open today', '/solutions#software'],
+  ['02', 'Websites', 'Fast, good looking websites that send every enquiry straight to your WhatsApp.', 'You are on one right now', '/solutions#websites'],
+  ['03', 'Ads and marketing', 'Meta ads, Google profile and monthly marketing that bring enquiries, not just likes.', 'Enquiries land on your WhatsApp', '/solutions#marketing'],
+  ['04', 'Reels and content', 'We come to your place, shoot, edit and post. You just show up.', 'We post our own series every week', '/solutions#content'],
+  ['05', 'Free audit', 'Send us your Instagram page. Get a PDF of what to fix first. No charge.', 'Free, on WhatsApp', wa('Hi Virtelon, I want a free social media audit of my business')]
+];
+const svcRows = `<div class="svcs">${SERVICES.map(([n, t, p, proof, h]) => `<a class="svc rv" href="${h}"><span class="mono n">${n}</span><h3>${t}</h3><p>${p}</p><span class="mono proof">${proof}</span><i aria-hidden="true">→</i></a>`).join('')}</div>`;
+const homeBento = `<div class="bento">
+  <div class="b hot w3 rv"><span class="huge">1</span><div><h3>team for everything.</h3><p>Your software, website, ads and content talk to each other, because the same people make them.</p></div></div>
+  <div class="b w3 rv"><span class="mono gold">You own it</span><div><h3>Your software. Your data.</h3><p>It stays in your own account. If you leave us, it stays with you.</p></div></div>
+  <div class="b rv"><span class="mono gold">WhatsApp first</span><div><h3>Enquiries on your phone</h3><p>Every ad, website button and form ends on your WhatsApp.</p></div></div>
+  <div class="b rv"><span class="mono gold">In writing</span><div><h3>No surprises</h3><p>What you get and what you pay are written down before we start.</p></div></div>
+  <div class="b rv"><span class="mono gold">Honest</span><div><h3>We say what won't work</h3><p>If you don't need something, we tell you and save you the money.</p></div></div>
+</div>`;
+
 pages.push({ path: '/', file: 'index.html', crumb: 'Home',
   title: 'Custom Software, CRM & AI Automation Company | Virtelon',
   desc: 'Virtelon builds custom CRM, ERP dashboards, AI automation and business software for growing companies—replacing scattered Excel and WhatsApp workflows.',
   graph: [faqLd(FAQ)],
   body: `<div class="hero"><div class="wrap">
-  <div class="top mono"><span>We make software for your business</span><span>India · since 2025</span><span class="gold">7 live demos ↓</span></div>
-  <h1>Run your <span class="sw" id="sw">factory</span><br>from one screen.</h1>
+  <div class="top mono"><span>Growth partner for Indian businesses</span><span>Software · Websites · Ads · Content</span><span class="gold">Since 2025</span></div>
+  <h1>More customers.<br><em>Less chaos.</em></h1>
   <div class="sub">
-    <p>Orders, stock, staff work and payments. <b>All in one app on your phone.</b> We build it around how your business already works. It is called OneView.</p>
-    <div class="cta"><a class="pill g big" href="#play">Try it right here ↓</a><a class="pill o big" href="/industries">See 7 live demos</a></div>
+    <p>We bring you customers with ads, reels and websites. Then we build the software that handles them. <b>One team for all of it.</b></p>
+    <div class="cta"><a class="pill g big" href="#services">See what we do ↓</a><a class="pill o big" href="/work">See real work</a></div>
   </div>
 </div></div>
 
+<div class="mq" aria-hidden="true"><div>${'<span>Software</span><em>✳</em><span>Websites</span><em>✳</em><span>Meta ads</span><em>✳</em><span>Reels</span><em>✳</em><span>Google profile</span><em>✳</em><span>WhatsApp automation</span><em>✳</em><span>Free audits</span><em>✳</em>'.repeat(2)}</div></div>
+
+<section id="services"><div class="wrap">
+  ${kick('01 · What we do', 'Pick one or take all')}
+  <h2 class="xl">Everything your business needs <em>to grow.</em></h2>
+  ${svcRows}
+</div></section>
+
+<section class="out" id="proof"><div class="wrap">
+  ${kick('02 · Real work', 'No fake numbers')}
+  <h2 class="xl">Real businesses. <em>Real work.</em></h2>
+  <p class="lead">We do not invent results or client names. Here is what we are actually doing right now.</p>
+  <div class="cases">
+    <a class="case rv" href="/work"><span class="mono">Software · Uniform maker, Delhi NCR</span><b>142</b><h3>features, agreed in writing, delivered in 9 parts.</h3><p>Their team moved off Excel and uses the first part every day.</p><i>Read the story →</i></a>
+    <a class="case rv" href="/work#venue"><span class="mono">Software + marketing · Wedding venue, Bihar</span><b>3</b><h3>jobs for one venue: bookings, billing and marketing.</h3><p>Reels shot at the venue bring enquiries. The software makes sure no date is promised twice.</p><i>See how →</i></a>
+    <a class="case rv" href="https://www.instagram.com/virtelon.pvt.ltd/" target="_blank" rel="noopener"><span class="mono">Content · Our own series</span><b>14</b><h3>episodes of "Building Virtelon from scratch".</h3><p>We make content for ourselves first. What works there, we use for you.</p><i>Watch on Instagram ↗</i></a>
+  </div>
+</div></section>
+
 <div class="play" id="play"><div class="wrap">
+  ${kick('03 · Our own product', 'OneView')}
   <div class="play-head">
-    <div><h2>Don't read about it. <span class="gold">Use it.</span></h2><p>Pick a business. Tap "Next" on a card. This is how OneView feels.</p></div>
+    <div><h2>Meet OneView. Run your <span class="sw gold" id="sw">factory</span> from one screen.</h2><p>Don't read about it. Pick a business and tap "Next" on a card.</p></div>
     <div class="chips" id="chips" role="group" aria-label="Choose a business"></div>
   </div>
   <div class="app">
@@ -228,67 +264,47 @@ pages.push({ path: '/', file: 'index.html', crumb: 'Home',
     <div class="board" id="board"></div>
     <div class="app-foot"><span class="toast mono" id="toast" aria-live="polite">Tap "Next" on any card to move it forward</span><a class="pill o" id="full" href="/industries" target="_blank" rel="noopener">Open the full demo ↗</a></div>
   </div>
+  <div class="cta" style="margin-top:22px"><a class="pill g big" href="/industries">See all 7 live demos</a><a class="pill o big" href="/products">What is OneView?</a></div>
 </div></div>
 
-<div class="mq" aria-hidden="true"><div>${'<span>Garments</span><em>✳</em><span>Rice mills</span><em>✳</em><span>Supermarts</span><em>✳</em><span>Banquets</span><em>✳</em><span>Importers</span><em>✳</em><span>Tape and packaging</span><em>✳</em><span>Medical products</span><em>✳</em><span>Clinics</span><em>✳</em><span>Restaurants</span><em>✳</em>'.repeat(2)}</div></div>
-
-<section><div class="wrap">
-  ${kick('01 · What we do', 'Three things')}
-  <h2 class="xl">We do three things. <em>All for business owners.</em></h2>
-  <div class="three">
-    <a class="b hot rv" href="/products"><span class="mono">Main work</span><div><h3>Business software</h3><p>OneView. One app for orders, production, stock, dispatch and payments. Made for your business.</p></div></a>
-    <a class="b rv" href="/solutions#websites"><span class="mono gold">Also</span><div><h3>Websites</h3><p>Fast, good looking websites that send enquiries straight to your WhatsApp.</p></div></a>
-    <a class="b rv" href="/solutions#marketing"><span class="mono gold">Also</span><div><h3>Digital marketing</h3><p>Reels, posts, Meta ads and Google profile, so new customers find you.</p></div></a>
+<section id="marketing"><div class="wrap">
+  ${kick('04 · Marketing and content', 'Shot at your place')}
+  <h2 class="xl">We don't sell likes. <em>We bring enquiries.</em></h2>
+  <p class="lead">Most of our own clients found us through our ads and reels. We run the same playbook for you, and every enquiry lands on your WhatsApp.</p>
+  <div class="bento">
+    <div class="b w3 rv"><span class="mono gold">Reels and posts</span><div><h3>We shoot. You show up.</h3><p>Our team comes to your shop, factory or venue, shoots, edits and posts every month.</p></div></div>
+    <div class="b w3 rv"><span class="mono gold">Meta ads</span><div><h3>Ads that open WhatsApp</h3><p>People tap the ad and start a chat with you. No long forms, no lost leads.</p></div></div>
+    <div class="b w3 rv"><span class="mono gold">Google</span><div><h3>Found in your city</h3><p>Google Business Profile and a fast website, so people searching nearby find you first.</p></div></div>
+    <a class="b hot w3 rv" href="${wa('Hi Virtelon, I want a free social media audit of my business')}"><span class="mono">Free</span><div><h3>Get your page audited →</h3><p>Send your Instagram or Facebook page. We send back a PDF: what works, what doesn't, what to fix first.</p></div></a>
   </div>
 </div></section>
 
-<section id="demos" style="padding-top:0"><div class="wrap">
-  ${kick('02 · Live demos', '7 working apps')}
-  <h2 class="xl">Others show screenshots. <em>We hand you the app.</em></h2>
-  <p class="lead">Each one is a real, working app with sample data. Open it on your phone, use it for five minutes, then tell us what your business does differently.</p>
-  <div class="demos">${DEMOS.map(demoCard).join('')}
-    <a class="demo rv" href="${wa('Hi Virtelon, my business type is not on your site. Can you make a demo for me?')}"><div class="shot type"><span>Yours?</span></div><div class="txt"><span class="n mono">08 · Not listed</span><h3>Your business</h3><p>Tell us what you do. We send a preview made for your business on WhatsApp.</p><div class="go">Ask on WhatsApp →<span>free</span></div></div></a>
-  </div>
-</div></section>
-
-<section class="out" id="proof"><div class="wrap">
-  ${kick('03 · Real work', 'Delhi NCR · school uniforms and sportswear')}
-  <h2 class="xl">How a uniform maker moved off Excel, <em>one step at a time.</em></h2>
-  <p class="lead">Earlier developers had let them down. So we wrote everything down first, split the work into parts, and delivered the first part fast. <b>Their team now uses it every day.</b></p>
-  <div class="nums">
-    <div class="num rv"><b>142</b><span>features agreed in writing before we wrote any code</span></div>
-    <div class="num rv"><b>9</b><span>parts, so the business gets something useful every few weeks</span></div>
-    <div class="num rv"><b>1st</b><span>part is live and in daily use by the client's team since December 2026</span></div>
-  </div>
-  <div class="cta" style="margin-top:30px"><a class="pill g big" href="/work">Read the full story →</a><a class="pill o big" href="/assets/Virtelon-OneView-R1-R9-Plan.pdf" target="_blank" rel="noopener">See the 142 feature plan (PDF)</a></div>
-</div></section>
+<div class="man"><div class="wrap"><p><s>Likes without leads.</s> <s>Per user fees.</s> <s>Agencies that vanish.</s> <em>None of that here.</em></p></div></div>
 
 <section><div class="wrap">
-  ${kick('04 · Why owners choose us', 'Simple promises')}
-  <h2 class="xl">Made like a product. <em>Fitted to you.</em></h2>
-  ${whyBento}
-</div></section>
-
-<div class="man"><div class="wrap"><p><s>Per user fees.</s> <s>Monthly lock in.</s> <s>Developers who vanish.</s> <em>None of that here.</em></p></div></div>
-
-<section><div class="wrap">
-  ${kick('05 · How it works', '4 steps')}
-  <h2 class="lg">From first call to daily use.</h2>
-  ${steps}
+  ${kick('05 · Why owners choose us', 'Simple promises')}
+  <h2 class="xl">Big agency work. <em>Founder on the call.</em></h2>
+  ${homeBento}
 </div></section>
 
 <section style="border-top:1px solid var(--edge)"><div class="wrap log">
   <div>
-    ${kick('06 · Build log', 'Public')}
-    <h2 class="xl">We build <em>in the open.</em></h2>
-    <p class="lead">Every week our founder posts what we built, sold and learned. Watch "Building Virtelon from scratch" on Instagram.</p>
+    ${kick('06 · Our story', 'Public, every week')}
+    <h2 class="xl">Building Virtelon <em>from scratch.</em></h2>
+    <p class="lead">We started from zero in 2025. Every week our founder Shubham posts what we built, what we sold and what went wrong. <b>No filter.</b></p>
     <div class="cta" style="margin-top:22px"><a class="pill o big" href="https://www.instagram.com/virtelon.pvt.ltd/" target="_blank" rel="noopener">Watch on Instagram ↗</a></div>
   </div>
   <div class="entries">${LOG.map(([t, b, s]) => `<div class="e rv"><time class="mono">${t}</time><div><b>${b}</b><span>${s}</span></div></div>`).join('')}</div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
-  ${kick('07 · Questions', 'Straight answers')}
+  ${kick('07 · How it works', '4 steps')}
+  <h2 class="lg">From first call to real work.</h2>
+  ${steps}
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  ${kick('08 · Questions', 'Straight answers')}
   <h2 class="lg">Things owners ask us first.</h2>
   ${faqBlock(FAQ)}
 </div></section>
@@ -366,7 +382,7 @@ pages.push({ path: '/work', file: 'work.html', crumb: 'Work',
   title: 'Custom Software & CRM Portfolio | Virtelon',
   desc: 'Explore working CRM, operations software and website projects by Virtelon across hospitality, manufacturing, healthcare, solar, design and local business.',
   graph: [{ '@type': 'ItemList', name: 'Virtelon product demos', itemListElement: [...DEMOS.map(d => [d.name, d.url]), ...OLD_BUILDS.map(o => [o[0], o[2]])].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, url: u })) }],
-  body: `${pageHero('Our work', 'Real businesses. <em>Real software.</em>', 'We do not invent numbers or fake client names. Where a client has not agreed to be named, we say what kind of business it is and show you the work.')}
+  body: `${pageHero('Our work', 'Real businesses. <em>Real work.</em>', 'We do not invent numbers or fake client names. Where a client has not agreed to be named, we say what kind of business it is and show you the work.')}
 <section class="out"><div class="wrap">
   ${kick('Case study 01', 'Delhi NCR · school uniforms and sportswear')}
   <h2 class="xl">How a uniform maker moved off Excel, <em>one step at a time.</em></h2>
@@ -382,10 +398,10 @@ pages.push({ path: '/work', file: 'work.html', crumb: 'Work',
   </div>
   <div class="cta" style="margin-top:30px"><a class="pill g big" href="https://essay-oneview-sample.vercel.app" target="_blank" rel="noopener">Open the sample app ↗</a><a class="pill o big" href="/assets/Virtelon-OneView-R1-R9-Plan.pdf" target="_blank" rel="noopener">See the 142 feature plan (PDF)</a></div>
 </div></section>
-<section><div class="wrap">
+<section id="venue"><div class="wrap">
   ${kick('Case study 02', 'Bihar · wedding venue')}
   <h2 class="xl">One venue. <em>Software and marketing together.</em></h2>
-  <p class="lead">For a wedding venue we run both sides: an enquiry and booking system so no date is promised twice, and monthly digital marketing with reels and posts shot at the venue. <b>New enquiries land on WhatsApp and go straight into the system.</b></p>
+  <p class="lead">For a wedding venue we run both sides: an enquiry and booking system so no date is promised twice, a billing app for the front desk, and monthly digital marketing with reels and posts shot at the venue. <b>New enquiries land on WhatsApp and go straight into the system.</b></p>
   <div class="cta" style="margin-top:24px"><a class="pill g big" href="https://green-heritage-oneview-demo.vercel.app" target="_blank" rel="noopener">Open the venue demo ↗</a><a class="pill o big" href="/solutions#marketing">About our marketing work</a></div>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
@@ -403,32 +419,37 @@ ${endCta('Want to be our next story? Tell us about your business.')}` });
 pages.push({ path: '/solutions', file: 'solutions.html', crumb: 'Solutions',
   title: 'AI Automation, CRM & Business Software | Virtelon',
   desc: 'Explore custom AI automation, CRM, ERP dashboards and digital products designed around real workflows for local and growing businesses.',
-  body: `${pageHero('Our services', 'Four ways we <em>help you grow.</em>', 'Software to run the business. A website to show it. Marketing to bring customers. And automation so nothing is missed.')}
+  body: `${pageHero('Our services', 'Five ways we <em>help you grow.</em>', 'Marketing and content to bring customers. A website to show your work. Software to run the business. And automation so nothing is missed. <b>Take one, or take all.</b>')}
 <div class="wrap">
-<div class="ind" id="software"><div><span class="mono gold">01 · Main work</span><h2>Business software</h2><p class="pain">CRM, ERP and owner dashboards made for how you work. This is OneView.</p>
+<div class="jump"><a class="chip" href="#software">Software</a><a class="chip" href="#websites">Websites</a><a class="chip" href="#marketing">Ads and marketing</a><a class="chip" href="#content">Reels and content</a><a class="chip" href="#ai">Automation</a></div>
+<div class="ind" id="software"><div><span class="mono gold">01 · Software</span><h2>Business software</h2><p class="pain">One app made for how you work. Orders, stock, staff and payments on your phone. This is OneView.</p>
   <ul><li>Enquiries, quotations and orders</li><li>Production, stock and dispatch</li><li>Payments, dues and reports on your phone</li><li>One time price, no per user fee</li></ul>
   <div class="cta"><a class="pill g big" href="/products">See OneView</a><a class="pill o big" href="/industries">Open live demos</a></div></div>
   <a class="frame rv" href="/industries"><img src="/assets/demos/tape.webp" alt="OneView owner dashboard with sample data" width="1200" height="702" loading="lazy"></a></div>
-<div class="ind" id="websites"><div><span class="mono gold">02</span><h2>Websites</h2><p class="pain">A fast, clean website that makes you look as good online as you are in person.</p>
+<div class="ind" id="websites"><div><span class="mono gold">02 · Websites</span><h2>Websites</h2><p class="pain">A fast, clean website that makes you look as good online as you are in person.</p>
   <ul><li>Made for phones first</li><li>Every button sends the enquiry to your WhatsApp</li><li>Shows up on Google for your city and your work</li><li>Online ordering or booking if you need it</li></ul>
   <div class="cta"><a class="pill wa big" href="${wa('Hi Virtelon, I need a website for my business')}">Ask about a website</a></div></div>
-  <div class="b hot rv"><span class="mono">You are looking at one</span><div><h3>This site is our sample.</h3><p>Fast, simple to read, and every page ends on WhatsApp.</p></div></div></div>
-<div class="ind" id="marketing"><div><span class="mono gold">03</span><h2>Digital marketing</h2><p class="pain">We bring new customers to your business, not just likes.</p>
-  <ul><li>Reels, posts and stories shot at your place by our team</li><li>Meta ads that bring enquiries on WhatsApp</li><li>Google Business Profile managed every week</li><li>A free audit of your social media pages</li></ul>
+  <div class="b hot rv"><span class="mono">Proof</span><div><h3>You are looking at one.</h3><p>Fast, simple to read, and every page ends on WhatsApp. We built this site ourselves.</p></div></div></div>
+<div class="ind" id="marketing"><div><span class="mono gold">03 · Ads and marketing</span><h2>Ads and marketing</h2><p class="pain">We bring new customers to your business, not just likes.</p>
+  <ul><li>Meta ads that open a WhatsApp chat with you</li><li>Google Business Profile managed every week</li><li>A simple monthly plan, with a report you can read</li><li>A free audit of your pages before you start</li></ul>
   <div class="cta"><a class="pill wa big" href="${wa('Hi Virtelon, I want a free social media audit of my business')}">Get a free audit</a></div></div>
-  <div class="b rv"><span class="mono gold">Free</span><div><h3>Social media audit</h3><p>Send us your Instagram or Facebook page. We send back a PDF with what is working, what is not, and what to fix first.</p></div></div></div>
-<div class="ind" id="ai"><div><span class="mono gold">04</span><h2>AI and automation</h2><p class="pain">Small helpers that work all day, so your team does not have to remember everything.</p>
+  <div class="b rv"><span class="mono gold">Proof</span><div><h3>We run our own ads every week.</h3><p>Most of our own clients found us through them. You get the same playbook.</p></div></div></div>
+<div class="ind" id="content"><div><span class="mono gold">04 · Reels and content</span><h2>Reels and content</h2><p class="pain">People buy from faces they have seen. We put your business on their phone.</p>
+  <ul><li>Our team comes to your place and shoots</li><li>Reels, posts and stories edited and posted for you</li><li>Your story, your products and your customers</li><li>A plan for the month, so you are never "posting late"</li></ul>
+  <div class="cta"><a class="pill wa big" href="${wa('Hi Virtelon, I want reels and content for my business')}">Ask about content</a><a class="pill o big" href="https://www.instagram.com/virtelon.pvt.ltd/" target="_blank" rel="noopener">See our reels ↗</a></div></div>
+  <div class="b rv"><span class="mono gold">Proof</span><div><h3>14 episodes of our own series.</h3><p>"Building Virtelon from scratch" goes out on Instagram. We also shoot every month for a wedding venue in Bihar.</p></div></div></div>
+<div class="ind" id="ai"><div><span class="mono gold">05 · Automation</span><h2>AI and automation</h2><p class="pain">Small helpers that work all day, so your team does not have to remember everything.</p>
   <ul><li>Instant replies to WhatsApp enquiries</li><li>Payment and follow up reminders sent by themselves</li><li>Daily report to the owner on WhatsApp</li><li>Chat assistant trained on your business</li></ul>
   <div class="cta"><a class="pill wa big" href="${wa('Hi Virtelon, I want to automate WhatsApp replies and reminders')}">Ask about automation</a></div></div>
   <div class="b rv"><span class="mono gold">Honest note</span><div><h3>We use AI where it helps.</h3><p>If a simple reminder does the job, we will tell you that and save you money.</p></div></div></div>
 </div>
-<section><div class="wrap">${kick('How it works', '4 steps')}<h2 class="lg">From first call to daily use.</h2>${steps}</div></section>
+<section><div class="wrap">${kick('How it works', '4 steps')}<h2 class="lg">From first call to real work.</h2>${steps}</div></section>
 ${endCta('Not sure which one you need? Tell us your problem in one line.')}` });
 
 pages.push({ path: '/company', file: 'company.html', crumb: 'About',
   title: 'About Virtelon | Software & AI Company in India',
   desc: 'Meet Virtelon, a founder-led software and AI company in India building practical CRM, automation, dashboards and digital products for growing businesses.',
-  body: `${pageHero('About us', 'Small team. <em>Serious work.</em>', 'Virtelon is a founder-led software company from India. We started in 2025 because too much business software is overpriced, overpromised and never finished.')}
+  body: `${pageHero('About us', 'Small team. <em>Serious work.</em>', 'Virtelon is a founder-led company from India. We build software, websites, ads and content for owner-run businesses. We started in 2025 because too much agency work is overpriced, overpromised and never finished.')}
 <section><div class="wrap">
   ${kick('What we believe', 'Our rules')}
   <h2 class="xl">Say it plainly. <em>Then deliver it.</em></h2>
@@ -442,6 +463,7 @@ pages.push({ path: '/company', file: 'company.html', crumb: 'About',
     <div><span>CIN</span><b>U63122BR2025PTC073368</b></div>
     <div><span>Started</span><b>2025, registered in India</b></div>
     <div><span>Founder</span><b>Shubham Raj</b></div>
+    <div><span>We do</span><b>Software, websites, ads and marketing, reels and content</b></div>
     <div><span>We work with</span><b>Manufacturers, traders, shops, venues, clinics</b></div>
     <div><span>Contact</span><b>contact@virtelon.com · +91 92202 45244</b></div>
   </div>
@@ -451,7 +473,7 @@ pages.push({ path: '/company', file: 'company.html', crumb: 'About',
   <div>
     ${kick('Build log', 'Public')}
     <h2 class="xl">We build <em>in the open.</em></h2>
-    <p class="lead">"Building Virtelon from scratch" is our weekly series on Instagram. What we built, what we sold, what went wrong.</p>
+    <p class="lead">"Building Virtelon from scratch" is our weekly series on Instagram. What we built, what we sold, what went wrong. 14 episodes so far.</p>
     <div class="cta" style="margin-top:22px"><a class="pill o big" href="https://www.instagram.com/virtelon.pvt.ltd/" target="_blank" rel="noopener">Watch on Instagram ↗</a></div>
   </div>
   <div class="entries">${LOG.map(([t, b, s]) => `<div class="e rv"><time class="mono">${t}</time><div><b>${b}</b><span>${s}</span></div></div>`).join('')}</div>
