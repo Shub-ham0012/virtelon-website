@@ -3,28 +3,187 @@
   "buildCommand": "echo 'static: serving prebuilt hostinger-dist'",
   "installCommand": "echo skip",
   "outputDirectory": "hostinger-dist",
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "headers": [
     {
       "source": "/(404\\.html|routes\\.json)",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     },
     {
       "source": "/logo.png",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions.html",
+      "destination": "/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries.html",
+      "destination": "/industries",
+      "statusCode": 301
+    },
+    {
+      "source": "/products.html",
+      "destination": "/products",
+      "statusCode": 301
+    },
+    {
+      "source": "/work.html",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/company.html",
+      "destination": "/company",
+      "statusCode": 301
+    },
+    {
+      "source": "/start.html",
+      "destination": "/start",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools.html",
+      "destination": "/tools",
+      "statusCode": 301
+    },
+    {
+      "source": "/whatsapp-tool.html",
+      "destination": "/whatsapp-tool",
+      "statusCode": 301
+    },
+    {
+      "source": "/roi-calculator.html",
+      "destination": "/roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/",
+      "destination": "/solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/industries/",
+      "destination": "/industries",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/",
+      "destination": "/products",
+      "statusCode": 301
+    },
+    {
+      "source": "/work/",
+      "destination": "/work",
+      "statusCode": 301
+    },
+    {
+      "source": "/company/",
+      "destination": "/company",
+      "statusCode": 301
+    },
+    {
+      "source": "/start/",
+      "destination": "/start",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/",
+      "destination": "/tools",
+      "statusCode": 301
+    },
+    {
+      "source": "/whatsapp-tool/",
+      "destination": "/whatsapp-tool",
+      "statusCode": 301
+    },
+    {
+      "source": "/roi-calculator/",
+      "destination": "/roi-calculator",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/solutions",
+      "destination": "/solutions.html"
+    },
+    {
+      "source": "/industries",
+      "destination": "/industries.html"
+    },
+    {
+      "source": "/products",
+      "destination": "/products.html"
+    },
+    {
+      "source": "/work",
+      "destination": "/work.html"
+    },
+    {
+      "source": "/company",
+      "destination": "/company.html"
+    },
+    {
+      "source": "/start",
+      "destination": "/start.html"
+    },
+    {
+      "source": "/tools",
+      "destination": "/tools.html"
+    },
+    {
+      "source": "/whatsapp-tool",
+      "destination": "/whatsapp-tool.html"
+    },
+    {
+      "source": "/roi-calculator",
+      "destination": "/roi-calculator.html"
     }
   ]
 }
