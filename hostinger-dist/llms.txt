@@ -1,15 +1,15 @@
 # Virtelon
 
-> Virtelon Private Limited (CIN U63122BR2025PTC073368) is an Indian software and AI company founded in 2025. It designs and builds custom CRM systems, business dashboards, AI automation and websites for local and growing businesses, with a current focus on hospitality, wedding venues and operations-heavy companies.
+> Virtelon Private Limited (CIN U63122BR2025PTC073368) is an Indian software company founded in 2025. Its main product is OneView: custom business software that puts enquiries, orders, production, stock, dispatch and payments on one screen for owner-run businesses such as manufacturers, traders, retailers and venues. Virtelon also builds websites and runs digital marketing.
 
 Contact: contact@virtelon.com · +91 92202 45244 · https://wa.me/919220245244
 
 ## Pages
-- [Home](https://virtelon.com/): what Virtelon builds and for whom
-- [Solutions](https://virtelon.com/solutions): AI automation, business systems (CRM, ERP dashboards) and digital products
-- [Industries](https://virtelon.com/industries): industries Virtelon builds for
-- [Products](https://virtelon.com/products): ready-to-build CRM and business software offers
-- [Work](https://virtelon.com/work): portfolio of working product systems and demos (demos are labelled)
-- [Company](https://virtelon.com/company): founders and team
+- [Home](https://virtelon.com/): what Virtelon builds, with a playable OneView sample
+- [OneView](https://virtelon.com/products): the product, its parts, the nine release plan and pricing approach
+- [Live demos by industry](https://virtelon.com/industries): working demos for uniform factory, tape manufacturer, rice mill, supermart, import business, medical products maker and wedding venue
+- [Work](https://virtelon.com/work): case studies and more working demos (sample data, demos are labelled)
+- [Services](https://virtelon.com/solutions): business software, websites, digital marketing, AI and automation
+- [About](https://virtelon.com/company): company facts and public build log
 - [Start a Project](https://virtelon.com/start): project enquiry
-- [Free Tools](https://virtelon.com/tools): WhatsApp link & QR generator, missed-lead cost calculator
+- [Free Tools](https://virtelon.com/tools): WhatsApp link and QR generator, missed-lead cost calculator
