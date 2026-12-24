@@ -545,6 +545,49 @@ ${footerHtml}
   fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'digital-marketing.html'), page);
 }
 
+// ---- older pages (solutions, industries, work, products, company, start, tools...): same header, menu and footer as the home page.
+// Their own nav and footer stay in the file but are hidden, so their scripts keep working. Text, titles and URLs are not touched.
+{
+  const links = headerHtml.match(/<nav aria-label="Main">(.*?)<\/nav>/s)[1], flinks = footerHtml.match(/<nav aria-label="Footer">(.*?)<\/nav>/s)[1];
+  const symbol = logoDefs;
+  const vcss = `<style id="vh-css">
+@font-face{font-family:Manrope;src:url("/assets/fonts/manrope-latin.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+body>nav,body>header,.mob-menu,body>footer{display:none!important}
+.vh{position:fixed;top:0;left:0;right:0;z-index:80;background:rgba(22,23,23,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(244,240,231,.12);font-family:Manrope,system-ui,sans-serif;color:#f4f0e7}
+.vh *,.vf *{box-sizing:border-box}
+.vh-in{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px);height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.vh a,.vf a{color:inherit;text-decoration:none}
+.vh-brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}.vh-brand svg{width:30px;height:25px}
+.vh-links{display:flex;gap:26px;font-size:15px;color:#c9c4b8}.vh-links a:hover,.vh-links a[aria-current]{color:#f4f0e7}.vh-links a[aria-current]{font-weight:700}
+.vh-r{display:flex;align-items:center;gap:10px}
+.vh-cta{display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;background:#f4bb62;color:#1a1405!important;font-weight:700;font-size:14px;line-height:1.2;white-space:nowrap}
+.vh-mb{display:none;width:42px;height:42px;border-radius:50%;border:1px solid rgba(244,240,231,.25);background:none;place-items:center;align-content:center;gap:4px;padding:0;cursor:pointer}.vh-mb i{display:block;width:16px;height:2px;border-radius:2px;background:#f4f0e7}
+@media (max-width:1080px){.vh-mb{display:grid}.vh-links{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;padding:8px max(5vw,18px) 16px;background:#161717;border-bottom:1px solid rgba(244,240,231,.12);max-height:calc(100vh - 68px);overflow:auto}.vh-links a{padding:13px 0;border-bottom:1px solid rgba(244,240,231,.12);font-size:17px;color:#f4f0e7}.vh-links a:last-child{border-bottom:0}.vh.mopen .vh-links{display:flex}}
+@media (max-width:400px){.vh-cta{padding:9px 13px;font-size:13px}}
+.vf{background:#111212;border-top:1px solid rgba(244,240,231,.12);color:#9d988d;font:13.5px/1.6 Manrope,system-ui,sans-serif;position:relative;z-index:2}
+.vf-in{max-width:1240px;margin:0 auto;padding:26px max(5vw,18px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px}
+.vf-links{display:flex;flex-wrap:wrap;gap:6px 18px}.vf a:hover{color:#f4f0e7}.vf .vh-brand{color:#f4f0e7;font-size:17px}.vf .vh-brand svg{width:26px;height:22px}
+</style>`;
+  const vjs = `<script id="vh-js">(function(){var h=document.getElementById('vh'),b=document.getElementById('vh-mb');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('mopen');b.setAttribute('aria-expanded',o?'true':'false')});})();</script>`;
+  const strip = t => t.replace(/<!--vh-->[\s\S]*?<!--\/vh-->\n?/g, '');
+  const dist = path.join(ROOT, 'hostinger-dist');
+  let n = 0;
+  for (const f of ['solutions', 'industries', 'work', 'products', 'company', 'start', 'tools', 'whatsapp-tool', 'roi-calculator', 'privacy', 'terms', '404']) {
+    const fp = path.join(dist, f + '.html');
+    if (!fs.existsSync(fp)) continue;
+    let t = strip(fs.readFileSync(fp, 'utf8'));
+    must(/<body[^>]*>/.test(t) && t.includes('</body>') && t.includes('</head>'), 'unexpected page shape: ' + f);
+    const cur = links.replace(`href="/${f}"`, `href="/${f}" aria-current="page"`);
+    const pad = /<nav id="nav">|<nav><div class="nav-in">/.test(t) ? '' : '<style>body{padding-top:68px}</style>';
+    const head = `<!--vh-->${vcss}${pad}<!--/vh-->\n`;
+    const top = `<!--vh-->${symbol}<div class="vh" id="vh" role="banner"><div class="vh-in"><a class="vh-brand" href="/" aria-label="Virtelon home">${V}Virtelon</a><div class="vh-links" role="navigation" aria-label="Main">${cur}</div><span class="vh-r"><a class="vh-cta" href="/start">Start a Project</a><button class="vh-mb" id="vh-mb" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></span></div></div><!--/vh-->\n`;
+    const bot = `<!--vh--><div class="vf" role="contentinfo"><div class="vf-in"><a class="vh-brand" href="/">${V}Virtelon</a><div class="vf-links">${flinks}</div><span>© 2026 Virtelon Private Limited · CIN U63122BR2025PTC073368</span></div></div>${vjs}<!--/vh-->\n`;
+    t = t.replace('</head>', head + '</head>').replace(/<body[^>]*>/, m => m + '\n' + top).replace('</body>', bot + '</body>');
+    fs.writeFileSync(fp, t); n++;
+  }
+  console.log(`build-home: header, menu and footer refreshed on ${n} older pages`);
+}
+
 // sitemap: keep every existing URL, refresh the home date, add the industry pages
 const smPath = path.join(ROOT, 'hostinger-dist', 'sitemap.xml'), today = new Date().toISOString().slice(0, 10);
 let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/(industries\/|digital-marketing)[^<]+<\/loc>.*?<\/url>/g, '')
