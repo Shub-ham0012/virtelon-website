@@ -91,11 +91,13 @@ const groupsHtml = GK.map((g, gi) => {
     + (list.length > 6 ? `<button class="more" type="button" data-n="${list.length}">Show all ${list.length} ${esc(G[g].toLowerCase())} demos</button>` : '') + '</section>';
 }).join('\n');
 
-const slides = FEAT.map((d, i) => `<article class="sl${i ? '' : ' on'}" data-i="${i}">`
-  + `<span class="mono gold">${pad(i + 1)} / ${pad(FEAT.length)} · ${esc(SHORT[d.g])}</span><h3>${esc(d.t)}</h3><p>${esc(d.d)}</p>`
-  + `<ul class="tags">${d.s.split(/,\s*/).slice(0, 5).map(t => `<li>${esc(t)}</li>`).join('')}</ul>`
-  + `<a class="btn gold open" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}">Open live demo ${ARROW}</a></article>`).join('\n');
-const screens = FEAT.map((d, i) => `<img class="sc${i ? '' : ' on'}" ${i < 2 ? 'src' : 'data-src'}="/assets/demos/shots/${esc(d.shot)}.webp" alt="${esc(d.t)}: ${esc(d.s)}" width="1280" height="800"${i ? ' decoding="async"' : ' fetchpriority="high"'}>`).join('');
+// laptop: every demo that has a screenshot, grouped in tabs; "top" is the picked ten
+const SHOTS = ALL.filter(d => d.shot);
+const TABS = [['top', 'Top picks', FEAT]].concat(GK.map(g => [g, SHORT[g], SHOTS.filter(d => d.g === g)])).filter(t => t[2].length);
+const slideA = (d, i) => `<a class="sc open" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}"><img ${i ? 'loading="lazy" decoding="async"' : 'fetchpriority="high"'} src="/assets/demos/shots/${esc(d.shot)}.webp" alt="${esc(d.t)}: ${esc(d.s)}" width="1280" height="800"></a>`;
+const screens = FEAT.map(slideA).join('');
+const tabs = TABS.map(([k, name, list], i) => `<button type="button" role="tab" data-k="${k}" aria-selected="${i ? 'false' : 'true'}">${esc(name)} <span>${list.length}</span></button>`).join('');
+const LAPDATA = JSON.stringify({ tabs: Object.fromEntries(TABS.map(([k, , list]) => [k, list.map(d => SHOTS.indexOf(d))])), d: SHOTS.map(d => [d.t, d.d || d.s, d.u, d.shot, SHORT[d.g]]) }).replace(/</g, '\\u003c');
 
 const ld = [
   { '@context': 'https://schema.org', '@type': 'ItemList', '@id': 'https://virtelon.com/#demos', name: 'Virtelon live software demos by industry', numberOfItems: ALL.length,
@@ -142,30 +144,29 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(22,23,23,.86);-webki
 .facts div{display:grid;gap:4px}.facts b{font-size:clamp(24px,2.4vw,32px);font-weight:800;letter-spacing:-.03em;line-height:1}.facts span{color:var(--mute);font-size:14px}
 @media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .big{display:none}}
 
-/* laptop that stays while you scroll */
-.lap{position:relative;background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.lap .pin{position:sticky;top:68px;height:calc(100vh - 68px);height:calc(100svh - 68px);display:grid;align-items:center;overflow:hidden}
-.lap .wrap{width:100%;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr);gap:clamp(24px,4vw,64px);align-items:center}
-.lap .txt{position:relative;min-height:400px}
-.sl{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .35s,transform .35s,visibility 0s .35s}
-.sl.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .35s}
-.sl h3{margin-top:14px;font-size:clamp(28px,3.2vw,46px);line-height:1.05;letter-spacing:-.04em;font-weight:800;text-wrap:balance}
-.sl p{margin-top:14px;color:var(--soft);font-size:clamp(15px,1.25vw,18px);max-width:42ch}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.tags li{font:400 11px/1.2 "IBM Plex Mono",monospace;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:#d6d1c5}
-.sl .btn{margin-top:22px}
-.device{position:relative}
+/* laptop: pick an industry, swipe the screen left and right */
+.lap{position:relative;background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(40px,5vw,72px) 0}
+.lap h2{font-size:clamp(26px,3.2vw,44px);line-height:1.05;letter-spacing:-.04em;font-weight:300;margin-top:12px}.lap h2 b{font-weight:800}
+.tabs{display:flex;gap:8px;margin-top:22px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:none;font-weight:700;font-size:14px;color:var(--soft);white-space:nowrap}.tabs button span{color:var(--mute);font-weight:500;margin-left:4px}
+.tabs button[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#1a1405}.tabs button[aria-selected="true"] span{color:#5a4514}
+.nojs .tabs{display:none}
+.stage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:clamp(22px,3vw,40px)}
+.device{position:relative;margin:0 5%}
 .device .lid{position:relative;border-radius:18px 18px 0 0;padding:14px 14px 16px;background:linear-gradient(160deg,#2c2d2e,#0c0d0d);border:1px solid #3a3b3c;border-bottom:0;box-shadow:0 30px 60px rgba(0,0,0,.55)}
 .device .lid::before{content:"";position:absolute;left:50%;top:5px;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:#3d4043}
-.device .screen{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#0c0d0d;display:block}
-.sc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;opacity:0;transition:opacity .4s}.sc.on{opacity:1}
+.device .screen{display:flex;aspect-ratio:16/10;border-radius:6px;overflow-x:auto;overflow-y:hidden;background:#0c0d0d;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}.device .screen::-webkit-scrollbar{display:none}
+.sc{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:block}.sc img{width:100%;height:100%;object-fit:cover;object-position:top left}
 .device .base{position:relative;height:16px;margin:0 -7%;border-radius:2px 2px 14px 14px;background:linear-gradient(#d7d6d1,#8d8c88 45%,#4a4a48);box-shadow:0 18px 30px rgba(0,0,0,.5)}
 .device .base::before{content:"";position:absolute;left:50%;top:0;width:16%;height:6px;transform:translateX(-50%);border-radius:0 0 8px 8px;background:#6f6e6b}
-.lap .rail{position:absolute;left:0;right:0;bottom:18px}.lap .rail .wrap{display:flex;grid-template-columns:none;align-items:center;justify-content:space-between;gap:16px}
-.dots{display:flex;gap:6px}.dots button{width:26px;height:18px;padding:0;border:0;background:none}.dots button::before{content:"";display:block;height:3px;border-radius:3px;background:rgba(244,240,231,.2);transition:background .2s}.dots button.on::before{background:var(--gold)}
-.rail a{color:var(--mute);font-size:14px}.rail a:hover{color:var(--ink)}
-@media (max-width:860px){.lap .pin{align-items:start;padding-top:18px}.lap .wrap{grid-template-columns:minmax(0,1fr);gap:18px}.device{order:-1;margin:0 5%}.device .lid{padding:8px 8px 10px;border-radius:12px 12px 0 0}.device .base{height:10px}.lap .txt{min-height:300px}.sl{justify-content:flex-start}.sl h3{margin-top:10px}.sl p{margin-top:10px}.tags{margin-top:12px}.tags li:nth-child(n+4){display:none}.sl .btn{margin-top:16px}.rail a{display:none}.lap .rail{bottom:12px}}
-@media (max-height:560px){.tags{display:none}}
-.nojs .lap .pin{position:static;height:auto;padding:48px 0}.nojs .lap .txt{min-height:0}.nojs .sl{position:static;opacity:1;visibility:visible;transform:none;margin-bottom:36px}.nojs .lap .rail{display:none}
+.nv{position:absolute;top:calc(50% - 8px);width:44px;height:44px;margin-top:-22px;border-radius:50%;border:1px solid rgba(244,240,231,.3);background:rgba(17,18,18,.9);font-size:20px;line-height:1;display:grid;place-items:center;z-index:2}.nv:hover{border-color:var(--gold);color:var(--gold)}.nv[disabled]{opacity:.25;pointer-events:none}
+#pv{left:-9%}#nx{right:-9%}.nojs .nv{display:none}
+.cap .cnt{display:flex;align-items:center;gap:12px}.bar{flex:1;max-width:140px;height:3px;border-radius:3px;background:rgba(244,240,231,.16);overflow:hidden}.bar i{display:block;height:100%;width:10%;background:var(--gold);border-radius:3px;transition:width .25s}
+.cap h3{margin-top:14px;font-size:clamp(24px,3vw,42px);line-height:1.05;letter-spacing:-.04em;font-weight:800;text-wrap:balance}
+.cap p{margin-top:12px;color:var(--soft);font-size:clamp(15px,1.25vw,18px);max-width:42ch}
+.cap .btn{margin-top:20px}.cap .hint{display:none;margin-top:14px;color:var(--mute);font-size:13px}
+.lap .skipall{display:inline-block;margin-top:28px;color:var(--mute);font-size:14px}.lap .skipall:hover{color:var(--ink)}
+@media (max-width:860px){.stage{grid-template-columns:minmax(0,1fr);gap:20px}.device{margin:0 6%}.device .lid{padding:8px 8px 10px;border-radius:12px 12px 0 0}.device .base{height:10px}.nv{width:36px;height:36px;margin-top:-18px;font-size:17px}#pv{left:-8%}#nx{right:-8%}.cap{min-height:210px}.cap .hint{display:block}}
 
 .eng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
 .eng article{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
@@ -226,16 +227,18 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}footer a:hover{color:var(--i
 const js = `
 (function(){
 var d=document,root=d.documentElement;root.classList.remove('nojs');root.classList.add('js');
-/* laptop: the demo on the screen follows the scroll position */
-var lap=d.getElementById('laptop'),sl=[].slice.call(lap.querySelectorAll('.sl')),sc=[].slice.call(lap.querySelectorAll('.sc')),dots=d.getElementById('dots'),n=sl.length,cur=0,tick=0;
-lap.style.height='calc('+(n*62)+'vh + 100vh)';
-dots.innerHTML=sl.map(function(s,i){return '<button type="button" aria-label="Demo '+(i+1)+'"'+(i?'':' class="on"')+'></button>'}).join('');
-var db=[].slice.call(dots.children);
-function load(i){var im=sc[i];if(im&&im.dataset.src){im.src=im.dataset.src;im.removeAttribute('data-src')}}
-function show(i){if(i===cur)return;load(i);load(i+1);[sl,sc,db].forEach(function(a){a[cur].classList.remove('on');a[i].classList.add('on')});cur=i}
-function onScroll(){tick=0;var r=lap.getBoundingClientRect(),span=lap.offsetHeight-innerHeight;if(span<=0)return;var p=Math.min(.9999,Math.max(0,-r.top/span));show(Math.floor(p*n))}
-addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(onScroll)},{passive:true});addEventListener('resize',onScroll);onScroll();
-dots.addEventListener('click',function(e){var i=db.indexOf(e.target.closest('button'));if(i<0)return;var span=lap.offsetHeight-innerHeight;scrollTo({top:lap.getBoundingClientRect().top+scrollY+span*(i+.5)/n})});
+/* laptop: tabs pick the industry, the screen swipes left and right */
+var L=${LAPDATA},scr=d.getElementById('scr'),tabs=d.getElementById('tabs'),pv=d.getElementById('pv'),nx=d.getElementById('nx'),cN=d.getElementById('cn'),cB=d.getElementById('cb'),cT=d.getElementById('ct'),cP=d.getElementById('cp'),cO=d.getElementById('co'),cG=d.getElementById('cg'),list=L.tabs.top,cur=-1,tick=0;
+function two(n){return (n<10?'0':'')+n}
+function cap(i){i=Math.max(0,Math.min(list.length-1,i));if(i===cur)return;cur=i;var x=L.d[list[i]];cN.textContent=two(i+1)+' / '+two(list.length);cG.textContent=x[4];cB.style.width=((i+1)/list.length*100)+'%';cT.textContent=x[0];cP.textContent=x[1];cO.href=x[2];cO.dataset.t=x[0];pv.disabled=i===0;nx.disabled=i===list.length-1}
+function go(i){scr.scrollTo({left:i*scr.clientWidth,behavior:'smooth'})}
+scr.addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(function(){tick=0;cap(Math.round(scr.scrollLeft/scr.clientWidth))})},{passive:true});
+pv.addEventListener('click',function(){go(cur-1)});nx.addEventListener('click',function(){go(cur+1)});
+scr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(cur+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(cur-1);e.preventDefault()}});
+tabs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!L.tabs[b.dataset.k])return;[].forEach.call(tabs.children,function(t){t.setAttribute('aria-selected',t===b?'true':'false')});list=L.tabs[b.dataset.k];
+  scr.innerHTML=list.map(function(k,i){var x=L.d[k],a=d.createElement('a'),im=d.createElement('img');a.className='sc open';a.href=x[2];a.target='_blank';a.rel='noopener';a.dataset.t=x[0];if(i)im.loading='lazy';im.decoding='async';im.width=1280;im.height=800;im.alt=x[0];im.src='/assets/demos/shots/'+x[3]+'.webp';a.appendChild(im);return a.outerHTML}).join('');
+  scr.scrollLeft=0;cur=-1;cap(0)});
+cap(0);
 /* a demo opens over the page; the link still works on its own (new tab) if this script does not run */
 var modal=d.getElementById('modal'),mt=d.getElementById('mt'),mo=d.getElementById('mo'),mx=d.getElementById('mx'),last=null;
 function close(){modal.classList.remove('open');var f=modal.querySelector('iframe');if(f)f.remove();d.body.style.overflow='';if(last)last.focus()}
@@ -283,14 +286,22 @@ ${logoDefs}
 </div></section>
 
 <section class="lap" id="laptop" aria-label="Live demos on a laptop">
-  <div id="demos" class="pin">
-    <div class="wrap">
-      <div class="txt"><h2 class="skip">Live demos: scroll to see each one open</h2>
-${slides}
+  <div class="wrap" id="demos">
+    <span class="mono lbl">${SHOTS.length} demos on the laptop</span>
+    <h2>Pick your industry. <b>Swipe the screen.</b></h2>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Industry">${tabs}</div>
+    <div class="stage">
+      <div class="device"><div class="lid"><div class="screen" id="scr" tabindex="0" aria-label="Demo screens, swipe left or right">${screens}</div></div><div class="base"></div>
+        <button class="nv" id="pv" type="button" aria-label="Previous demo" disabled>‹</button><button class="nv" id="nx" type="button" aria-label="Next demo">›</button></div>
+      <div class="cap" aria-live="polite">
+        <div class="cnt mono"><span class="gold" id="cn">01 / ${pad(FEAT.length)}</span><span class="bar"><i id="cb"></i></span><span class="mute" id="cg">${esc(SHORT[FEAT[0].g])}</span></div>
+        <h3 id="ct">${esc(FEAT[0].t)}</h3>
+        <p id="cp">${esc(FEAT[0].d)}</p>
+        <a class="btn gold open" id="co" href="${esc(FEAT[0].u)}" target="_blank" rel="noopener" data-t="${esc(FEAT[0].t)}">Open live demo ${ARROW}</a>
+        <p class="hint">Swipe the laptop screen left or right for the next demo.</p>
       </div>
-      <div class="device" aria-hidden="true"><div class="lid"><span class="screen">${screens}</span></div><div class="base"></div></div>
     </div>
-    <div class="rail"><div class="wrap"><div class="dots" id="dots"></div><a href="#all">Skip to all ${ALL.length} demos ↓</a></div></div>
+    <a class="skipall" href="#all">See all ${ALL.length} demos in a list ↓</a>
   </div>
 </section>
 
