@@ -47,7 +47,9 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(22,23,23,.86);-webki
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}.brand svg{width:30px;height:25px}
 .nav nav{display:flex;gap:26px;font-size:15px;color:var(--soft)}.nav nav a:hover{color:var(--ink)}
 .nav .btn{padding:10px 18px;font-size:14px}
-@media (max-width:860px){.nav nav{display:none}}
+.hr{display:flex;align-items:center;gap:10px}.mbtn{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:none;place-items:center;align-content:center;gap:4px}.mbtn i{display:block;width:16px;height:2px;border-radius:2px;background:var(--ink)}
+@media (max-width:1080px){.mbtn{display:grid}.nav nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;padding:8px var(--pad) 16px;background:#161717;border-bottom:1px solid var(--line)}.nav nav a{padding:13px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink)}.nav nav a:last-child{border-bottom:0}.nav.mopen nav{display:flex}.nojs .mbtn{display:none}}
+@media (max-width:400px){.nav .btn{padding:9px 13px;font-size:13px}}
 
 .hero{position:relative;padding:clamp(48px,7vw,104px) 0 clamp(40px,5vw,72px);background:radial-gradient(900px 480px at 85% -10%,rgba(244,187,98,.13),transparent 62%),radial-gradient(700px 500px at -10% 110%,rgba(60,200,255,.06),transparent 60%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:40px;align-items:center}
@@ -82,7 +84,11 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(22,23,23,.86);-webki
 .lap .skipall{display:inline-block;margin-top:28px;color:var(--mute);font-size:14px}.lap .skipall:hover{color:var(--ink)}
 @media (max-width:860px){.stage{grid-template-columns:minmax(0,1fr);gap:20px}.device{margin:0 6%}.device .lid{padding:8px 8px 10px;border-radius:12px 12px 0 0}.device .base{height:10px}.nv{width:36px;height:36px;margin-top:-18px;font-size:17px}#pv{left:-8%}#nx{right:-8%}.cap{min-height:210px}.cap .hint{display:block}}
 
-.eng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.tags li{font:400 11px/1.2 "IBM Plex Mono",monospace;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:#d6d1c5}
+.mkt .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}.mkt{padding:clamp(48px,6vw,88px) 0;border-bottom:1px solid var(--line)}.mkt h2{font-size:clamp(28px,3.6vw,50px);line-height:1.04;letter-spacing:-.04em;font-weight:300;margin-top:12px;text-wrap:balance}.mkt h2 b{font-weight:800}.mkt .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.mk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mk li{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.mk b{display:block;font-size:16px;letter-spacing:-.01em}.mk span{display:block;margin-top:4px;color:var(--mute);font-size:13.5px;line-height:1.45}
+@media (max-width:860px){.mkt .wrap{grid-template-columns:minmax(0,1fr)}}
+.eng{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
 .eng article{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
 .eng h3{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-top:10px}.eng p{margin-top:10px;color:var(--soft)}
 @media (max-width:860px){.eng{grid-template-columns:minmax(0,1fr)}}
@@ -169,8 +175,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}footer a:hover{color:var(--i
 </svg>
 <header class="nav"><div class="wrap">
   <a class="brand" href="/" aria-label="Virtelon home"><svg viewBox="0 0 397 326" aria-hidden="true"><use href="#vlogo"/></svg>Virtelon</a>
-  <nav aria-label="Main"><a href="/#all">Live demos</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/work">Work</a><a href="/products">Products</a><a href="/company">About Us</a><a href="/tools">Free Tools</a></nav>
-  <a class="btn gold" href="/start">Start a Project</a>
+  <nav aria-label="Main"><a href="/#all">Live demos</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/work">Work</a><a href="/products">Products</a><a href="/digital-marketing">Marketing</a><a href="/company">About Us</a><a href="/tools">Free Tools</a></nav>
+  <span class="hr"><a class="btn gold" href="/start">Start a Project</a><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></span>
 </div></header>
 <main>
 <section class="ihero"><div class="wrap">
@@ -206,13 +212,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}footer a:hover{color:var(--i
 </main>
 <footer><div class="wrap">
   <a class="brand" href="/"><svg viewBox="0 0 397 326" aria-hidden="true"><use href="#vlogo"/></svg>Virtelon</a>
-  <nav aria-label="Footer"><a href="/industries/manufacturing">Manufacturing software</a><a href="/industries/trading-retail-distribution">Trading &amp; retail software</a><a href="/industries/fashion-online-stores">Fashion &amp; online stores</a><a href="/industries/hotels-venues-restaurants">Hotel &amp; venue software</a><a href="/industries/clinics-schools-services">Clinic, school &amp; service software</a><a href="/industries/business-websites">Business websites</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/products">Products</a><a href="/work">Work</a><a href="/company">Company</a><a href="/tools">Free tools</a><a href="/start">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+  <nav aria-label="Footer"><a href="/digital-marketing">Digital marketing</a><a href="/industries/manufacturing">Manufacturing software</a><a href="/industries/trading-retail-distribution">Trading &amp; retail software</a><a href="/industries/fashion-online-stores">Fashion &amp; online stores</a><a href="/industries/hotels-venues-restaurants">Hotel &amp; venue software</a><a href="/industries/clinics-schools-services">Clinic, school &amp; service software</a><a href="/industries/business-websites">Business websites</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/products">Products</a><a href="/work">Work</a><a href="/company">Company</a><a href="/tools">Free tools</a><a href="/start">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
   <span>© 2026 Virtelon Private Limited · CIN U63122BR2025PTC073368</span>
 </div></footer>
 <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mf"><div class="mb"><b id="mt">Demo</b><a id="mo" href="#" target="_blank" rel="noopener">Open in new tab</a><button id="mx" type="button">Close</button></div></div></div>
 <script>(function(){var d=document;d.documentElement.classList.remove('nojs');d.documentElement.classList.add('js');var modal=d.getElementById('modal'),mt=d.getElementById('mt'),mo=d.getElementById('mo'),mx=d.getElementById('mx'),last=null;
 function close(){modal.classList.remove('open');var f=modal.querySelector('iframe');if(f)f.remove();d.body.style.overflow='';if(last)last.focus()}
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dc');if(!a||a.dataset.ext||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();last=a;mt.textContent=a.dataset.t;mo.href=a.href;var f=d.createElement('iframe');f.title=a.dataset.t+' demo';f.src=a.href;modal.querySelector('.mf').appendChild(f);modal.classList.add('open');d.body.style.overflow='hidden';mx.focus()});
-mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});})();</script>
+mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});})();</script>
 </body>
 </html>

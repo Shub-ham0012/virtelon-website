@@ -35,7 +35,10 @@ const SHORT = { mfg: 'Manufacturing', trade: 'Trading & retail', fashion: 'Fashi
 const engines = [
   ['Business systems', 'CRM, ERP, billing, stock and owner dashboards made for how your business actually runs, so Excel sheets and WhatsApp groups stop being the system.', ['CRM', 'ERP / MIS', 'Billing & stock', 'Owner dashboard']],
   ['AI & automation', 'WhatsApp assistants, follow-up reminders and reports that run on their own, so no enquiry is missed and no number has to be asked for.', ['WhatsApp', 'AI assistants', 'Auto reminders', 'Daily reports']],
-  ['Websites & apps', 'Fast websites, online stores and mobile-friendly apps that bring enquiries, take orders and bookings, and look premium.', ['Websites', 'Online stores', 'Booking', 'Web apps']]];
+  ['Websites & apps', 'Fast websites, online stores and mobile-friendly apps that bring enquiries, take orders and bookings, and look premium.', ['Websites', 'Online stores', 'Booking', 'Web apps']],
+  ['Digital marketing', 'Monthly social media handled for you: reels, posts and stories planned, shot, edited and posted, plus Meta ads that bring enquiries to your WhatsApp.', ['Reels', 'Posts & stories', 'Shoots', 'Meta ads']]];
+const WAM = 'https://wa.me/919220245244?text=' + encodeURIComponent('Hi Virtelon, I want to know about monthly digital marketing for my business');
+const MK = [['Reels every month', 'Planned, shot, edited and posted for you.'], ['Posts and stories', 'Designed in your brand look, on a fixed calendar.'], ['Shoot at your place', 'Our team comes for photo and video shoots in the bigger plans.'], ['Meta ads', 'Instagram and Facebook ads that open a WhatsApp chat with you.'], ['Profile and account setup', 'Instagram profile revamp, Meta account fix, pixel and catalogue.'], ['Same team as your software', 'Leads from ads can land in your CRM, so follow-up does not slip.']];
 const steps = [['Understand', 'You explain your process on a call. We note every step, person and pain point.'], ['Show', 'You see a working preview with your own flow before paying for the full build.'], ['Build', 'We build in visible parts. You test each part on your phone as it is ready.'], ['Go live', 'Your team is trained, old data is moved in and the system goes live.'], ['Support', 'We stay on for fixes, changes and new modules as the business grows.']];
 const faqs = [
   ['What does Virtelon build?', 'Virtelon builds custom software for businesses: CRM, ERP, billing and stock systems, owner dashboards, WhatsApp and AI automation, websites and online stores. Every system is made around the way that business already works.'],
@@ -133,7 +136,9 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(22,23,23,.86);-webki
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}.brand svg{width:30px;height:25px}
 .nav nav{display:flex;gap:26px;font-size:15px;color:var(--soft)}.nav nav a:hover{color:var(--ink)}
 .nav .btn{padding:10px 18px;font-size:14px}
-@media (max-width:860px){.nav nav{display:none}}
+.hr{display:flex;align-items:center;gap:10px}.mbtn{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:none;place-items:center;align-content:center;gap:4px}.mbtn i{display:block;width:16px;height:2px;border-radius:2px;background:var(--ink)}
+@media (max-width:1080px){.mbtn{display:grid}.nav nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;padding:8px var(--pad) 16px;background:#161717;border-bottom:1px solid var(--line)}.nav nav a{padding:13px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink)}.nav nav a:last-child{border-bottom:0}.nav.mopen nav{display:flex}.nojs .mbtn{display:none}}
+@media (max-width:400px){.nav .btn{padding:9px 13px;font-size:13px}}
 
 .hero{position:relative;padding:clamp(48px,7vw,104px) 0 clamp(40px,5vw,72px);background:radial-gradient(900px 480px at 85% -10%,rgba(244,187,98,.13),transparent 62%),radial-gradient(700px 500px at -10% 110%,rgba(60,200,255,.06),transparent 60%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:40px;align-items:center}
@@ -168,7 +173,11 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(22,23,23,.86);-webki
 .lap .skipall{display:inline-block;margin-top:28px;color:var(--mute);font-size:14px}.lap .skipall:hover{color:var(--ink)}
 @media (max-width:860px){.stage{grid-template-columns:minmax(0,1fr);gap:20px}.device{margin:0 6%}.device .lid{padding:8px 8px 10px;border-radius:12px 12px 0 0}.device .base{height:10px}.nv{width:36px;height:36px;margin-top:-18px;font-size:17px}#pv{left:-8%}#nx{right:-8%}.cap{min-height:210px}.cap .hint{display:block}}
 
-.eng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.tags li{font:400 11px/1.2 "IBM Plex Mono",monospace;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:#d6d1c5}
+.mkt .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}.mkt{padding:clamp(48px,6vw,88px) 0;border-bottom:1px solid var(--line)}.mkt h2{font-size:clamp(28px,3.6vw,50px);line-height:1.04;letter-spacing:-.04em;font-weight:300;margin-top:12px;text-wrap:balance}.mkt h2 b{font-weight:800}.mkt .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.mk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mk li{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.mk b{display:block;font-size:16px;letter-spacing:-.01em}.mk span{display:block;margin-top:4px;color:var(--mute);font-size:13.5px;line-height:1.45}
+@media (max-width:860px){.mkt .wrap{grid-template-columns:minmax(0,1fr)}}
+.eng{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
 .eng article{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
 .eng h3{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-top:10px}.eng p{margin-top:10px;color:var(--soft)}
 @media (max-width:860px){.eng{grid-template-columns:minmax(0,1fr)}}
@@ -227,6 +236,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}footer a:hover{color:var(--i
 const js = `
 (function(){
 var d=document,root=d.documentElement;root.classList.remove('nojs');root.classList.add('js');
+var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});
 /* laptop: tabs pick the industry, the screen swipes left and right */
 var L=${LAPDATA},scr=d.getElementById('scr'),tabs=d.getElementById('tabs'),pv=d.getElementById('pv'),nx=d.getElementById('nx'),cN=d.getElementById('cn'),cB=d.getElementById('cb'),cT=d.getElementById('ct'),cP=d.getElementById('cp'),cO=d.getElementById('co'),cG=d.getElementById('cg'),list=L.tabs.top,cur=-1,tick=0;
 function two(n){return (n<10?'0':'')+n}
@@ -270,8 +280,8 @@ ${ldHtml}
 ${logoDefs}
 <header class="nav"><div class="wrap">
   <a class="brand" href="/" aria-label="Virtelon home">${V}Virtelon</a>
-  <nav aria-label="Main"><a href="/#all">Live demos</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/work">Work</a><a href="/products">Products</a><a href="/company">About Us</a><a href="/tools">Free Tools</a></nav>
-  <a class="btn gold" href="/start">Start a Project</a>
+  <nav aria-label="Main"><a href="/#all">Live demos</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/work">Work</a><a href="/products">Products</a><a href="/digital-marketing">Marketing</a><a href="/company">About Us</a><a href="/tools">Free Tools</a></nav>
+  <span class="hr"><a class="btn gold" href="/start">Start a Project</a><button class="mbtn" id="mbtn" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></span>
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
@@ -305,9 +315,19 @@ ${logoDefs}
   </div>
 </section>
 
+<section class="mkt" id="marketing"><div class="wrap">
+  <div>
+    <span class="mono lbl">Also from Virtelon</span>
+    <h2>We run your <b>monthly digital marketing</b> too.</h2>
+    <p class="lead">One team for your software and your social media. Every month we plan, shoot, edit and post for your business, and run ads that bring enquiries straight to your WhatsApp.</p>
+    <div class="cta"><a class="btn gold" href="${esc(WAM)}" target="_blank" rel="noopener">Ask on WhatsApp</a><a class="btn" href="/digital-marketing">See what is included</a></div>
+  </div>
+  <ul class="mk">${MK.slice(0, 4).map(([h, p]) => `<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('')}</ul>
+</div></section>
+
 <section class="band" id="solutions"><div class="wrap">
   <span class="mono lbl">What we build</span>
-  <h2 class="h2">One team. <b>Three kinds of work.</b></h2>
+  <h2 class="h2">One team. <b>Four kinds of work.</b></h2>
   <div class="eng">${engines.map(([h, p, t], i) => `<article><span class="mono gold">${pad(i + 1)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p><ul class="tags">${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>`).join('')}</div>
 </div></section>
 
@@ -352,7 +372,7 @@ ${groupsHtml}
 </main>
 <footer><div class="wrap">
   <a class="brand" href="/">${V}Virtelon</a>
-  <nav aria-label="Footer">${GK.map(g => `<a href="/industries/${IND[g].slug}">${esc(IND[g].nav)}</a>`).join('')}<a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/products">Products</a><a href="/work">Work</a><a href="/company">Company</a><a href="/tools">Free tools</a><a href="/start">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+  <nav aria-label="Footer"><a href="/digital-marketing">Digital marketing</a>${GK.map(g => `<a href="/industries/${IND[g].slug}">${esc(IND[g].nav)}</a>`).join('')}<a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/products">Products</a><a href="/work">Work</a><a href="/company">Company</a><a href="/tools">Free tools</a><a href="/start">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
   <span>© 2026 Virtelon Private Limited · CIN U63122BR2025PTC073368</span>
 </div></footer>
 <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mf"><div class="mb"><b id="mt">Demo</b><a id="mo" href="#" target="_blank" rel="noopener">Open in new tab</a><button id="mx" type="button">Close</button></div></div></div>
@@ -369,7 +389,8 @@ const headerHtml = cut('<header class="nav">', '</header>'), footerHtml = cut('<
 const jsModal = `(function(){var d=document;d.documentElement.classList.remove('nojs');d.documentElement.classList.add('js');var modal=d.getElementById('modal'),mt=d.getElementById('mt'),mo=d.getElementById('mo'),mx=d.getElementById('mx'),last=null;
 function close(){modal.classList.remove('open');var f=modal.querySelector('iframe');if(f)f.remove();d.body.style.overflow='';if(last)last.focus()}
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dc');if(!a||a.dataset.ext||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();last=a;mt.textContent=a.dataset.t;mo.href=a.href;var f=d.createElement('iframe');f.title=a.dataset.t+' demo';f.src=a.href;modal.querySelector('.mf').appendChild(f);modal.classList.add('open');d.body.style.overflow='hidden';mx.focus()});
-mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});})();`;
+mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});})();`;
+const jsMenu = `(function(){var d=document;d.documentElement.classList.remove('nojs');d.documentElement.classList.add('js');var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});})();`;
 const jsonld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 fs.mkdirSync(path.join(ROOT, 'hostinger-dist', 'industries'), { recursive: true });
 for (const g of GK) {
@@ -445,10 +466,89 @@ ${modalHtml}<script>${jsModal}</script>
   fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'industries', I.slug + '.html'), page);
 }
 
+// ---- digital marketing page ----
+{
+  const url = 'https://virtelon.com/digital-marketing', title = 'Monthly Digital Marketing & Social Media Management | Virtelon',
+    desc = 'Monthly social media management for businesses: reels, posts, stories, shoots and Meta ads that bring enquiries to WhatsApp. One team for your marketing and your software.',
+    mfaq = [['What do I get every month?', 'A fixed number of reels, posts and stories every month, planned on a content calendar, made in your brand look and posted for you. Bigger plans include shoots at your place.'],
+      ['Do you also run ads?', 'Yes. We set up and run Instagram and Facebook ads through Meta. Most of our ads open a WhatsApp chat with your business, so enquiries come straight to your phone.'],
+      ['Do I have to shoot the videos myself?', 'No. In plans with a shoot, our team comes to your place for photo and video. In plans without a shoot, we work with the photos and clips you already have.'],
+      ['Can you fix my Instagram and Meta account first?', 'Yes. As a one-time setup we can revamp the profile, fix the Meta business account, and set up the pixel and catalogue before the monthly work starts.'],
+      ['Which businesses do you do this for?', 'Venues, hotels, restaurants, cafes, salons, clinics, coaching institutes, shops and manufacturers. The content is planned for your industry and your city.']];
+  const lds = [
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://virtelon.com/' }, { '@type': 'ListItem', position: 2, name: 'Digital marketing', item: url }] },
+    { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#service', name: 'Monthly digital marketing and social media management', serviceType: 'Digital marketing', description: desc, url, areaServed: 'IN', provider: { '@id': 'https://virtelon.com/#organization' } },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: mfaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+  const msteps = [['Understand', 'We look at your business, your city and your current profile.'], ['Plan', 'You get a content calendar for the month before anything is posted.'], ['Create', 'We shoot, edit and design. You approve on WhatsApp.'], ['Post and run', 'We post on schedule and run the ads.'], ['Review', 'We look at what worked and plan the next month around it.']];
+  const page = `<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#181919">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${url}">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:site_name" content="Virtelon"><meta property="og:type" content="website"><meta property="og:locale" content="en_IN">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">
+<meta property="og:image" content="https://virtelon.com/assets/social-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="https://virtelon.com/assets/social-card.png">
+${lds.map(jsonld).join('\n')}
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>${css}</style>
+</head>
+<body>
+<a class="skip" href="#included">Skip to content</a>
+${logoDefs}
+${headerHtml}
+<main>
+<section class="ihero"><div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / Digital marketing</nav>
+  <h1>Monthly digital marketing, <b>handled for you.</b></h1>
+  <p class="lead">Reels, posts, stories, shoots and Meta ads for your business, every month, by the same team that builds your software. You run the business. We keep your pages active and the enquiries coming to your WhatsApp.</p>
+  <div class="cta"><a class="btn gold" href="${esc(WAM)}" target="_blank" rel="noopener">Ask on WhatsApp</a><a class="btn" href="/start">Start a Project</a></div>
+</div></section>
+<section class="band" id="included" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">What is included</span>
+  <h2 class="h2">Everything your pages need, <b>every month.</b></h2>
+  <ul class="cov">${MK.map(([h, p]) => `<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">How a month runs</span>
+  <h2 class="h2">Planned first, <b>posted on time.</b></h2>
+  <ol class="steps">${msteps.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}</ol>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Questions owners ask</span>
+  <div class="faq">${mfaq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+</div></section>
+<section class="band"><div class="wrap">
+  <span class="mono lbl">Websites and software too</span>
+  <div class="others"><a class="btn" href="/industries/business-websites">Business websites</a><a class="btn" href="/#all">All ${ALL.length} live demos</a><a class="btn" href="/solutions">Solutions</a></div>
+</div></section>
+<section class="band contact" id="contact"><div class="wrap">
+  <span class="mono lbl">Talk to us</span>
+  <h2>Send your Instagram or Google link.</h2>
+  <p class="lead">Share your business name and your Instagram or Google link on WhatsApp. We will look at it and tell you honestly what we would do.</p>
+  <div class="cta"><a class="btn gold" href="${esc(WAM)}" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+</div></section>
+</main>
+${footerHtml}
+<script>${jsMenu}</script>
+</body>
+</html>
+`;
+  fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'digital-marketing.html'), page);
+}
+
 // sitemap: keep every existing URL, refresh the home date, add the industry pages
 const smPath = path.join(ROOT, 'hostinger-dist', 'sitemap.xml'), today = new Date().toISOString().slice(0, 10);
-let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/industries\/[^<]+<\/loc>.*?<\/url>/g, '')
+let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/(industries\/|digital-marketing)[^<]+<\/loc>.*?<\/url>/g, '')
   .replace(/(<loc>https:\/\/virtelon\.com\/<\/loc><lastmod>)[^<]+/, '$1' + today);
-sm = sm.replace('</urlset>', GK.map(g => `  <url><loc>https://virtelon.com/industries/${IND[g].slug}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>\n`).join('') + '</urlset>');
+sm = sm.replace('</urlset>', `  <url><loc>https://virtelon.com/digital-marketing</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>\n` + GK.map(g => `  <url><loc>https://virtelon.com/industries/${IND[g].slug}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>\n`).join('') + '</urlset>');
 fs.writeFileSync(smPath, sm);
 console.log(`build-home: ${GK.length} industry pages + sitemap written`);
