@@ -151,6 +151,22 @@
 "shot": "packaging-oneview-demo"
 },
 {
+"g": "mfg",
+"ic": "🏏",
+"t": "Sports goods manufacturer",
+"s": "Dealer orders stage by stage, stitcher job work with piece rate, raw material, dispatch, outstanding",
+"u": "https://sports-goods-oneview-demo.vercel.app",
+"shot": "sports-goods-oneview-demo"
+},
+{
+"g": "mfg",
+"ic": "🏺",
+"t": "Handicraft exporter",
+"s": "Buyer orders in dollars, karigar job work, inspection, shipment papers, buyer payments",
+"u": "https://handicraft-export-oneview-demo.vercel.app",
+"shot": "handicraft-export-oneview-demo"
+},
+{
 "g": "trade",
 "ic": "🛵",
 "t": "Mart online shop & delivery",
@@ -626,6 +642,14 @@
 "s": "Bookings by date, item availability, loading list, material return, advance and balance",
 "u": "https://tent-house-oneview-demo.vercel.app",
 "shot": "tent-house-oneview-demo"
+},
+{
+"g": "svc",
+"ic": "🦷",
+"t": "Dental clinic software",
+"s": "Chair-wise appointments, tooth chart, treatment plans, prescriptions, X-rays, instalments, lab work",
+"u": "https://dental-oneview-demo.vercel.app",
+"shot": "dental-oneview-demo"
 },
 {
 "g": "web",

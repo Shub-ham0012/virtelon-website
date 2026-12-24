@@ -176,6 +176,11 @@
       "source": "/terms-of-service",
       "destination": "/terms",
       "statusCode": 301
+    },
+    {
+      "source": "/industries/:slug.html",
+      "destination": "/industries/:slug",
+      "statusCode": 301
     }
   ],
   "rewrites": [
@@ -222,6 +227,10 @@
     {
       "source": "/terms",
       "destination": "/terms.html"
+    },
+    {
+      "source": "/industries/:slug",
+      "destination": "/industries/:slug.html"
     }
   ]
 }

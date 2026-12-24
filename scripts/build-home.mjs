@@ -45,13 +45,48 @@ const faqs = [
   ['Does it work on a phone?', 'Yes. Everything we build opens on a phone, tablet and computer. Owners usually check the dashboard on the phone, and staff use the screens meant for their role.'],
   ['Where is Virtelon based and who can work with you?', 'Virtelon Private Limited is an Indian company that works remote-first with businesses across India and abroad. Calls, previews and support all happen online, and we visit on site when a project needs it.']];
 
+
+// One landing page per industry group: /industries/<slug>
+const IND = {
+  mfg: { slug: 'manufacturing', nav: 'Manufacturing software', title: 'Manufacturing ERP & Factory Software with Live Demos | Virtelon', h1: ['Manufacturing software', 'built around your factory.'],
+    desc: 'Custom ERP for manufacturers: orders, production stages, job work, stock, dispatch and dues in one system. Open live demos for garments, furniture, printing, packaging and more.',
+    intro: 'Every factory runs differently, so ready-made ERP rarely fits. Virtelon builds the system around your own flow, from the order or quotation to production stages, job work, quality check, dispatch and payment follow-up. Open a demo below that is closest to your unit.',
+    cov: [['Orders and quotations', 'Enquiry to quotation to confirmed order, with rates and delivery dates.'], ['Production stages', 'Every job moves stage by stage, so you know what is stuck and where.'], ['Job work and karigar', 'Challans, piece rate and material given out and received back.'], ['Raw material and stock', 'What came in, what was used, what is left and what to buy.'], ['Dispatch and billing', 'Packing, dispatch and GST bills, with one-way export to Tally or Busy.'], ['Owner dashboard', 'Orders, production, dues and delays on one phone screen.']],
+    faq: [['Can the software follow my own production stages?', 'Yes. The stages, names and people are set up the way your factory works, for example cutting, stitching, finishing and packing in a garment unit, or design, printing and binding in a press.'], ['We do job work outside. Can it track that?', 'Yes. Material sent on a challan, quantity received back, rejection and the piece rate payable are tracked party wise and karigar wise.']] },
+  trade: { slug: 'trading-retail-distribution', nav: 'Trading & retail software', title: 'Billing, Stock & Distribution Software for Traders and Retailers | Virtelon', h1: ['Trading, retail and distribution software', 'that keeps stock and dues in sync.'],
+    desc: 'Custom software for traders, distributors, dealers and shops: GST billing, godown stock, salesman orders, udhaar and collections. Live demos for pharma, FMCG, steel, jewellery, supermarkets and more.',
+    intro: 'For a trader the money is in stock and outstanding. Virtelon builds billing, godown stock, salesman orders and collection follow-up as one system, shaped for your trade, whether that is pharma with batch and expiry, steel with daily rates or a supermarket with barcodes.',
+    cov: [['GST billing', 'Counter and party billing, with one-way export to Tally or Busy.'], ['Stock by godown', 'Live stock across godowns, transfers, low stock and expiry alerts.'], ['Salesman orders', 'Orders booked on the phone from the market, beat wise.'], ['Udhaar and collection', 'Party ledger, ageing and reminders on WhatsApp.'], ['Purchase and vendors', 'Purchase orders, rates and vendor dues.'], ['Owner reports', 'Sales, margin, stock value and outstanding, every day.']],
+    faq: [['Can my salesmen book orders from their phone?', 'Yes. Each salesman logs in on the phone, sees his own parties and beat, books the order and the office gets it at once for billing and dispatch.'], ['Does it handle batch, expiry, serial number or IMEI?', 'Yes, where your trade needs it. Pharma demos show batch and expiry, and the electronics demo shows IMEI and serial wise stock.']] },
+  fashion: { slug: 'fashion-online-stores', nav: 'Fashion & online stores', title: 'Online Store & Boutique Software with Live Demos | Virtelon', h1: ['Online stores and boutique systems', 'that sell and take orders.'],
+    desc: 'Online stores, design-your-own tools and boutique CRM for fashion brands, boutiques and uniform makers. Open the live demos.',
+    intro: 'A fashion business needs a store that looks good and a back office that keeps up. Virtelon builds online stores with catalogue and cart, tools where the customer designs the outfit or uniform, and a simple CRM for orders, fittings and customers.',
+    cov: [['Online store', 'Collections, product pages, cart and orders.'], ['Design your own', 'Customer picks fabric, colour, style and size with a live preview.'], ['Boutique CRM', 'Orders, measurements, fittings and delivery dates.']],
+    faq: [['Can customers place custom orders online?', 'Yes. The design-your-own demos show a customer choosing fabric, style, colours and size, and the order reaching the boutique with every detail.']] },
+  hosp: { slug: 'hotels-venues-restaurants', nav: 'Hotel & venue software', title: 'Banquet, Hotel & Restaurant Software (VenueOS) with Live Demos | Virtelon', h1: ['Hotel, banquet and restaurant software', 'so no enquiry is missed.'],
+    desc: 'VenueOS and OneView for banquets, resorts, hotels, homestays, caterers and restaurants: enquiries, bookings, event sheets, room board, billing and payments. Open the live demos.',
+    intro: 'Venues lose bookings when enquiries sit in a diary or a WhatsApp chat. Virtelon builds one place for every enquiry, date, quotation, booking, event sheet and payment, plus room boards, food orders and billing for hotels, homestays and restaurants.',
+    cov: [['Enquiry and follow-up', 'Every lead from call, WhatsApp or Instagram, assigned and followed up.'], ['Bookings and dates', 'Hall, lawn and room availability by date, without double booking.'], ['Quotations and event sheets', 'Package quotation, menu and the function sheet for the team.'], ['Rooms and check-in', 'Room board, check-in with ID, housekeeping and checkout bill.'], ['Restaurant and kitchen', 'Table orders, kitchen screen and billing.'], ['Payments', 'Advance, balance and reminders, event wise.']],
+    faq: [['Is it for one venue or many halls and lawns?', 'Both. The system is set up with your own halls, lawns, floors and rooms, and shows availability for each by date.'], ['Can my team use it on the phone during an event?', 'Yes. Event sheets, duty lists and payments open on the phone for the manager and staff on the floor.']] },
+  svc: { slug: 'clinics-schools-services', nav: 'Clinic, school & service software', title: 'Software for Clinics, Schools, Gyms & Service Businesses | Virtelon', h1: ['Software for clinics, schools and service businesses', 'that runs the daily work.'],
+    desc: 'Custom software for hospitals, dental clinics, labs, schools, coaching, gyms, travel agencies, builders, transporters and more. Open a live demo for your business.',
+    intro: 'Service businesses run on appointments, members, students, trips or sites, and each needs its own screens. Virtelon builds the daily system for your kind of work, with reminders on WhatsApp and a dashboard for the owner.',
+    cov: [['Appointments and bookings', 'Patients, members, students or customers with dates and slots.'], ['Fees and payments', 'Fees, instalments, renewals, receipts and dues.'], ['Reminders on WhatsApp', 'Renewal, appointment and payment reminders that go on their own.'], ['Staff and tasks', 'Who has to do what today, with attendance where needed.'], ['Sites, trips and jobs', 'Site reports, truck trips, job cards and their costs.'], ['Owner dashboard', 'Income, dues and work pending, every day.']],
+    faq: [['My business is not in this list. Can you still build it?', 'Yes. These demos show what is already built. Tell us how your business works and we will show a preview made for it.'], ['Can reminders go to customers automatically?', 'Yes. Renewal, appointment and payment reminders can go on WhatsApp on their own, and you can see what was sent.']] },
+  web: { slug: 'business-websites', nav: 'Business websites', title: 'Website Design for Hotels, Cafes, Clinics, Salons & Shops | Virtelon', h1: ['Business websites', 'that bring enquiries, not just visits.'],
+    desc: 'Fast, premium websites for hotels, resorts, cafes, restaurants, clinics, salons, gyms, coaching institutes and showrooms, with WhatsApp booking and enquiry. Open live sample websites.',
+    intro: 'A website should make a visitor call, book or message. Virtelon designs fast websites that look premium on the phone, show your work properly and send every enquiry straight to WhatsApp.',
+    cov: [['Made for the phone', 'Most visitors come from Instagram and Google on a phone, so that is where it looks best.'], ['WhatsApp enquiry and booking', 'Booking, table, appointment or price request in a few taps.'], ['Found on Google', 'Clean pages, fast loading and the right details for local search.']],
+    faq: [['Can I see a sample for my type of business?', 'Yes. The sample websites on this page are live. Open the one closest to your business, and we can show the same style with your name and photos.']] } };
+for (const g of GK) must(IND[g], 'no industry page data for group ' + g);
+
 const card = (d, n) => `<a class="dc" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}" data-q="${esc((d.t + ' ' + d.s + ' ' + G[d.g]).toLowerCase())}"${d.ext ? ' data-ext="1"' : ''}${n > 6 ? ' data-more="1"' : ''}>`
   + `<span class="shot">${d.shot ? `<img src="/assets/demos/thumbs/${esc(d.shot)}.webp" alt="${esc(d.t)} software demo screen" loading="lazy" decoding="async" width="640" height="400">` : `<span class="em" aria-hidden="true">${esc(d.ic)}</span>`}${d.live ? '<span class="lv">Live with a client</span>' : ''}</span>`
   + `<h4>${esc(d.t)}</h4><p>${esc(d.s)}</p></a>`;
 
 const groupsHtml = GK.map((g, gi) => {
   const list = ALL.filter(d => d.g === g);
-  return `<section class="grp" id="demos-${g}" data-g="${g}"><div class="gh"><h3><span class="mono gold">${pad(gi + 1)}</span> ${esc(G[g])}</h3><span class="mono mute">${list.length} demos</span></div>`
+  return `<section class="grp" id="demos-${g}" data-g="${g}"><div class="gh"><h3><span class="mono gold">${pad(gi + 1)}</span> ${esc(G[g])}</h3><a class="mono mute" href="/industries/${IND[g].slug}">${list.length} demos · see page →</a></div>`
     + `<div class="grid">${list.map((d, i) => card(d, i + 1)).join('')}</div>`
     + (list.length > 6 ? `<button class="more" type="button" data-n="${list.length}">Show all ${list.length} ${esc(G[g].toLowerCase())} demos</button>` : '') + '</section>';
 }).join('\n');
@@ -141,7 +176,12 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(22,23,23,.86);-webki
 #q{flex:1 1 300px;max-width:480px;padding:14px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font:500 16px Manrope,sans-serif}#q:focus{border-color:rgba(244,187,98,.6);outline:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chips a{font:400 12px/1.2 "IBM Plex Mono",monospace;padding:9px 14px;border-radius:999px;border:1px solid var(--line);color:#d6d1c5}.chips a:hover{border-color:rgba(244,187,98,.6);color:var(--gold)}
 .grp{margin-top:56px}.gh{display:flex;align-items:end;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.gh h3{font-size:clamp(22px,2.2vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.1}.gh h3 .mono{margin-right:8px;vertical-align:middle}
+.gh h3{font-size:clamp(22px,2.2vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.1}.gh h3 .mono{margin-right:8px;vertical-align:middle}.gh a:hover{color:var(--gold)}
+.crumb{color:var(--mute);font-size:14px}.crumb a:hover{color:var(--ink)}
+.ihero{padding:clamp(40px,6vw,84px) 0 0}.ihero h1{margin-top:16px;font-size:clamp(36px,5vw,72px);line-height:1;letter-spacing:-.045em;font-weight:300;text-wrap:balance;max-width:18ch}.ihero h1 b{font-weight:800}.ihero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}.cov li{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.cov b{display:block;font-size:18px;letter-spacing:-.02em}.cov span{display:block;margin-top:6px;color:var(--mute);font-size:14.5px}
+.others{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+@media (max-width:860px){.cov{grid-template-columns:minmax(0,1fr)}}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
 .dc{display:flex;flex-direction:column;padding:12px 12px 18px;border-radius:18px;border:1px solid var(--line);background:var(--card);transition:transform .25s,border-color .25s}
 .dc:hover{transform:translateY(-3px);border-color:rgba(244,187,98,.5)}
@@ -227,7 +267,7 @@ ${ldHtml}
 ${logoDefs}
 <header class="nav"><div class="wrap">
   <a class="brand" href="/" aria-label="Virtelon home">${V}Virtelon</a>
-  <nav aria-label="Main"><a href="#demos">Demos</a><a href="#all">Industries</a><a href="/solutions">Solutions</a><a href="/work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="/#all">Live demos</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/work">Work</a><a href="/products">Products</a><a href="/company">About Us</a><a href="/tools">Free Tools</a></nav>
   <a class="btn gold" href="/start">Start a Project</a>
 </div></header>
 <main>
@@ -301,7 +341,7 @@ ${groupsHtml}
 </main>
 <footer><div class="wrap">
   <a class="brand" href="/">${V}Virtelon</a>
-  <nav aria-label="Footer"><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/products">Products</a><a href="/work">Work</a><a href="/company">Company</a><a href="/tools">Free tools</a><a href="/start">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+  <nav aria-label="Footer">${GK.map(g => `<a href="/industries/${IND[g].slug}">${esc(IND[g].nav)}</a>`).join('')}<a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/products">Products</a><a href="/work">Work</a><a href="/company">Company</a><a href="/tools">Free tools</a><a href="/start">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
   <span>© 2026 Virtelon Private Limited · CIN U63122BR2025PTC073368</span>
 </div></footer>
 <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mf"><div class="mb"><b id="mt">Demo</b><a id="mo" href="#" target="_blank" rel="noopener">Open in new tab</a><button id="mx" type="button">Close</button></div></div></div>
@@ -311,3 +351,93 @@ ${groupsHtml}
 `;
 fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'index.html'), html);
 console.log(`build-home: home written, ${ALL.length} demos, ${FEAT.length} on the laptop, ${(html.length / 1024).toFixed(0)} KB`);
+
+// ---- industry pages ----
+const cut = (a, b) => html.slice(html.indexOf(a), html.indexOf(b) + b.length);
+const headerHtml = cut('<header class="nav">', '</header>'), footerHtml = cut('<footer>', '</footer>'), modalHtml = cut('<div id="modal"', '<script>').replace('<script>', '');
+const jsModal = `(function(){var d=document;d.documentElement.classList.remove('nojs');d.documentElement.classList.add('js');var modal=d.getElementById('modal'),mt=d.getElementById('mt'),mo=d.getElementById('mo'),mx=d.getElementById('mx'),last=null;
+function close(){modal.classList.remove('open');var f=modal.querySelector('iframe');if(f)f.remove();d.body.style.overflow='';if(last)last.focus()}
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dc');if(!a||a.dataset.ext||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();last=a;mt.textContent=a.dataset.t;mo.href=a.href;var f=d.createElement('iframe');f.title=a.dataset.t+' demo';f.src=a.href;modal.querySelector('.mf').appendChild(f);modal.classList.add('open');d.body.style.overflow='hidden';mx.focus()});
+mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});})();`;
+const jsonld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
+fs.mkdirSync(path.join(ROOT, 'hostinger-dist', 'industries'), { recursive: true });
+for (const g of GK) {
+  const I = IND[g], list = ALL.filter(d => d.g === g), url = 'https://virtelon.com/industries/' + I.slug;
+  must(I.title.length <= 75 && I.desc.length <= 200, 'title or description too long for ' + g);
+  const lds = [
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://virtelon.com/' }, { '@type': 'ListItem', position: 2, name: 'Industries', item: 'https://virtelon.com/industries' }, { '@type': 'ListItem', position: 3, name: I.nav, item: url }] },
+    { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url + '#page', url, name: I.title, description: I.desc, inLanguage: 'en-IN', isPartOf: { '@id': 'https://virtelon.com/#website' }, about: { '@id': 'https://virtelon.com/#organization' },
+      mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.t + ' demo', description: d.s, url: d.u })) } },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: I.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+  const page = `<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#181919">
+<title>${esc(I.title)}</title>
+<meta name="description" content="${esc(I.desc)}">
+<link rel="canonical" href="${url}">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:site_name" content="Virtelon"><meta property="og:type" content="website"><meta property="og:locale" content="en_IN">
+<meta property="og:title" content="${esc(I.title)}"><meta property="og:description" content="${esc(I.desc)}"><meta property="og:url" content="${url}">
+<meta property="og:image" content="https://virtelon.com/assets/social-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(I.title)}"><meta name="twitter:description" content="${esc(I.desc)}"><meta name="twitter:image" content="https://virtelon.com/assets/social-card.png">
+${lds.map(jsonld).join('\n')}
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>${css}</style>
+</head>
+<body>
+<a class="skip" href="#demos">Skip to demos</a>
+${logoDefs}
+${headerHtml}
+<main>
+<section class="ihero"><div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/industries">Industries</a> / ${esc(I.nav)}</nav>
+  <h1>${esc(I.h1[0])} <b>${esc(I.h1[1])}</b></h1>
+  <p class="lead">${esc(I.intro)}</p>
+  <div class="cta"><a class="btn gold" href="#demos">Open ${list.length} live demos</a><a class="btn" href="${esc(WA)}" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div></section>
+<section class="band" id="demos" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">${list.length} live demos, sample data</span>
+  <h2 class="h2">Open the one <b>closest to your business.</b></h2>
+  <div class="grid" style="margin-top:36px">${list.map(d => card(d, 1)).join('')}</div>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">What it covers</span>
+  <h2 class="h2">Made for the <b>daily work.</b></h2>
+  <ul class="cov">${I.cov.map(([h, p]) => `<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Questions owners ask</span>
+  <div class="faq">${I.faq.concat(faqs.slice(2, 5)).map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+</div></section>
+<section class="band"><div class="wrap">
+  <span class="mono lbl">Other industries</span>
+  <div class="others">${GK.filter(x => x !== g).map(x => `<a class="btn" href="/industries/${IND[x].slug}">${esc(IND[x].nav)}</a>`).join('')}<a class="btn" href="/#all">All ${ALL.length} demos</a></div>
+</div></section>
+<section class="band contact" id="contact"><div class="wrap">
+  <span class="mono lbl">Start a project</span>
+  <h2>Tell us how your business works.</h2>
+  <p class="lead">Two minutes, no obligation. We will come back with a preview made for your process and an honest view on scope.</p>
+  <div class="cta"><a class="btn gold" href="/start">Start a Project</a><a class="btn" href="${esc(WA)}" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div></section>
+</main>
+${footerHtml}
+${modalHtml}<script>${jsModal}</script>
+</body>
+</html>
+`;
+  fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'industries', I.slug + '.html'), page);
+}
+
+// sitemap: keep every existing URL, refresh the home date, add the industry pages
+const smPath = path.join(ROOT, 'hostinger-dist', 'sitemap.xml'), today = new Date().toISOString().slice(0, 10);
+let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/industries\/[^<]+<\/loc>.*?<\/url>/g, '')
+  .replace(/(<loc>https:\/\/virtelon\.com\/<\/loc><lastmod>)[^<]+/, '$1' + today);
+sm = sm.replace('</urlset>', GK.map(g => `  <url><loc>https://virtelon.com/industries/${IND[g].slug}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>\n`).join('') + '</urlset>');
+fs.writeFileSync(smPath, sm);
+console.log(`build-home: ${GK.length} industry pages + sitemap written`);
