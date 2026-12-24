@@ -246,6 +246,38 @@
    "shot": "embroidery-printing-oneview-demo"
   },
   {
+   "g": "mfg",
+   "ic": "🌻",
+   "t": "Oil mill & flour mill",
+   "s": "Seed and wheat purchase, crushing batches with recovery %, oil, cake and atta stock, dealer orders",
+   "u": "https://oil-flour-mill-oneview-demo.vercel.app",
+   "shot": "oil-flour-mill-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧶",
+   "t": "Knitting & dyeing unit",
+   "s": "Party programs, dye lots and lab dip, machine loading, chemical stock, job work bills",
+   "u": "https://knitting-dyeing-oneview-demo.vercel.app",
+   "shot": "knitting-dyeing-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🪣",
+   "t": "Paint & chemical manufacturer",
+   "s": "Formula batches, QC, pack wise stock by batch, dealer and project orders",
+   "u": "https://paint-chemical-maker-oneview-demo.vercel.app",
+   "shot": "paint-chemical-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🍦",
+   "t": "Ice cream & dairy products maker",
+   "s": "Milk collection with fat and SNF, batches, cold room expiry, route indents, deep freezers",
+   "u": "https://ice-cream-dairy-oneview-demo.vercel.app",
+   "shot": "ice-cream-dairy-oneview-demo"
+  },
+  {
    "g": "trade",
    "ic": "🛵",
    "t": "Mart online shop & delivery",
@@ -505,6 +537,47 @@
    "u": "https://fruit-vegetable-mandi-oneview-demo.vercel.app",
    "shot": "fruit-vegetable-mandi-oneview-demo",
    "k": "Fruit & vegetable mandi software"
+  },
+  {
+   "g": "trade",
+   "ic": "🚜",
+   "t": "Tractor dealer",
+   "s": "Enquiry to delivery, finance cases, chassis stock, workshop job cards, spare parts",
+   "u": "https://tractor-dealer-oneview-demo.vercel.app",
+   "shot": "tractor-dealer-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🚗",
+   "t": "Used car dealer",
+   "s": "Buy in, refurbish cost, margin per car, enquiries, RC transfer",
+   "u": "https://used-car-dealer-oneview-demo.vercel.app",
+   "shot": "used-car-dealer-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🛞",
+   "t": "Tyre dealer",
+   "s": "Size wise stock, fitment bills, fleet credit, warranty claims, company targets",
+   "u": "https://tyre-dealer-oneview-demo.vercel.app",
+   "shot": "tyre-dealer-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🔥",
+   "t": "Gas agency (LPG)",
+   "s": "Refill bookings, cash memo, delivery boys cash, cylinder stock, new connections",
+   "u": "https://gas-agency-oneview-demo.vercel.app",
+   "shot": "gas-agency-oneview-demo",
+   "k": "Gas agency software (LPG distributor)"
+  },
+  {
+   "g": "trade",
+   "ic": "📹",
+   "t": "CCTV and computer dealer",
+   "s": "Site survey, quotation, installation, serial stock, service tickets, AMC",
+   "u": "https://cctv-computer-oneview-demo.vercel.app",
+   "shot": "cctv-computer-oneview-demo"
   },
   {
    "g": "fashion",
