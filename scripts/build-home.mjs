@@ -112,13 +112,13 @@ const css = `
 @font-face{font-family:Manrope;src:url("/assets/fonts/manrope-latin.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
 @font-face{font-family:"Instrument Serif";src:url("/assets/fonts/instrument-serif-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url("/assets/fonts/ibm-plex-mono.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-:root{color-scheme:dark;--bg:#161717;--bg2:#111212;--card:#1c1d1d;--ink:#f4f0e7;--soft:#c9c4b8;--mute:#9d988d;--gold:#f4bb62;--line:rgba(244,240,231,.12);--pad:max(5vw,18px)}
+:root{color-scheme:dark;--bg:#181919;--bg2:#111212;--card:#1c1d1d;--ink:#f4f0e7;--soft:#c9c4b8;--mute:#9d988d;--gold:#f4bb62;--line:rgba(244,240,231,.12);--pad:max(5vw,18px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}img{max-width:100%;display:block}h1,h2,h3,h4,p,ul{margin:0}ul{padding:0;list-style:none}button{font:inherit;color:inherit;cursor:pointer}
 .wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
-.mono{font:400 12px/1.2 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+.mono{font:400 11.5px/1.2 "IBM Plex Mono",monospace;letter-spacing:.2em;text-transform:uppercase}
 .gold{color:var(--gold)}.mute{color:var(--mute)}
 .serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--gold)}
 .lbl{display:inline-flex;align-items:center;gap:12px;color:var(--mute)}.lbl::before{content:"";width:22px;height:1px;background:var(--gold)}
@@ -128,16 +128,19 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}h1,h2,h3,h
 .btn:hover{border-color:var(--ink)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1405}.btn.gold:hover{background:#ffd08a;border-color:#ffd08a}
 .ar{width:14px;height:14px;flex:none}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* Virtelon type: Manrope 800 headings, tight tracking, Instrument Serif italic in gold for the accent words, IBM Plex Mono labels (same as the existing virtelon.com pages) */
+h1,.h2,.lap h2,.mkt h2{font-weight:800!important;letter-spacing:-.035em!important}
+h1 b,.h2 b,.lap h2 b,.mkt h2 b{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--gold);letter-spacing:-.01em;font-size:1.06em}
 .band{padding:clamp(64px,8vw,120px) 0}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--gold);color:#1a1405;padding:10px 14px;border-radius:8px}
 
-header.nav{position:sticky;top:0;z-index:30;background:rgba(22,23,23,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.nav{position:sticky;top:0;z-index:30;background:rgba(24,25,25,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}.brand svg{width:30px;height:25px}
 .nav nav{display:flex;gap:26px;font-size:15px;color:var(--soft)}.nav nav a:hover{color:var(--ink)}
 .nav .btn{padding:10px 18px;font-size:14px}
 .hr{display:flex;align-items:center;gap:10px}.mbtn{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:none;place-items:center;align-content:center;gap:4px}.mbtn i{display:block;width:16px;height:2px;border-radius:2px;background:var(--ink)}
-@media (max-width:1080px){.mbtn{display:grid}.nav nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;padding:8px var(--pad) 16px;background:#161717;border-bottom:1px solid var(--line)}.nav nav a{padding:13px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink)}.nav nav a:last-child{border-bottom:0}.nav.mopen nav{display:flex}.nojs .mbtn{display:none}}
+@media (max-width:1080px){.mbtn{display:grid}.nav nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;padding:8px var(--pad) 16px;background:#181919;border-bottom:1px solid var(--line)}.nav nav a{padding:13px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink)}.nav nav a:last-child{border-bottom:0}.nav.mopen nav{display:flex}.nojs .mbtn{display:none}}
 @media (max-width:400px){.nav .btn{padding:9px 13px;font-size:13px}}
 
 .hero{position:relative;padding:clamp(48px,7vw,104px) 0 clamp(40px,5vw,72px);background:radial-gradient(900px 480px at 85% -10%,rgba(244,187,98,.13),transparent 62%),radial-gradient(700px 500px at -10% 110%,rgba(60,200,255,.06),transparent 60%)}
@@ -553,7 +556,7 @@ ${footerHtml}
   const vcss = `<style id="vh-css">
 @font-face{font-family:Manrope;src:url("/assets/fonts/manrope-latin.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
 body>nav,body>header,.mob-menu,body>footer{display:none!important}
-.vh{position:fixed;top:0;left:0;right:0;z-index:80;background:rgba(22,23,23,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(244,240,231,.12);font-family:Manrope,system-ui,sans-serif;color:#f4f0e7}
+.vh{position:fixed;top:0;left:0;right:0;z-index:80;background:rgba(24,25,25,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(244,240,231,.12);font-family:Manrope,system-ui,sans-serif;color:#f4f0e7}
 .vh *,.vf *{box-sizing:border-box}
 .vh-in{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px);height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .vh a,.vf a{color:inherit;text-decoration:none}
@@ -562,7 +565,7 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
 .vh-r{display:flex;align-items:center;gap:10px}
 .vh-cta{display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;background:#f4bb62;color:#1a1405!important;font-weight:700;font-size:14px;line-height:1.2;white-space:nowrap}
 .vh-mb{display:none;width:42px;height:42px;border-radius:50%;border:1px solid rgba(244,240,231,.25);background:none;place-items:center;align-content:center;gap:4px;padding:0;cursor:pointer}.vh-mb i{display:block;width:16px;height:2px;border-radius:2px;background:#f4f0e7}
-@media (max-width:1080px){.vh-mb{display:grid}.vh-links{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;padding:8px max(5vw,18px) 16px;background:#161717;border-bottom:1px solid rgba(244,240,231,.12);max-height:calc(100vh - 68px);overflow:auto}.vh-links a{padding:13px 0;border-bottom:1px solid rgba(244,240,231,.12);font-size:17px;color:#f4f0e7}.vh-links a:last-child{border-bottom:0}.vh.mopen .vh-links{display:flex}}
+@media (max-width:1080px){.vh-mb{display:grid}.vh-links{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;padding:8px max(5vw,18px) 16px;background:#181919;border-bottom:1px solid rgba(244,240,231,.12);max-height:calc(100vh - 68px);overflow:auto}.vh-links a{padding:13px 0;border-bottom:1px solid rgba(244,240,231,.12);font-size:17px;color:#f4f0e7}.vh-links a:last-child{border-bottom:0}.vh.mopen .vh-links{display:flex}}
 @media (max-width:400px){.vh-cta{padding:9px 13px;font-size:13px}}
 .vf{background:#111212;border-top:1px solid rgba(244,240,231,.12);color:#9d988d;font:13.5px/1.6 Manrope,system-ui,sans-serif;position:relative;z-index:2}
 .vf-in{max-width:1240px;margin:0 auto;padding:26px max(5vw,18px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px}
@@ -582,6 +585,7 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
     const head = `<!--vh-->${vcss}${pad}<!--/vh-->\n`;
     const top = `<!--vh-->${symbol}<div class="vh" id="vh" role="banner"><div class="vh-in"><a class="vh-brand" href="/" aria-label="Virtelon home">${V}Virtelon</a><div class="vh-links" role="navigation" aria-label="Main">${cur}</div><span class="vh-r"><a class="vh-cta" href="/start">Start a Project</a><button class="vh-mb" id="vh-mb" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></span></div></div><!--/vh-->\n`;
     const bot = `<!--vh--><div class="vf" role="contentinfo"><div class="vf-in"><a class="vh-brand" href="/">${V}Virtelon</a><div class="vf-links">${flinks}</div><span>© 2026 Virtelon Private Limited · CIN U63122BR2025PTC073368</span></div></div>${vjs}<!--/vh-->\n`;
+    t = t.split('Hi%20Virtelon%2C%20I%27d%20like%20to%20build%20something').join(encodeURIComponent("Hey Virtelon, I'd like to build something for my business.").replace(/'/g, '%27'));
     t = t.replace('</head>', head + '</head>').replace(/<body[^>]*>/, m => m + '\n' + top).replace('</body>', bot + '</body>');
     fs.writeFileSync(fp, t); n++;
   }
