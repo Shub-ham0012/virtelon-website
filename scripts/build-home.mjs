@@ -27,7 +27,7 @@ for (const d of ALL) {
 const FEAT = ALL.filter(d => d.feat).sort((a, b) => a.feat - b.feat);
 must(FEAT.length >= 4 && FEAT.every(d => d.shot && d.d), 'laptop demos need a screenshot and a description');
 
-const WA = 'https://wa.me/919220245244?text=' + encodeURIComponent('Hi Virtelon, I want to see a demo for my business');
+const WA = 'https://wa.me/919220245244?text=' + encodeURIComponent("Hey Virtelon, I'd like to build something for my business.");
 const V = '<svg viewBox="0 0 397 326" aria-hidden="true"><use href="#vlogo"/></svg>';
 const ARROW = '<svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const SHORT = { mfg: 'Manufacturing', trade: 'Trading & retail', fashion: 'Fashion & stores', hosp: 'Hotels, venues & food', svc: 'Services', web: 'Websites' };
@@ -37,7 +37,7 @@ const engines = [
   ['AI & automation', 'WhatsApp assistants, follow-up reminders and reports that run on their own, so no enquiry is missed and no number has to be asked for.', ['WhatsApp', 'AI assistants', 'Auto reminders', 'Daily reports']],
   ['Websites & apps', 'Fast websites, online stores and mobile-friendly apps that bring enquiries, take orders and bookings, and look premium.', ['Websites', 'Online stores', 'Booking', 'Web apps']],
   ['Digital marketing', 'Monthly social media handled for you: reels, posts and stories planned, shot, edited and posted, plus Meta ads that bring enquiries to your WhatsApp.', ['Reels', 'Posts & stories', 'Shoots', 'Meta ads']]];
-const WAM = 'https://wa.me/919220245244?text=' + encodeURIComponent('Hi Virtelon, I want to know about monthly digital marketing for my business');
+const WAM = 'https://wa.me/919220245244?text=' + encodeURIComponent('Hey Virtelon, I need help with my digital marketing.');
 const MK = [['Reels every month', 'Planned, shot, edited and posted for you.'], ['Posts and stories', 'Designed in your brand look, on a fixed calendar.'], ['Shoot at your place', 'Our team comes for photo and video shoots in the bigger plans.'], ['Meta ads', 'Instagram and Facebook ads that open a WhatsApp chat with you.'], ['Profile and account setup', 'Instagram profile revamp, Meta account fix, pixel and catalogue.'], ['Same team as your software', 'Leads from ads can land in your CRM, so follow-up does not slip.']];
 const steps = [['Understand', 'You explain your process on a call. We note every step, person and pain point.'], ['Show', 'You see a working preview with your own flow before paying for the full build.'], ['Build', 'We build in visible parts. You test each part on your phone as it is ready.'], ['Go live', 'Your team is trained, old data is moved in and the system goes live.'], ['Support', 'We stay on for fixes, changes and new modules as the business grows.']];
 const faqs = [
