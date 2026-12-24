@@ -169,6 +169,22 @@
    "shot": "handicraft-export-oneview-demo"
   },
   {
+   "g": "mfg",
+   "ic": "🐔",
+   "t": "Poultry farm (broiler)",
+   "s": "Shed wise flocks, daily mortality and feed entry, bird sale by weight, trader khata, flock wise profit",
+   "u": "https://poultry-farm-oneview-demo.vercel.app",
+   "shot": "poultry-farm-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🪨",
+   "t": "Stone crusher",
+   "s": "Weighbridge slips with tare, gross and net, material wise sale, party khata, daily production, cost per tonne",
+   "u": "https://stone-crusher-oneview-demo.vercel.app",
+   "shot": "stone-crusher-oneview-demo"
+  },
+  {
    "g": "trade",
    "ic": "🛵",
    "t": "Mart online shop & delivery",
@@ -332,6 +348,46 @@
    "s": "Counter billing, farmer udhaar khata till harvest, lot and expiry stock, village wise dues",
    "u": "https://khad-beej-oneview-demo.vercel.app",
    "shot": "khad-beej-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "⛽",
+   "t": "Petrol pump",
+   "s": "Shift wise nozzle readings, cash tally with short or excess, credit party slips and bill, tank stock",
+   "u": "https://petrol-pump-oneview-demo.vercel.app",
+   "shot": "petrol-pump-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "💊",
+   "t": "Medical store / chemist",
+   "s": "Counter billing with batch and expiry, rack wise stock, expiry returns, patient refill reminders",
+   "u": "https://medical-store-oneview-demo.vercel.app",
+   "shot": "medical-store-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🧩",
+   "t": "Tiles, marble & sanitary showroom",
+   "s": "Box calculator by room size, quotation to site delivery, shade lot wise stock, balance to collect",
+   "u": "https://tiles-marble-oneview-demo.vercel.app",
+   "shot": "tiles-marble-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🪵",
+   "t": "Plywood, laminate & timber merchant",
+   "s": "Quotation to delivery, sheet and design wise stock, carpenter commission khata, balance to collect",
+   "u": "https://plywood-timber-oneview-demo.vercel.app",
+   "shot": "plywood-timber-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "👓",
+   "t": "Optical store",
+   "s": "Spectacle orders with eye power, lens lab tracking, ready message, frame stock, eye test recall",
+   "u": "https://optical-store-oneview-demo.vercel.app",
+   "shot": "optical-store-oneview-demo"
   },
   {
    "g": "fashion",
@@ -657,6 +713,14 @@
    "s": "Chair-wise appointments, tooth chart, treatment plans, prescriptions, X-rays, instalments, lab work",
    "u": "https://dental-oneview-demo.vercel.app",
    "shot": "dental-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🛡️",
+   "t": "Security & manpower agency",
+   "s": "Client sites and deployment, guard attendance, monthly bill by duties, salary sheet, verification",
+   "u": "https://security-agency-oneview-demo.vercel.app",
+   "shot": "security-agency-oneview-demo"
   },
   {
    "g": "web",
