@@ -84,7 +84,7 @@ const IND = {
 for (const g of GK) must(IND[g], 'no industry page data for group ' + g);
 
 const card = (d, n) => `<a class="dc" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}" data-q="${esc((d.t + ' ' + d.s + ' ' + G[d.g]).toLowerCase())}"${d.ext ? ' data-ext="1"' : ''}${n > 6 ? ' data-more="1"' : ''}>`
-  + `<span class="shot">${d.shot ? `<img src="/assets/demos/thumbs/${esc(d.shot)}.webp" alt="${esc(d.t)} software demo screen" loading="lazy" decoding="async" width="640" height="400">` : `<span class="em" aria-hidden="true">${esc(d.ic)}</span>`}${d.live ? '<span class="lv">Live with a client</span>' : ''}</span>`
+  + `<span class="shot">${d.shot ? `<img src="/assets/demos/thumbs/${esc(d.shot)}.webp" alt="${esc(d.t)}: demo screenshot" loading="lazy" decoding="async" width="640" height="400">` : `<span class="em" aria-hidden="true">${esc(d.ic)}</span>`}${d.live ? '<span class="lv">Live with a client</span>' : ''}</span>`
   + `<h4>${esc(d.t)}</h4><p>${esc(d.s)}</p></a>`;
 
 const groupsHtml = GK.map((g, gi) => {
@@ -99,12 +99,12 @@ const SHOTS = ALL.filter(d => d.shot);
 const TABS = [['top', 'Top picks', FEAT]].concat(GK.map(g => [g, SHORT[g], SHOTS.filter(d => d.g === g)])).filter(t => t[2].length);
 const slideA = (d, i) => `<a class="sc open" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}"><img ${i ? 'loading="lazy" decoding="async"' : 'fetchpriority="high"'} src="/assets/demos/shots/${esc(d.shot)}.webp" alt="${esc(d.t)}: ${esc(d.s)}" width="1280" height="800"></a>`;
 const screens = FEAT.map(slideA).join('');
-const tabs = TABS.map(([k, name, list], i) => `<button type="button" role="tab" data-k="${k}" aria-selected="${i ? 'false' : 'true'}">${esc(name)} <span>${list.length}</span></button>`).join('');
+const tabs = TABS.map(([k, name, list], i) => `<button type="button" role="tab" data-k="${k}" aria-selected="${i ? 'false' : 'true'}">${esc(name)}</button>`).join('');
 const LAPDATA = JSON.stringify({ tabs: Object.fromEntries(TABS.map(([k, , list]) => [k, list.map(d => SHOTS.indexOf(d))])), d: SHOTS.map(d => [d.t, d.d || d.s, d.u, d.shot, SHORT[d.g]]) }).replace(/</g, '\\u003c');
 
 const ld = [
   { '@context': 'https://schema.org', '@type': 'ItemList', '@id': 'https://virtelon.com/#demos', name: 'Virtelon live software demos by industry', numberOfItems: ALL.length,
-    itemListElement: ALL.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.t + ' software demo', description: d.s, url: d.u })) },
+    itemListElement: ALL.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.t + ' demo', description: d.s, url: d.u })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', '@id': 'https://virtelon.com/#faq', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 const ldHtml = ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
 
