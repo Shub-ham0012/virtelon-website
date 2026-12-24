@@ -83,7 +83,8 @@
    "ic": "🧯",
    "t": "Fire safety, uPVC & glass company",
    "s": "Site projects, factory job cards, AMC, warranty",
-   "u": "https://steelium-oneview-demo.vercel.app"
+   "u": "https://steelium-oneview-demo.vercel.app",
+   "shot": "steelium-oneview-demo"
   },
   {
    "g": "mfg",
@@ -302,7 +303,8 @@
    "ic": "🔧",
    "t": "Auto spare parts (6,000+ SKUs)",
    "s": "Part no. search, GST bill, job cards, rack location",
-   "u": "https://spare-parts-oneview-demo.vercel.app"
+   "u": "https://spare-parts-oneview-demo.vercel.app",
+   "shot": "spare-parts-oneview-demo"
   },
   {
    "g": "trade",
@@ -346,7 +348,8 @@
    "ic": "🧵",
    "t": "Textile & fabric trading",
    "s": "Rolls, orders, party ledger",
-   "u": "https://oneview-denim-demo.vercel.app"
+   "u": "https://oneview-denim-demo.vercel.app",
+   "shot": "oneview-denim-demo"
   },
   {
    "g": "trade",
@@ -519,7 +522,8 @@
    "ic": "🎽",
    "t": "Design your own uniform",
    "s": "Pick garment, colours, logo, live preview",
-   "u": "https://essay-uniform-designer.vercel.app"
+   "u": "https://essay-uniform-designer.vercel.app",
+   "shot": "essay-uniform-designer"
   },
   {
    "g": "fashion",
@@ -689,7 +693,8 @@
    "ic": "💄",
    "t": "Salon & bridal studio CRM",
    "s": "Leads, bookings, bridal slots",
-   "u": "https://virtelon-growthos-bridal.vercel.app"
+   "u": "https://virtelon-growthos-bridal.vercel.app",
+   "shot": "virtelon-growthos-bridal"
   },
   {
    "g": "svc",
@@ -720,7 +725,8 @@
    "ic": "🛋️",
    "t": "Interior design studio",
    "s": "Leads, projects, site progress, client approvals",
-   "u": "https://virtelon-interior-os.vercel.app"
+   "u": "https://virtelon-interior-os.vercel.app",
+   "shot": "virtelon-interior-os"
   },
   {
    "g": "svc",
@@ -942,7 +948,8 @@
    "ic": "🛶",
    "t": "Riverside resort website",
    "s": "Stays, experiences, booking",
-   "u": "https://the-boat-house-demo.vercel.app"
+   "u": "https://the-boat-house-demo.vercel.app",
+   "shot": "the-boat-house-demo"
   },
   {
    "g": "web",
@@ -1046,7 +1053,8 @@
    "ic": "💇",
    "t": "Unisex salon website",
    "s": "Hair, skin, makeup services",
-   "u": "https://mitusha-salon-patna.vercel.app"
+   "u": "https://mitusha-salon-patna.vercel.app",
+   "shot": "mitusha-salon-patna"
   },
   {
    "g": "web",
@@ -1097,7 +1105,8 @@
    "ic": "🌾",
    "t": "Rice exporter website",
    "s": "Varieties, packing, 3-tap price on WhatsApp",
-   "u": "https://mor-rice-samples.vercel.app/a/"
+   "u": "https://mor-rice-samples.vercel.app/a/",
+   "shot": "mor-rice-samples"
   },
   {
    "g": "web",
