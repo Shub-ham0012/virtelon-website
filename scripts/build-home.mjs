@@ -1,0 +1,313 @@
+// Home page: a simple, fast, static page. A laptop stays on screen while you scroll and our demos open on it one by one;
+// below it every live demo is listed by industry as plain HTML (good for search engines).
+// Source: home/demos.json (all demos), home/seo-head.html (title, description, canonical, Open Graph, JSON-LD of the home URL),
+// home/vlogo.defs.svg (logo). Output: hostinger-dist/index.html only.  Run: npm run build:home
+// Do not run `npm run build` or `npm run seo:audit` afterwards: build-hostinger.mjs recreates hostinger-dist from the old
+// root index.html and would drop this page, assets/demos and the privacy/terms pages.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
+const must = (ok, msg) => { if (!ok) { console.error('build-home: ' + msg); process.exit(1); } };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pad = n => String(n).padStart(2, '0');
+
+const data = JSON.parse(read('home/demos.json'));
+const head = read('home/seo-head.html').trim();
+const logoDefs = read('home/vlogo.defs.svg').trim();
+must(head.includes('<title>') && head.includes('rel="canonical"') && head.includes('application/ld+json'), 'SEO head is incomplete');
+
+const G = data.groups, GK = Object.keys(G), ALL = data.demos;
+for (const d of ALL) {
+  must(d.g in G && d.t && d.s && /^https:\/\//.test(d.u), 'bad demo entry: ' + JSON.stringify(d));
+  if (d.shot) for (const dir of ['shots', 'thumbs']) must(fs.existsSync(path.join(ROOT, 'hostinger-dist/assets/demos', dir, d.shot + '.webp')), 'missing screenshot: ' + dir + '/' + d.shot);
+}
+const FEAT = ALL.filter(d => d.feat).sort((a, b) => a.feat - b.feat);
+must(FEAT.length >= 4 && FEAT.every(d => d.shot && d.d), 'laptop demos need a screenshot and a description');
+
+const WA = 'https://wa.me/919220245244?text=' + encodeURIComponent('Hi Virtelon, I want to see a demo for my business');
+const V = '<svg viewBox="0 0 397 326" aria-hidden="true"><use href="#vlogo"/></svg>';
+const ARROW = '<svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const SHORT = { mfg: 'Manufacturing', trade: 'Trading & retail', fashion: 'Fashion & stores', hosp: 'Hotels, venues & food', svc: 'Services', web: 'Websites' };
+
+const engines = [
+  ['Business systems', 'CRM, ERP, billing, stock and owner dashboards made for how your business actually runs, so Excel sheets and WhatsApp groups stop being the system.', ['CRM', 'ERP / MIS', 'Billing & stock', 'Owner dashboard']],
+  ['AI & automation', 'WhatsApp assistants, follow-up reminders and reports that run on their own, so no enquiry is missed and no number has to be asked for.', ['WhatsApp', 'AI assistants', 'Auto reminders', 'Daily reports']],
+  ['Websites & apps', 'Fast websites, online stores and mobile-friendly apps that bring enquiries, take orders and bookings, and look premium.', ['Websites', 'Online stores', 'Booking', 'Web apps']]];
+const steps = [['Understand', 'You explain your process on a call. We note every step, person and pain point.'], ['Show', 'You see a working preview with your own flow before paying for the full build.'], ['Build', 'We build in visible parts. You test each part on your phone as it is ready.'], ['Go live', 'Your team is trained, old data is moved in and the system goes live.'], ['Support', 'We stay on for fixes, changes and new modules as the business grows.']];
+const faqs = [
+  ['What does Virtelon build?', 'Virtelon builds custom software for businesses: CRM, ERP, billing and stock systems, owner dashboards, WhatsApp and AI automation, websites and online stores. Every system is made around the way that business already works.'],
+  ['Can I see a demo for my type of business?', `Yes. There are ${ALL.length} live demos on this page, grouped by industry: manufacturing, trading and retail, hotels and venues, clinics, schools, services and websites. Each one opens in the browser with sample data. If your business is not listed, message us on WhatsApp and we will show you a matching one.`],
+  ['Will it work with Tally or Busy?', 'Yes, for accounting we keep Tally or Busy as it is. Bills and entries made in the system can be exported one way into Tally or Busy, so your accountant keeps working the same way.'],
+  ['Is it a ready-made product or custom made?', 'It is custom made. We start from a proven base for your industry, then change screens, steps, roles and reports to match your process, so your team does not have to change how it works.'],
+  ['Does it work on a phone?', 'Yes. Everything we build opens on a phone, tablet and computer. Owners usually check the dashboard on the phone, and staff use the screens meant for their role.'],
+  ['Where is Virtelon based and who can work with you?', 'Virtelon Private Limited is an Indian company that works remote-first with businesses across India and abroad. Calls, previews and support all happen online, and we visit on site when a project needs it.']];
+
+const card = (d, n) => `<a class="dc" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}" data-q="${esc((d.t + ' ' + d.s + ' ' + G[d.g]).toLowerCase())}"${d.ext ? ' data-ext="1"' : ''}${n > 6 ? ' data-more="1"' : ''}>`
+  + `<span class="shot">${d.shot ? `<img src="/assets/demos/thumbs/${esc(d.shot)}.webp" alt="${esc(d.t)} software demo screen" loading="lazy" decoding="async" width="640" height="400">` : `<span class="em" aria-hidden="true">${esc(d.ic)}</span>`}${d.live ? '<span class="lv">Live with a client</span>' : ''}</span>`
+  + `<h4>${esc(d.t)}</h4><p>${esc(d.s)}</p></a>`;
+
+const groupsHtml = GK.map((g, gi) => {
+  const list = ALL.filter(d => d.g === g);
+  return `<section class="grp" id="demos-${g}" data-g="${g}"><div class="gh"><h3><span class="mono gold">${pad(gi + 1)}</span> ${esc(G[g])}</h3><span class="mono mute">${list.length} demos</span></div>`
+    + `<div class="grid">${list.map((d, i) => card(d, i + 1)).join('')}</div>`
+    + (list.length > 6 ? `<button class="more" type="button" data-n="${list.length}">Show all ${list.length} ${esc(G[g].toLowerCase())} demos</button>` : '') + '</section>';
+}).join('\n');
+
+const slides = FEAT.map((d, i) => `<article class="sl${i ? '' : ' on'}" data-i="${i}">`
+  + `<span class="mono gold">${pad(i + 1)} / ${pad(FEAT.length)} · ${esc(SHORT[d.g])}</span><h3>${esc(d.t)}</h3><p>${esc(d.d)}</p>`
+  + `<ul class="tags">${d.s.split(/,\s*/).slice(0, 5).map(t => `<li>${esc(t)}</li>`).join('')}</ul>`
+  + `<a class="btn gold open" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}">Open live demo ${ARROW}</a></article>`).join('\n');
+const screens = FEAT.map((d, i) => `<img class="sc${i ? '' : ' on'}" ${i < 2 ? 'src' : 'data-src'}="/assets/demos/shots/${esc(d.shot)}.webp" alt="${esc(d.t)}: ${esc(d.s)}" width="1280" height="800"${i ? ' decoding="async"' : ' fetchpriority="high"'}>`).join('');
+
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'ItemList', '@id': 'https://virtelon.com/#demos', name: 'Virtelon live software demos by industry', numberOfItems: ALL.length,
+    itemListElement: ALL.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.t + ' software demo', description: d.s, url: d.u })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', '@id': 'https://virtelon.com/#faq', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+const ldHtml = ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
+
+const css = `
+@font-face{font-family:Manrope;src:url("/assets/fonts/manrope-latin.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("/assets/fonts/instrument-serif-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/assets/fonts/ibm-plex-mono.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{color-scheme:dark;--bg:#161717;--bg2:#111212;--card:#1c1d1d;--ink:#f4f0e7;--soft:#c9c4b8;--mute:#9d988d;--gold:#f4bb62;--line:rgba(244,240,231,.12);--pad:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}h1,h2,h3,h4,p,ul{margin:0}ul{padding:0;list-style:none}button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.mono{font:400 12px/1.2 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+.gold{color:var(--gold)}.mute{color:var(--mute)}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--gold)}
+.lbl{display:inline-flex;align-items:center;gap:12px;color:var(--mute)}.lbl::before{content:"";width:22px;height:1px;background:var(--gold)}
+.h2{margin-top:14px;font-size:clamp(34px,4.6vw,64px);line-height:1.03;letter-spacing:-.04em;font-weight:300;text-wrap:balance}.h2 b{font-weight:800}
+.lead{font-size:clamp(16px,1.3vw,18px);color:var(--soft);max-width:56ch;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;border:1px solid rgba(244,240,231,.28);font-weight:700;font-size:15px;line-height:1.2;background:none;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{border-color:var(--ink)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1405}.btn.gold:hover{background:#ffd08a;border-color:#ffd08a}
+.ar{width:14px;height:14px;flex:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(64px,8vw,120px) 0}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--gold);color:#1a1405;padding:10px 14px;border-radius:8px}
+
+header.nav{position:sticky;top:0;z-index:30;background:rgba(22,23,23,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}.brand svg{width:30px;height:25px}
+.nav nav{display:flex;gap:26px;font-size:15px;color:var(--soft)}.nav nav a:hover{color:var(--ink)}
+.nav .btn{padding:10px 18px;font-size:14px}
+@media (max-width:860px){.nav nav{display:none}}
+
+.hero{position:relative;padding:clamp(48px,7vw,104px) 0 clamp(40px,5vw,72px);background:radial-gradient(900px 480px at 85% -10%,rgba(244,187,98,.13),transparent 62%),radial-gradient(700px 500px at -10% 110%,rgba(60,200,255,.06),transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:40px;align-items:center}
+.hero h1{margin-top:18px;font-size:clamp(40px,6vw,86px);line-height:.98;letter-spacing:-.05em;font-weight:300;text-wrap:balance}.hero h1 b{font-weight:800}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .big{width:100%;max-width:340px;justify-self:end;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.facts div{display:grid;gap:4px}.facts b{font-size:clamp(24px,2.4vw,32px);font-weight:800;letter-spacing:-.03em;line-height:1}.facts span{color:var(--mute);font-size:14px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .big{display:none}}
+
+/* laptop that stays while you scroll */
+.lap{position:relative;background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lap .pin{position:sticky;top:68px;height:calc(100vh - 68px);height:calc(100svh - 68px);display:grid;align-items:center;overflow:hidden}
+.lap .wrap{width:100%;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr);gap:clamp(24px,4vw,64px);align-items:center}
+.lap .txt{position:relative;min-height:400px}
+.sl{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .35s,transform .35s,visibility 0s .35s}
+.sl.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .35s}
+.sl h3{margin-top:14px;font-size:clamp(28px,3.2vw,46px);line-height:1.05;letter-spacing:-.04em;font-weight:800;text-wrap:balance}
+.sl p{margin-top:14px;color:var(--soft);font-size:clamp(15px,1.25vw,18px);max-width:42ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}.tags li{font:400 11px/1.2 "IBM Plex Mono",monospace;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:#d6d1c5}
+.sl .btn{margin-top:22px}
+.device{position:relative}
+.device .lid{position:relative;border-radius:18px 18px 0 0;padding:14px 14px 16px;background:linear-gradient(160deg,#2c2d2e,#0c0d0d);border:1px solid #3a3b3c;border-bottom:0;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.device .lid::before{content:"";position:absolute;left:50%;top:5px;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:#3d4043}
+.device .screen{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#0c0d0d;display:block}
+.sc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;opacity:0;transition:opacity .4s}.sc.on{opacity:1}
+.device .base{position:relative;height:16px;margin:0 -7%;border-radius:2px 2px 14px 14px;background:linear-gradient(#d7d6d1,#8d8c88 45%,#4a4a48);box-shadow:0 18px 30px rgba(0,0,0,.5)}
+.device .base::before{content:"";position:absolute;left:50%;top:0;width:16%;height:6px;transform:translateX(-50%);border-radius:0 0 8px 8px;background:#6f6e6b}
+.lap .rail{position:absolute;left:0;right:0;bottom:18px}.lap .rail .wrap{display:flex;grid-template-columns:none;align-items:center;justify-content:space-between;gap:16px}
+.dots{display:flex;gap:6px}.dots button{width:26px;height:18px;padding:0;border:0;background:none}.dots button::before{content:"";display:block;height:3px;border-radius:3px;background:rgba(244,240,231,.2);transition:background .2s}.dots button.on::before{background:var(--gold)}
+.rail a{color:var(--mute);font-size:14px}.rail a:hover{color:var(--ink)}
+@media (max-width:860px){.lap .pin{align-items:start;padding-top:18px}.lap .wrap{grid-template-columns:minmax(0,1fr);gap:18px}.device{order:-1;margin:0 5%}.device .lid{padding:8px 8px 10px;border-radius:12px 12px 0 0}.device .base{height:10px}.lap .txt{min-height:300px}.sl{justify-content:flex-start}.sl h3{margin-top:10px}.sl p{margin-top:10px}.tags{margin-top:12px}.tags li:nth-child(n+4){display:none}.sl .btn{margin-top:16px}.rail a{display:none}.lap .rail{bottom:12px}}
+@media (max-height:560px){.tags{display:none}}
+.nojs .lap .pin{position:static;height:auto;padding:48px 0}.nojs .lap .txt{min-height:0}.nojs .sl{position:static;opacity:1;visibility:visible;transform:none;margin-bottom:36px}.nojs .lap .rail{display:none}
+
+.eng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.eng article{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.eng h3{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-top:10px}.eng p{margin-top:10px;color:var(--soft)}
+@media (max-width:860px){.eng{grid-template-columns:minmax(0,1fr)}}
+
+.find{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
+#q{flex:1 1 300px;max-width:480px;padding:14px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font:500 16px Manrope,sans-serif}#q:focus{border-color:rgba(244,187,98,.6);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chips a{font:400 12px/1.2 "IBM Plex Mono",monospace;padding:9px 14px;border-radius:999px;border:1px solid var(--line);color:#d6d1c5}.chips a:hover{border-color:rgba(244,187,98,.6);color:var(--gold)}
+.grp{margin-top:56px}.gh{display:flex;align-items:end;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.gh h3{font-size:clamp(22px,2.2vw,30px);font-weight:800;letter-spacing:-.03em;line-height:1.1}.gh h3 .mono{margin-right:8px;vertical-align:middle}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
+.dc{display:flex;flex-direction:column;padding:12px 12px 18px;border-radius:18px;border:1px solid var(--line);background:var(--card);transition:transform .25s,border-color .25s}
+.dc:hover{transform:translateY(-3px);border-color:rgba(244,187,98,.5)}
+.dc .shot{position:relative;display:grid;place-items:center;aspect-ratio:16/10;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(rgba(60,200,255,.05) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(60,200,255,.05) 1px,transparent 1px) 0 0/28px 28px,#101212}
+.dc img{width:100%;height:100%;object-fit:cover;object-position:top left}.dc .em{font-size:48px;line-height:1}
+.dc .lv{position:absolute;right:8px;top:8px;padding:4px 9px;border-radius:999px;background:var(--gold);color:#1a1405;font:400 10px/1.2 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+.dc h4{margin:14px 4px 0;font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.2}.dc p{margin:6px 4px 0;color:#a9a498;font-size:14px;line-height:1.5}
+.js .grp:not(.open) .dc[data-more]{display:none}.js .searching .dc[data-more]{display:flex}.dc[hidden],.grp[hidden],.searching .more{display:none!important}
+.more{margin-top:20px;padding:11px 20px;border-radius:999px;border:1px solid var(--line);background:none;font-weight:700;font-size:14px;color:var(--soft)}.more:hover{border-color:var(--gold);color:var(--gold)}
+.nojs .more{display:none}
+#none{margin-top:40px;color:var(--soft)}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid{gap:12px}.dc{padding:8px 8px 14px;border-radius:14px}.dc h4{font-size:15px;margin-top:10px}.dc p{font-size:12.5px}.dc .em{font-size:36px}}
+
+.steps{list-style:none;padding:0;margin-bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:44px;counter-reset:s}
+.steps li{padding-top:18px;border-top:1px solid var(--line);counter-increment:s}.steps li::before{content:"0" counter(s);font:400 12px "IBM Plex Mono",monospace;color:var(--gold)}
+.steps h3{font-size:20px;font-weight:800;letter-spacing:-.02em;margin-top:8px}.steps p{margin-top:6px;color:var(--mute);font-size:14.5px}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.view p{font-size:clamp(24px,3.2vw,44px);line-height:1.2;letter-spacing:-.03em;font-weight:300;max-width:26ch;max-width:min(100%,28em);text-wrap:balance;margin-top:18px}
+.faq{margin-top:36px;border-top:1px solid var(--line);max-width:900px}
+.faq details{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-size:clamp(17px,1.5vw,20px);font-weight:700;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--gold);font-weight:400;font-size:22px;line-height:1}.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 22px;color:var(--soft);max-width:70ch}
+.contact{background:var(--bg2);border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(40px,7vw,104px);line-height:.95;letter-spacing:-.05em;font-weight:800;margin-top:14px;text-wrap:balance}
+.contact .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
+.ways a{display:grid;gap:8px;padding:20px;border:1px solid var(--line);border-radius:16px}.ways a:hover{border-color:rgba(244,187,98,.5)}.ways strong{font-size:clamp(16px,1.6vw,20px);overflow-wrap:anywhere}
+@media (max-width:760px){.ways{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--bg2);border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px;padding-top:26px;padding-bottom:26px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}footer a:hover{color:var(--ink)}footer .brand{color:var(--ink);font-size:17px}footer .brand svg{width:26px;height:22px}
+
+#modal{position:fixed;inset:0;z-index:60;display:none;padding:clamp(8px,2.5vw,32px);background:rgba(5,6,7,.84)}#modal.open{display:grid}
+.mf{display:flex;flex-direction:column;width:100%;height:100%;max-width:1500px;margin:auto;border-radius:14px;overflow:hidden;border:1px solid #3a3b3c;background:#0f1010}
+.mb{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px}.mb b{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.mb a{color:var(--gold);white-space:nowrap}.mb button{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:none}
+#modal iframe{flex:1;width:100%;border:0;background:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+`;
+
+const js = `
+(function(){
+var d=document,root=d.documentElement;root.classList.remove('nojs');root.classList.add('js');
+/* laptop: the demo on the screen follows the scroll position */
+var lap=d.getElementById('laptop'),sl=[].slice.call(lap.querySelectorAll('.sl')),sc=[].slice.call(lap.querySelectorAll('.sc')),dots=d.getElementById('dots'),n=sl.length,cur=0,tick=0;
+lap.style.height='calc('+(n*62)+'vh + 100vh)';
+dots.innerHTML=sl.map(function(s,i){return '<button type="button" aria-label="Demo '+(i+1)+'"'+(i?'':' class="on"')+'></button>'}).join('');
+var db=[].slice.call(dots.children);
+function load(i){var im=sc[i];if(im&&im.dataset.src){im.src=im.dataset.src;im.removeAttribute('data-src')}}
+function show(i){if(i===cur)return;load(i);load(i+1);[sl,sc,db].forEach(function(a){a[cur].classList.remove('on');a[i].classList.add('on')});cur=i}
+function onScroll(){tick=0;var r=lap.getBoundingClientRect(),span=lap.offsetHeight-innerHeight;if(span<=0)return;var p=Math.min(.9999,Math.max(0,-r.top/span));show(Math.floor(p*n))}
+addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(onScroll)},{passive:true});addEventListener('resize',onScroll);onScroll();
+dots.addEventListener('click',function(e){var i=db.indexOf(e.target.closest('button'));if(i<0)return;var span=lap.offsetHeight-innerHeight;scrollTo({top:lap.getBoundingClientRect().top+scrollY+span*(i+.5)/n})});
+/* a demo opens over the page; the link still works on its own (new tab) if this script does not run */
+var modal=d.getElementById('modal'),mt=d.getElementById('mt'),mo=d.getElementById('mo'),mx=d.getElementById('mx'),last=null;
+function close(){modal.classList.remove('open');var f=modal.querySelector('iframe');if(f)f.remove();d.body.style.overflow='';if(last)last.focus()}
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dc,a.open');if(!a||a.dataset.ext||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();last=a;
+  mt.textContent=a.dataset.t;mo.href=a.href;var f=d.createElement('iframe');f.title=a.dataset.t+' demo';f.src=a.href;modal.querySelector('.mf').appendChild(f);modal.classList.add('open');d.body.style.overflow='hidden';mx.focus()});
+mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+/* all demos: show more, and search */
+var all=d.getElementById('all'),q=d.getElementById('q'),none=d.getElementById('none'),cards=[].slice.call(all.querySelectorAll('.dc')),grps=[].slice.call(all.querySelectorAll('.grp'));
+all.addEventListener('click',function(e){var b=e.target.closest('.more');if(b){b.parentNode.classList.add('open');b.remove()}});
+q.addEventListener('input',function(){var w=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean),hit=0;all.classList.toggle('searching',w.length>0);
+  cards.forEach(function(c){var on=w.every(function(x){return c.dataset.q.indexOf(x)>=0});c.hidden=!on;if(on)hit++});
+  grps.forEach(function(g){g.hidden=!g.querySelector('.dc:not([hidden])')});none.hidden=hit>0});
+})();
+`;
+
+const html = `<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+${head}
+${ldHtml}
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/assets/demos/shots/${esc(FEAT[0].shot)}.webp" type="image/webp">
+<style>${css}</style>
+</head>
+<body>
+<a class="skip" href="#demos">Skip to demos</a>
+${logoDefs}
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/" aria-label="Virtelon home">${V}Virtelon</a>
+  <nav aria-label="Main"><a href="#demos">Demos</a><a href="#all">Industries</a><a href="/solutions">Solutions</a><a href="/work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  <a class="btn gold" href="/start">Start a Project</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="mono lbl">Software &amp; AI studio · India to global</span>
+    <h1>Custom software, CRM &amp; AI automation <b>your business runs on.</b></h1>
+    <p class="lead">Virtelon builds the system around the way you already work: orders, stock, billing, follow-ups and the owner dashboard in one place, instead of scattered Excel sheets and WhatsApp groups.</p>
+    <div class="cta"><a class="btn gold" href="#demos">See live demos</a><a class="btn" href="${esc(WA)}" target="_blank" rel="noopener">WhatsApp us</a></div>
+    <div class="facts"><div><b>${ALL.length}</b><span>live demos you can open now</span></div><div><b>${GK.length}</b><span>industry groups covered</span></div><div><b>Phone + PC</b><span>every screen works on both</span></div></div>
+  </div>
+  <svg class="big" viewBox="0 0 397 326" role="img" aria-label="Virtelon logo"><use href="#vlogo"/></svg>
+</div></section>
+
+<section class="lap" id="laptop" aria-label="Live demos on a laptop">
+  <div id="demos" class="pin">
+    <div class="wrap">
+      <div class="txt"><h2 class="skip">Live demos: scroll to see each one open</h2>
+${slides}
+      </div>
+      <div class="device" aria-hidden="true"><div class="lid"><span class="screen">${screens}</span></div><div class="base"></div></div>
+    </div>
+    <div class="rail"><div class="wrap"><div class="dots" id="dots"></div><a href="#all">Skip to all ${ALL.length} demos ↓</a></div></div>
+  </div>
+</section>
+
+<section class="band" id="solutions"><div class="wrap">
+  <span class="mono lbl">What we build</span>
+  <h2 class="h2">One team. <b>Three kinds of work.</b></h2>
+  <div class="eng">${engines.map(([h, p, t], i) => `<article><span class="mono gold">${pad(i + 1)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p><ul class="tags">${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>`).join('')}</div>
+</div></section>
+
+<section class="band" id="all" style="padding-top:0"><div class="wrap">
+  <span class="mono lbl">Every demo, by industry</span>
+  <h2 class="h2">Find your business. <b>Open its demo.</b></h2>
+  <p class="lead">${ALL.length} live demos with sample data. Tap any one to open it full screen, on your phone or computer.</p>
+  <div class="find"><input id="q" type="search" placeholder="Search your business, e.g. pharma, gym, hotel" aria-label="Search demos" autocomplete="off"></div>
+  <nav class="chips" aria-label="Industries">${GK.map(g => `<a href="#demos-${g}">${esc(G[g])}</a>`).join('')}</nav>
+${groupsHtml}
+  <p id="none" hidden>No demo with that name yet. <a class="gold" href="${esc(WA)}" target="_blank" rel="noopener">Tell us your business on WhatsApp</a> and we will show you one.</p>
+</div></section>
+
+<section class="band" id="process" style="padding-top:0"><div class="wrap">
+  <span class="mono lbl">How we work</span>
+  <h2 class="h2">From first call to go-live, <b>without the guesswork.</b></h2>
+  <ol class="steps">${steps.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}</ol>
+</div></section>
+
+<section class="band view" style="padding-top:0"><div class="wrap">
+  <span class="mono lbl">Our view</span>
+  <p>Most software is bought, installed and forgotten. We build the kind your business <span class="serif">runs on</span>: it keeps every lead in one place, follows up on its own and shows you the numbers before you ask.</p>
+</div></section>
+
+<section class="band" id="faq" style="padding-top:0"><div class="wrap">
+  <span class="mono lbl">Questions owners ask</span>
+  <h2 class="h2">Before you <b>message us.</b></h2>
+  <div class="faq">${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <span class="mono lbl">Start a project</span>
+  <h2>Tell us what you want to build.</h2>
+  <p class="lead">Two minutes, no obligation. Explain your business and we will come back with an honest view on scope and where to start.</p>
+  <div class="cta"><a class="btn gold" href="/start">Start a Project</a><a class="btn" href="${esc(WA)}" target="_blank" rel="noopener">WhatsApp us</a></div>
+  <div class="ways">
+    <a href="mailto:contact@virtelon.com"><span class="mono mute">Email</span><strong>contact@virtelon.com</strong></a>
+    <a href="${esc(WA)}" target="_blank" rel="noopener"><span class="mono mute">WhatsApp</span><strong>+91 92202 45244</strong></a>
+    <a href="https://www.instagram.com/virtelon.pvt.ltd/" target="_blank" rel="noopener"><span class="mono mute">Instagram</span><strong>@virtelon.pvt.ltd</strong></a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <a class="brand" href="/">${V}Virtelon</a>
+  <nav aria-label="Footer"><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/products">Products</a><a href="/work">Work</a><a href="/company">Company</a><a href="/tools">Free tools</a><a href="/start">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+  <span>© 2026 Virtelon Private Limited · CIN U63122BR2025PTC073368</span>
+</div></footer>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mf"><div class="mb"><b id="mt">Demo</b><a id="mo" href="#" target="_blank" rel="noopener">Open in new tab</a><button id="mx" type="button">Close</button></div></div></div>
+<script>${js}</script>
+</body>
+</html>
+`;
+fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'index.html'), html);
+console.log(`build-home: home written, ${ALL.length} demos, ${FEAT.length} on the laptop, ${(html.length / 1024).toFixed(0)} KB`);

@@ -132,9 +132,7 @@
 "t": "Footwear factory",
 "s": "Article and size wise orders, production stages, karigar piece rate, dealer dispatch",
 "u": "https://footwear-factory-oneview-demo.vercel.app",
-"shot": "footwear-factory-oneview-demo",
-"feat": 3,
-"d": "Article and size wise orders, production stage by stage, karigar piece rate and dealer dispatch."
+"shot": "footwear-factory-oneview-demo"
 },
 {
 "g": "mfg",
@@ -167,7 +165,7 @@
 "s": "Barcode POS, stock, vendors, customer udhaar",
 "u": "https://supermart-oneview-demo.vercel.app",
 "shot": "supermart-oneview-demo",
-"feat": 4,
+"feat": 3,
 "d": "Barcode billing at the counter with live stock, vendors and customer udhaar."
 },
 {
@@ -273,7 +271,7 @@
 "s": "Batch and expiry stock, salesman orders on phone, GST bill, collection, expiry returns",
 "u": "https://pharma-oneview-demo.vercel.app",
 "shot": "pharma-oneview-demo",
-"feat": 5,
+"feat": 4,
 "d": "Batch and expiry wise stock, salesman orders from the phone, GST bills and collections."
 },
 {
@@ -290,9 +288,7 @@
 "t": "Jewellery showroom",
 "s": "Tag wise stock, daily gold rate, billing with old gold, custom orders, karigar issue",
 "u": "https://jewellery-oneview-demo.vercel.app",
-"shot": "jewellery-oneview-demo",
-"feat": 6,
-"d": "Tag wise stock, daily gold rate, billing with old gold exchange, custom orders and karigar issue."
+"shot": "jewellery-oneview-demo"
 },
 {
 "g": "trade",
@@ -410,9 +406,7 @@
 "t": "Catering & events",
 "s": "Enquiries, event duty, backup staff, attendance, payouts",
 "u": "https://events-oneview-demo.vercel.app",
-"shot": "events-oneview-demo",
-"feat": 8,
-"d": "Enquiries, event duty charts, backup staff, attendance and payouts for a catering team."
+"shot": "events-oneview-demo"
 },
 {
 "g": "hosp",
@@ -421,7 +415,7 @@
 "s": "Lead CRM, lead assign, follow-ups, event sheets, payments",
 "u": "https://banquet-catering-venueos-demo.vercel.app",
 "shot": "banquet-catering-venueos-demo",
-"feat": 7,
+"feat": 5,
 "d": "Every enquiry in one lead CRM: assign, follow up, send quotations, plan event sheets and track payments."
 },
 {
@@ -431,7 +425,7 @@
 "s": "Room board, check-in with ID, food orders, checkout bill",
 "u": "https://zio-homestay-oneview-demo.vercel.app",
 "shot": "zio-homestay-oneview-demo",
-"feat": 9,
+"feat": 6,
 "d": "Room board, check-in with ID, food orders to the room and one checkout bill."
 },
 {
@@ -521,7 +515,7 @@
 "s": "WhatsApp enquiries, quotes, bookings, payments, vendors",
 "u": "https://travel-oneview-demo.vercel.app",
 "shot": "travel-oneview-demo",
-"feat": 10,
+"feat": 7,
 "d": "WhatsApp enquiries become quotes, bookings, payments and vendor dues without a spreadsheet."
 },
 {
@@ -566,7 +560,7 @@
 "s": "All sites on one screen, daily site report, material, labour, contractor and RA bills",
 "u": "https://construction-oneview-demo.vercel.app",
 "shot": "construction-oneview-demo",
-"feat": 11,
+"feat": 8,
 "d": "All sites on one screen: daily site report, material, labour, contractor and RA bills."
 },
 {
@@ -599,9 +593,7 @@
 "t": "Gym & fitness club software",
 "s": "Members and expiry, renewal reminders, attendance, personal training, fee receipts",
 "u": "https://gym-oneview-demo.vercel.app",
-"shot": "gym-oneview-demo",
-"feat": 12,
-"d": "Members and expiry dates, renewal reminders, attendance, personal training and fee receipts."
+"shot": "gym-oneview-demo"
 },
 {
 "g": "svc",
@@ -684,7 +676,7 @@
 "s": "Animated coffee story, menu, WhatsApp order, table booking",
 "u": "https://dopahar-cafe.vercel.app",
 "shot": "dopahar-cafe",
-"feat": 13,
+"feat": 9,
 "d": "An animated 3D coffee story with menu, WhatsApp ordering and table booking."
 },
 {
@@ -819,9 +811,7 @@
 "t": "Optical store website",
 "s": "Frames catalogue, brands, eye test booking",
 "u": "https://new-hind-opticals.vercel.app",
-"shot": "new-hind-opticals",
-"feat": 15,
-"d": "Frames catalogue, brands and eye test booking for a neighbourhood optical store."
+"shot": "new-hind-opticals"
 },
 {
 "g": "web",
@@ -830,7 +820,7 @@
 "s": "3-tap pickup booking on WhatsApp, prices, plans, order tracking",
 "u": "https://navyyo-laundry.vercel.app",
 "shot": "navyyo-laundry",
-"feat": 14,
+"feat": 10,
 "d": "Book a pickup in three taps on WhatsApp, see prices and plans, track the order."
 }
 ]
