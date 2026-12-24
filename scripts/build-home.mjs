@@ -594,7 +594,7 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
 
 // sitemap: keep every existing URL, refresh the home date, add the industry pages
 const smPath = path.join(ROOT, 'hostinger-dist', 'sitemap.xml'), today = new Date().toISOString().slice(0, 10);
-let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/(industries\/|digital-marketing)[^<]+<\/loc>.*?<\/url>/g, '')
+let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/(industries\/|digital-marketing)[^<]*<\/loc>.*?<\/url>/g, '')
   .replace(/(<loc>https:\/\/virtelon\.com\/<\/loc><lastmod>)[^<]+/, '$1' + today);
 sm = sm.replace('</urlset>', `  <url><loc>https://virtelon.com/digital-marketing</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>\n` + GK.map(g => `  <url><loc>https://virtelon.com/industries/${IND[g].slug}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>\n`).join('') + '</urlset>');
 fs.writeFileSync(smPath, sm);

@@ -185,6 +185,62 @@
    "shot": "stone-crusher-oneview-demo"
   },
   {
+   "g": "mfg",
+   "ic": "🧵",
+   "t": "Sewing machine maker / dealer",
+   "s": "Model wise machine and spare parts stock, dealer orders with serial numbers, warranty register, service jobs, dealer outstanding",
+   "u": "https://sewing-machine-oneview-demo.vercel.app",
+   "shot": "sewing-machine-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🌾",
+   "t": "Atta, masala, namkeen & makhana unit",
+   "s": "Batch production with yield, raw material, finished stock, distributor orders, GST bill, outstanding",
+   "u": "https://food-processing-oneview-demo.vercel.app",
+   "shot": "food-processing-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧴",
+   "t": "Plastic injection moulding unit",
+   "s": "Machine wise shift production, rejection %, mould life and service, orders to dispatch, granule stock",
+   "u": "https://plastic-moulding-oneview-demo.vercel.app",
+   "shot": "plastic-moulding-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "💧",
+   "t": "Packaged drinking water plant",
+   "s": "20 litre jar delivery by route, empty jar tracking, carton orders, batches with lab test, outstanding",
+   "u": "https://water-plant-oneview-demo.vercel.app",
+   "shot": "water-plant-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🏗️",
+   "t": "Steel fabrication & PEB sheds",
+   "s": "Quote by tonnage, project stages, steel issued against BOM, milestone bills",
+   "u": "https://steel-fabrication-oneview-demo.vercel.app",
+   "shot": "steel-fabrication-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🌿",
+   "t": "Ayurvedic & cosmetics manufacturer",
+   "s": "Batch production, QC release, expiry wise stock, distributor and private label orders",
+   "u": "https://ayurvedic-cosmetics-oneview-demo.vercel.app",
+   "shot": "ayurvedic-cosmetics-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧵",
+   "t": "Embroidery & garment printing",
+   "s": "Job orders, sample approval, machine wise production, job work bills",
+   "u": "https://embroidery-printing-oneview-demo.vercel.app",
+   "shot": "embroidery-printing-oneview-demo"
+  },
+  {
    "g": "trade",
    "ic": "🛵",
    "t": "Mart online shop & delivery",
@@ -390,6 +446,54 @@
    "shot": "optical-store-oneview-demo"
   },
   {
+   "g": "trade",
+   "ic": "🥻",
+   "t": "Saree wholesaler",
+   "s": "Design number wise stock, retailer orders to parcel, goods return, mill purchase, agent commission",
+   "u": "https://saree-wholesale-oneview-demo.vercel.app",
+   "shot": "saree-wholesale-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "💡",
+   "t": "Electrical goods wholesaler",
+   "s": "Brand wise stock of wire, switches, MCB, fans and lights, project quotations, contractor khata",
+   "u": "https://electrical-wholesale-oneview-demo.vercel.app",
+   "shot": "electrical-wholesale-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🎨",
+   "t": "Hardware & paint shop",
+   "s": "Shade tinting orders with shade code, stock, site quotations, painter and contractor khata",
+   "u": "https://hardware-paint-oneview-demo.vercel.app",
+   "shot": "hardware-paint-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "♻️",
+   "t": "Scrap dealer & recycling yard",
+   "s": "Weighbridge purchase slips, yard stock with average cost, sale to mills with weight difference, advances",
+   "u": "https://scrap-recycling-oneview-demo.vercel.app",
+   "shot": "scrap-recycling-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "📚",
+   "t": "Stationery & books wholesaler",
+   "s": "Retailer and school orders, publisher wise stock, school sets, credit limit",
+   "u": "https://stationery-books-oneview-demo.vercel.app",
+   "shot": "stationery-books-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🍅",
+   "t": "Fruit & vegetable mandi (aadhat)",
+   "s": "Farmer lots, sale bills, patti with commission, buyer udhari, crates",
+   "u": "https://fruit-vegetable-mandi-oneview-demo.vercel.app",
+   "shot": "fruit-vegetable-mandi-oneview-demo"
+  },
+  {
    "g": "fashion",
    "ic": "👗",
    "t": "Boutique online store",
@@ -527,6 +631,14 @@
    "s": "6 min demo video",
    "u": "https://drive.google.com/file/d/1RClBJ24CT0td0FtIkmIBfKG3I7MTy3MX/view",
    "ext": 1
+  },
+  {
+   "g": "hosp",
+   "ic": "🍰",
+   "t": "Sweet shop & bakery",
+   "s": "Weight wise counter billing, advance cake and bulk orders, daily production and left over, khata",
+   "u": "https://sweets-bakery-oneview-demo.vercel.app",
+   "shot": "sweets-bakery-oneview-demo"
   },
   {
    "g": "svc",
@@ -721,6 +833,102 @@
    "s": "Client sites and deployment, guard attendance, monthly bill by duties, salary sheet, verification",
    "u": "https://security-agency-oneview-demo.vercel.app",
    "shot": "security-agency-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "📑",
+   "t": "CA & tax consultant firm",
+   "s": "Client wise GST, TDS, ITR and ROC work with due dates, documents pending, staff load, fee bills, DSC expiry",
+   "u": "https://ca-firm-oneview-demo.vercel.app",
+   "shot": "ca-firm-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🏥",
+   "t": "Nursing home (IPD + OPD)",
+   "s": "Bed chart, admissions with running bill and advance, OPD tokens, discharge bill, TPA claims, pharmacy indent",
+   "u": "https://nursing-home-oneview-demo.vercel.app",
+   "shot": "nursing-home-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "📱",
+   "t": "Mobile & laptop repair shop",
+   "s": "Job card with IMEI and estimate, approval on WhatsApp, technician bench, spare parts stock, warranty bill",
+   "u": "https://mobile-repair-oneview-demo.vercel.app",
+   "shot": "mobile-repair-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "📦",
+   "t": "Courier & parcel office",
+   "s": "Booking with weight slab rate, manifest, delivery run sheet with POD, COD remittance, credit customer bills",
+   "u": "https://courier-oneview-demo.vercel.app",
+   "shot": "courier-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "👷",
+   "t": "Manpower supplier & labour contractor",
+   "s": "Site wise deployment, daily attendance and overtime, wage sheet with PF and ESI, advance, client bills, compliance",
+   "u": "https://labour-contractor-oneview-demo.vercel.app",
+   "shot": "labour-contractor-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🏢",
+   "t": "Housing society / RWA",
+   "s": "Maintenance bills, defaulters, complaints, gate visitors, expenses, notices",
+   "u": "https://housing-society-oneview-demo.vercel.app",
+   "shot": "housing-society-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🚕",
+   "t": "Taxi & car rental",
+   "s": "Bookings, duty slips with km, driver settlement, car documents, car wise profit",
+   "u": "https://taxi-car-rental-oneview-demo.vercel.app",
+   "shot": "taxi-car-rental-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🛠️",
+   "t": "AC, RO & lift service / AMC",
+   "s": "AMC contracts and renewals, breakdown calls, technician plan, spares, service bill",
+   "u": "https://ac-ro-lift-service-oneview-demo.vercel.app",
+   "shot": "ac-ro-lift-service-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🧹",
+   "t": "Pest control & deep cleaning",
+   "s": "Enquiry to quote, contract visits, team day plan, chemical stock, collection",
+   "u": "https://pest-control-cleaning-oneview-demo.vercel.app",
+   "shot": "pest-control-cleaning-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "📡",
+   "t": "Broadband & cable operator",
+   "s": "Subscribers, expiry and recharge, agent collection, new connections, complaints",
+   "u": "https://broadband-cable-oneview-demo.vercel.app",
+   "shot": "broadband-cable-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🧸",
+   "t": "Play school & daycare",
+   "s": "Enquiries, attendance and daily diary, fees, daycare hours, van routes",
+   "u": "https://play-school-daycare-oneview-demo.vercel.app",
+   "shot": "play-school-daycare-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🏬",
+   "t": "Warehouse & 3PL",
+   "s": "Client wise stock by location, inward and outward, pallet space, monthly bills",
+   "u": "https://warehouse-3pl-oneview-demo.vercel.app",
+   "shot": "warehouse-3pl-oneview-demo"
   },
   {
    "g": "web",
