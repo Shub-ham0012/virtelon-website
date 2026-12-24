@@ -83,6 +83,20 @@ const IND = {
     faq: [['Can I see a sample for my type of business?', 'Yes. The sample websites on this page are live. Open the one closest to your business, and we can show the same style with your name and photos.']] } };
 for (const g of GK) must(IND[g], 'no industry page data for group ' + g);
 
+// One page per demo: /solutions/<slug>. The page name (d.k) is the search phrase, made from the demo title; "k" in demos.json overrides it.
+const SUFFIX = /\b(software|crm|erp|platform|dashboard|online store|online shop|e-commerce|tool|app|system)\b/i;
+const slugify = t => t.toLowerCase().replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const SOL = ALL.filter(d => /\.vercel\.app/.test(d.u));
+{ const seen = new Set();
+  for (const d of SOL) {
+    const base = d.t.replace(/\s*\([^)]*\)/g, '').replace(/\s*\/\s*/g, ' & ').trim();
+    d.k = d.k || (d.g === 'web' ? base + ' design' : SUFFIX.test(base) ? base : base + ' software');
+    d.slug = slugify(d.k); d.page = '/solutions/' + d.slug;
+    must(d.slug && !seen.has(d.slug), 'duplicate or empty solution slug: ' + d.slug); seen.add(d.slug);
+  } }
+const cap1 = t => t.charAt(0).toUpperCase() + t.slice(1);
+const solLinks = list => list.filter(d => d.page).map(d => `<a href="${d.page}">${esc(d.k)}</a>`).join('');
+
 const card = (d, n) => `<a class="dc" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}" data-q="${esc((d.t + ' ' + d.s + ' ' + G[d.g]).toLowerCase())}"${d.ext ? ' data-ext="1"' : ''}${n > 6 ? ' data-more="1"' : ''}>`
   + `<span class="shot">${d.shot ? `<img src="/assets/demos/thumbs/${esc(d.shot)}.webp" alt="${esc(d.t)}: demo screenshot" loading="lazy" decoding="async" width="640" height="400">` : `<span class="em" aria-hidden="true">${esc(d.ic)}</span>`}${d.live ? '<span class="lv">Live with a client</span>' : ''}</span>`
   + `<h4>${esc(d.t)}</h4><p>${esc(d.s)}</p></a>`;
@@ -104,7 +118,7 @@ const LAPDATA = JSON.stringify({ tabs: Object.fromEntries(TABS.map(([k, , list])
 
 const ld = [
   { '@context': 'https://schema.org', '@type': 'ItemList', '@id': 'https://virtelon.com/#demos', name: 'Virtelon live software demos by industry', numberOfItems: ALL.length,
-    itemListElement: ALL.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.t + ' demo', description: d.s, url: d.u })) },
+    itemListElement: ALL.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.t + ' demo', description: d.s, url: d.page ? 'https://virtelon.com' + d.page : d.u })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', '@id': 'https://virtelon.com/#faq', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 const ldHtml = ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
 
@@ -194,6 +208,11 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(24,25,25,.86);-webki
 .ihero{padding:clamp(40px,6vw,84px) 0 0}.ihero h1{margin-top:16px;font-size:clamp(36px,5vw,72px);line-height:1;letter-spacing:-.045em;font-weight:300;text-wrap:balance;max-width:18ch}.ihero h1 b{font-weight:800}.ihero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .cov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}.cov li{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.cov b{display:block;font-size:18px;letter-spacing:-.02em}.cov span{display:block;margin-top:6px;color:var(--mute);font-size:14.5px}
 .others{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.sl{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.sl a{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:#d6d1c5}.sl a:hover{border-color:var(--gold);color:var(--ink)}
+.find{margin-top:28px;border-top:1px solid var(--line)}.find details{border-bottom:1px solid var(--line);padding:18px 0}.find summary{cursor:pointer;font-weight:700;font-size:18px;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none}.find summary::-webkit-details-marker{display:none}.find details .sl{margin-top:14px}
+.dshot{display:block;margin-top:36px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}.dshot img{display:block;width:100%;height:auto}
+.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}.pts li{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-weight:600;letter-spacing:-.01em}.pts li::before{content:"✓";color:var(--gold);margin-right:10px}
+@media (max-width:860px){.pts{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:860px){.cov{grid-template-columns:minmax(0,1fr)}}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
 .dc{display:flex;flex-direction:column;padding:12px 12px 18px;border-radius:18px;border:1px solid var(--line);background:var(--card);transition:transform .25s,border-color .25s}
@@ -355,6 +374,12 @@ ${groupsHtml}
   <p>Most software is bought, installed and forgotten. We build the kind your business <span class="serif">runs on</span>: it keeps every lead in one place, follows up on its own and shows you the numbers before you ask.</p>
 </div></section>
 
+<section class="band" id="find" style="padding-top:0"><div class="wrap">
+  <span class="mono lbl">Find your business</span>
+  <h2 class="h2">Software and websites <b>by business type.</b></h2>
+  <p class="lead" style="margin-top:14px">Each one has its own page with what it covers and a live demo you can open.</p>
+  <div class="find">${GK.map((g, i) => `<details${i ? '' : ' open'}><summary>${esc(G[g])} <span class="mono mute">${ALL.filter(d => d.g === g && d.page).length}</span></summary><div class="sl">${solLinks(ALL.filter(d => d.g === g))}</div></details>`).join('')}</div>
+</div></section>
 <section class="band" id="faq" style="padding-top:0"><div class="wrap">
   <span class="mono lbl">Questions owners ask</span>
   <h2 class="h2">Before you <b>message us.</b></h2>
@@ -391,7 +416,7 @@ const cut = (a, b) => html.slice(html.indexOf(a), html.indexOf(b) + b.length);
 const headerHtml = cut('<header class="nav">', '</header>'), footerHtml = cut('<footer>', '</footer>'), modalHtml = cut('<div id="modal"', '<script>').replace('<script>', '');
 const jsModal = `(function(){var d=document;d.documentElement.classList.remove('nojs');d.documentElement.classList.add('js');var modal=d.getElementById('modal'),mt=d.getElementById('mt'),mo=d.getElementById('mo'),mx=d.getElementById('mx'),last=null;
 function close(){modal.classList.remove('open');var f=modal.querySelector('iframe');if(f)f.remove();d.body.style.overflow='';if(last)last.focus()}
-d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dc');if(!a||a.dataset.ext||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();last=a;mt.textContent=a.dataset.t;mo.href=a.href;var f=d.createElement('iframe');f.title=a.dataset.t+' demo';f.src=a.href;modal.querySelector('.mf').appendChild(f);modal.classList.add('open');d.body.style.overflow='hidden';mx.focus()});
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dc,a.open');if(!a||a.dataset.ext||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();last=a;mt.textContent=a.dataset.t;mo.href=a.href;var f=d.createElement('iframe');f.title=a.dataset.t+' demo';f.src=a.href;modal.querySelector('.mf').appendChild(f);modal.classList.add('open');d.body.style.overflow='hidden';mx.focus()});
 mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});})();`;
 const jsMenu = `(function(){var d=document;d.documentElement.classList.remove('nojs');d.documentElement.classList.add('js');var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});})();`;
 const jsonld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
@@ -450,6 +475,10 @@ ${headerHtml}
   <span class="mono lbl">Questions owners ask</span>
   <div class="faq">${I.faq.concat(faqs.slice(2, 5)).map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
 </div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Read more by business type</span>
+  <div class="sl">${solLinks(list)}</div>
+</div></section>
 <section class="band"><div class="wrap">
   <span class="mono lbl">Other industries</span>
   <div class="others">${GK.filter(x => x !== g).map(x => `<a class="btn" href="/industries/${IND[x].slug}">${esc(IND[x].nav)}</a>`).join('')}<a class="btn" href="/#all">All ${ALL.length} demos</a></div>
@@ -468,6 +497,102 @@ ${modalHtml}<script>${jsModal}</script>
 `;
   fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'industries', I.slug + '.html'), page);
 }
+
+// ---- one page per demo: /solutions/<slug> ----
+fs.mkdirSync(path.join(ROOT, 'hostinger-dist', 'solutions'), { recursive: true });
+for (const f of fs.readdirSync(path.join(ROOT, 'hostinger-dist', 'solutions'))) fs.unlinkSync(path.join(ROOT, 'hostinger-dist', 'solutions', f));
+for (const d of SOL) {
+  const I = IND[d.g], web = d.g === 'web', url = 'https://virtelon.com' + d.page, same = SOL.filter(x => x.g === d.g), at = same.indexOf(d);
+  const rel = []; for (let i = 1; i < same.length && rel.length < 8; i++) rel.push(same[(at + i) % same.length]);
+  const pts = d.s.split(/,\s+/).map(cap1), low = d.s.charAt(0).toLowerCase() + d.s.slice(1);
+  let title = d.k + ' with Live Demo | Virtelon'; if (title.length > 70) title = d.k + ' | Virtelon';
+  let desc = web ? `${d.k} by Virtelon: ${low}. Open the live sample site, then get one made for your own business.` : `${d.k} by Virtelon: ${low}. Open the live demo with sample data, then get it set up for your business.`;
+  if (desc.length > 190) desc = `${d.k} by Virtelon: ${low}. Open the live demo.`;
+  if (desc.length > 190) desc = desc.slice(0, 186).replace(/[,\s]+\S*$/, '') + '...';
+  must(title.length <= 75, 'solution title too long: ' + title);
+  const intro = web
+    ? `This is a working ${d.t.toLowerCase()} made by Virtelon. It shows ${low}. Open it on your phone or laptop, see how it feels, and tell us what your own business needs. We design and build yours with your photos, your services and your WhatsApp number.`
+    : `This is a working demo of ${d.k.toLowerCase()} made by Virtelon, filled with sample data. It covers ${low}. Open it, click through the screens, and tell us what is different in your business. We then set up your own names, steps, rates and reports on top of it.`;
+  const fq = (web
+    ? [[`Can you make a ${d.t.toLowerCase()} like this for my business?`, `Yes. The live sample shows the layout and features. We make yours with your own brand, photos, services, prices if you want them shown, and enquiry or booking on WhatsApp.`], ['Will the website work well on phones and show up on Google?', 'Yes. Every site we build is made for phones first, loads fast, and has the page titles, descriptions and structured data that search engines read.']]
+    : [[`Is this ${d.k.toLowerCase()} ready-made or custom made?`, `The demo is a working base with sample data. For your business we change the screens, steps, roles and reports to match how you already work, so your team does not have to change its process.`], [`What does the ${d.t.replace(/\s*\([^)]*\)/g, '').toLowerCase()} demo cover?`, `It covers ${low}. If you need something that is not in the demo, tell us and we add it to your setup.`]]).concat(I.faq.slice(0, 1), web ? [] : [faqs[2]], [faqs[4]]);
+  const lds = [
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://virtelon.com/' }, { '@type': 'ListItem', position: 2, name: I.nav, item: 'https://virtelon.com/industries/' + I.slug }, { '@type': 'ListItem', position: 3, name: d.k, item: url }] },
+    { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#service', name: d.k, serviceType: web ? 'Website design and development' : 'Custom business software development', description: desc, url, provider: { '@id': 'https://virtelon.com/#organization' }, areaServed: { '@type': 'Country', name: 'India' }, ...(d.shot ? { image: 'https://virtelon.com/assets/demos/shots/' + d.shot + '.webp' } : {}) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+  const og = d.shot ? 'https://virtelon.com/assets/demos/shots/' + d.shot + '.webp' : 'https://virtelon.com/assets/social-card.png';
+  const page = `<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#181919">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${url}">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:site_name" content="Virtelon"><meta property="og:type" content="website"><meta property="og:locale" content="en_IN">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">
+<meta property="og:image" content="${og}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${og}">
+${lds.map(jsonld).join('\n')}
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>${css}</style>
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+${logoDefs}
+${headerHtml}
+<main>
+<section class="ihero"><div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/industries/${I.slug}">${esc(I.nav)}</a> / ${esc(d.k)}</nav>
+  <h1>${esc(d.k)} <b>${web ? 'with a live sample.' : 'with a live demo.'}</b></h1>
+  <p class="lead">${esc(intro)}</p>
+  <div class="cta"><a class="btn gold open" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}">${web ? 'Open the live website' : 'Open the live demo'}</a><a class="btn" href="${esc(WA)}" target="_blank" rel="noopener">WhatsApp us</a></div>
+  ${d.shot ? `<a class="dshot open" id="demo" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}"><img src="/assets/demos/shots/${esc(d.shot)}.webp" alt="${esc(d.k)}: screenshot of the live demo" width="1280" height="800" fetchpriority="high"></a>` : '<span id="demo"></span>'}
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">${web ? 'On this website' : 'In this demo'}</span>
+  <h2 class="h2">What the ${esc(d.t.replace(/\s*\([^)]*\)/g, '').toLowerCase())} ${web ? 'sample' : 'demo'} <b>covers.</b></h2>
+  <ul class="pts">${pts.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">${esc(I.nav)}</span>
+  <h2 class="h2">What we set up <b>for your business.</b></h2>
+  <ul class="cov">${I.cov.map(([h, p]) => `<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">How it works</span>
+  <h2 class="h2">From a call to a <b>working system.</b></h2>
+  <ul class="cov">${steps.map(([h, p]) => `<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Questions owners ask</span>
+  <div class="faq">${fq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+</div></section>
+<section class="band"><div class="wrap">
+  <span class="mono lbl">Related</span>
+  <div class="sl">${solLinks(rel)}</div>
+  <div class="others"><a class="btn" href="/industries/${I.slug}">All ${esc(I.nav.toLowerCase())}</a><a class="btn" href="/#all">All ${ALL.length} live demos</a></div>
+</div></section>
+<section class="band contact" id="contact"><div class="wrap">
+  <span class="mono lbl">Start a project</span>
+  <h2>Tell us how your business works.</h2>
+  <p class="lead">Two minutes, no obligation. We will come back with a preview made for your process and an honest view on scope.</p>
+  <div class="cta"><a class="btn gold" href="/start">Start a Project</a><a class="btn" href="${esc(WA)}" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div></section>
+</main>
+${footerHtml}
+${modalHtml}<script>${jsModal}</script>
+</body>
+</html>
+`;
+  fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'solutions', d.slug + '.html'), page);
+}
+console.log(`build-home: ${SOL.length} solution pages written`);
 
 // ---- digital marketing page ----
 {
@@ -594,8 +719,8 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
 
 // sitemap: keep every existing URL, refresh the home date, add the industry pages
 const smPath = path.join(ROOT, 'hostinger-dist', 'sitemap.xml'), today = new Date().toISOString().slice(0, 10);
-let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/(industries\/|digital-marketing)[^<]*<\/loc>.*?<\/url>/g, '')
+let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/(industries\/|solutions\/|digital-marketing)[^<]*<\/loc>.*?<\/url>/g, '')
   .replace(/(<loc>https:\/\/virtelon\.com\/<\/loc><lastmod>)[^<]+/, '$1' + today);
-sm = sm.replace('</urlset>', `  <url><loc>https://virtelon.com/digital-marketing</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>\n` + GK.map(g => `  <url><loc>https://virtelon.com/industries/${IND[g].slug}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>\n`).join('') + '</urlset>');
+sm = sm.replace('</urlset>', `  <url><loc>https://virtelon.com/digital-marketing</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>\n` + GK.map(g => `  <url><loc>https://virtelon.com/industries/${IND[g].slug}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>\n`).join('') + SOL.map(d => `  <url><loc>https://virtelon.com${d.page}</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>\n`).join('') + '</urlset>');
 fs.writeFileSync(smPath, sm);
 console.log(`build-home: ${GK.length} industry pages + sitemap written`);

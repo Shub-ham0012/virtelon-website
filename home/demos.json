@@ -62,7 +62,8 @@
    "t": "Rice mill / agro processing",
    "s": "Paddy in, milling, sales",
    "u": "https://rice-mill-oneview-demo.vercel.app",
-   "shot": "rice-mill-oneview-demo"
+   "shot": "rice-mill-oneview-demo",
+   "k": "Rice mill software"
   },
   {
    "g": "mfg",
@@ -91,7 +92,8 @@
    "ic": "📊",
    "t": "Reports on top of Busy / Tally",
    "s": "Owner dashboard for manufacturers",
-   "u": "https://oneview-busy-reports-demo.vercel.app"
+   "u": "https://oneview-busy-reports-demo.vercel.app",
+   "k": "Busy & Tally reports dashboard"
   },
   {
    "g": "mfg",
@@ -101,7 +103,8 @@
    "u": "https://printing-oneview-demo.vercel.app",
    "shot": "printing-oneview-demo",
    "feat": 2,
-   "d": "Estimate in a minute, then job card, proof approval, machine queue, paper stock and GST bill."
+   "d": "Estimate in a minute, then job card, proof approval, machine queue, paper stock and GST bill.",
+   "k": "Printing press software"
   },
   {
    "g": "mfg",
@@ -143,7 +146,8 @@
    "t": "Brick kiln (eent bhatta)",
    "s": "Brick orders and tractor delivery, kaccha to pakka stock, labour hisaab with advance, coal, customer khata",
    "u": "https://brick-kiln-oneview-demo.vercel.app",
-   "shot": "brick-kiln-oneview-demo"
+   "shot": "brick-kiln-oneview-demo",
+   "k": "Brick kiln software"
   },
   {
    "g": "mfg",
@@ -247,7 +251,8 @@
    "t": "Mart online shop & delivery",
    "s": "Add to cart, online payment, order desk, rider screen",
    "u": "https://kiyan-mart-demo.vercel.app",
-   "shot": "kiyan-mart-demo"
+   "shot": "kiyan-mart-demo",
+   "k": "Mart online ordering & delivery app"
   },
   {
    "g": "trade",
@@ -341,7 +346,8 @@
    "t": "Grain trader / mandi",
    "s": "Kanta parchi to bill, truck status, GRN claims",
    "u": "https://grain-trader-oneview-demo.vercel.app",
-   "shot": "grain-trader-oneview-demo"
+   "shot": "grain-trader-oneview-demo",
+   "k": "Grain trader & mandi software"
   },
   {
    "g": "trade",
@@ -356,7 +362,8 @@
    "ic": "🌼",
    "t": "Small business OneView",
    "s": "Leads, orders, team and payments",
-   "u": "https://phular-oneview-crm-demo.vercel.app"
+   "u": "https://phular-oneview-crm-demo.vercel.app",
+   "k": "Small business CRM"
   },
   {
    "g": "trade",
@@ -366,7 +373,8 @@
    "u": "https://pharma-oneview-demo.vercel.app",
    "shot": "pharma-oneview-demo",
    "feat": 4,
-   "d": "Batch and expiry wise stock, salesman orders from the phone, GST bills and collections."
+   "d": "Batch and expiry wise stock, salesman orders from the phone, GST bills and collections.",
+   "k": "Pharma distributor software"
   },
   {
    "g": "trade",
@@ -422,7 +430,8 @@
    "t": "Medical store / chemist",
    "s": "Counter billing with batch and expiry, rack wise stock, expiry returns, patient refill reminders",
    "u": "https://medical-store-oneview-demo.vercel.app",
-   "shot": "medical-store-oneview-demo"
+   "shot": "medical-store-oneview-demo",
+   "k": "Medical store software"
   },
   {
    "g": "trade",
@@ -494,21 +503,24 @@
    "t": "Fruit & vegetable mandi (aadhat)",
    "s": "Farmer lots, sale bills, patti with commission, buyer udhari, crates",
    "u": "https://fruit-vegetable-mandi-oneview-demo.vercel.app",
-   "shot": "fruit-vegetable-mandi-oneview-demo"
+   "shot": "fruit-vegetable-mandi-oneview-demo",
+   "k": "Fruit & vegetable mandi software"
   },
   {
    "g": "fashion",
    "ic": "👗",
    "t": "Boutique online store",
    "s": "Collections, cart, orders",
-   "u": "https://saga-store-demo.vercel.app"
+   "u": "https://saga-store-demo.vercel.app",
+   "k": "Boutique online store"
   },
   {
    "g": "fashion",
    "ic": "✂️",
    "t": "Design your own outfit",
    "s": "Customer picks fabric, style, size",
-   "u": "https://saga-store-demo.vercel.app/design"
+   "u": "https://saga-store-demo.vercel.app/design",
+   "k": "Design-your-own outfit tool for boutiques"
   },
   {
    "g": "fashion",
@@ -523,14 +535,16 @@
    "t": "Design your own uniform",
    "s": "Pick garment, colours, logo, live preview",
    "u": "https://essay-uniform-designer.vercel.app",
-   "shot": "essay-uniform-designer"
+   "shot": "essay-uniform-designer",
+   "k": "Uniform designer tool"
   },
   {
    "g": "fashion",
    "ic": "🛍️",
    "t": "Online shop",
    "s": "Product catalogue and cart",
-   "u": "https://tattoo-lovers-shop.vercel.app"
+   "u": "https://tattoo-lovers-shop.vercel.app",
+   "k": "Online shop for merchandise"
   },
   {
    "g": "fashion",
@@ -538,7 +552,8 @@
    "t": "Watch store e-commerce",
    "s": "Catalogue, product page, cart",
    "u": "https://chrono-watch-shop.vercel.app",
-   "shot": "chrono-watch-shop"
+   "shot": "chrono-watch-shop",
+   "k": "Watch store e-commerce website"
   },
   {
    "g": "hosp",
@@ -553,7 +568,8 @@
    "t": "Venue, banquet & hotel (VenueOS)",
    "s": "Enquiries, bookings, events, payments",
    "u": "https://virtelon-venue-os.vercel.app",
-   "shot": "virtelon-venue-os"
+   "shot": "virtelon-venue-os",
+   "k": "Banquet & venue management software"
   },
   {
    "g": "hosp",
@@ -561,7 +577,8 @@
    "t": "Resort & banquet",
    "s": "VenueOS for weddings and room stays",
    "u": "https://raj-darbar-venueos-demo.vercel.app",
-   "shot": "raj-darbar-venueos-demo"
+   "shot": "raj-darbar-venueos-demo",
+   "k": "Resort & wedding venue software"
   },
   {
    "g": "hosp",
@@ -576,7 +593,8 @@
    "ic": "🛎️",
    "t": "Hotel operations desk",
    "s": "Bookings, room board, housekeeping, guest inbox",
-   "u": "https://virtelon-hotel-operations-demo.vercel.app"
+   "u": "https://virtelon-hotel-operations-demo.vercel.app",
+   "k": "Hotel management software"
   },
   {
    "g": "hosp",
@@ -626,7 +644,8 @@
    "ic": "⛰️",
    "t": "Hill homestay StayOS",
    "s": "Bookings, rooms, guests",
-   "u": "https://rangbul-la-stayos.vercel.app"
+   "u": "https://rangbul-la-stayos.vercel.app",
+   "k": "Hill homestay booking software"
   },
   {
    "g": "hosp",
@@ -656,14 +675,16 @@
    "ic": "🎓",
    "t": "School",
    "s": "Admissions, fees, attendance",
-   "u": "https://virtelon-school-demo.vercel.app"
+   "u": "https://virtelon-school-demo.vercel.app",
+   "k": "School fees & admission software"
   },
   {
    "g": "svc",
    "ic": "🏫",
    "t": "SchoolOS",
    "s": "Students, fees, staff, parents",
-   "u": "https://virtelon-schoolos.vercel.app"
+   "u": "https://virtelon-schoolos.vercel.app",
+   "k": "School management system"
   },
   {
    "g": "svc",
@@ -678,7 +699,8 @@
    "t": "UPSC / exam prep platform",
    "s": "Study plan, tests, mentor, progress",
    "u": "https://upsc-os-final.vercel.app",
-   "shot": "upsc-os-final"
+   "shot": "upsc-os-final",
+   "k": "Exam prep platform"
   },
   {
    "g": "svc",
@@ -686,7 +708,8 @@
    "t": "Laundry & dry cleaning",
    "s": "Pickups, orders, rider route, plans",
    "u": "https://navyyo-oneview-demo.vercel.app",
-   "shot": "navyyo-oneview-demo"
+   "shot": "navyyo-oneview-demo",
+   "k": "Laundry & dry cleaning software"
   },
   {
    "g": "svc",
@@ -748,7 +771,8 @@
    "t": "Laundry & dry cleaning CRM",
    "s": "Pickup boy app, damage photos, stages with WhatsApp, 2 stores",
    "u": "https://navyyo-crm.vercel.app",
-   "shot": "navyyo-crm"
+   "shot": "navyyo-crm",
+   "k": "Laundry CRM with pickup app"
   },
   {
    "g": "svc",
@@ -758,7 +782,8 @@
    "u": "https://construction-oneview-demo.vercel.app",
    "shot": "construction-oneview-demo",
    "feat": 8,
-   "d": "All sites on one screen: daily site report, material, labour, contractor and RA bills."
+   "d": "All sites on one screen: daily site report, material, labour, contractor and RA bills.",
+   "k": "Construction & builder software"
   },
   {
    "g": "svc",
@@ -766,7 +791,8 @@
    "t": "Transport / truck fleet",
    "s": "Trips and LR, truck wise profit, diesel and driver advance, party billing, documents due",
    "u": "https://transport-oneview-demo.vercel.app",
-   "shot": "transport-oneview-demo"
+   "shot": "transport-oneview-demo",
+   "k": "Transport & truck fleet software"
   },
   {
    "g": "svc",
@@ -782,7 +808,8 @@
    "t": "Pathology lab / diagnostic centre",
    "s": "Patient registration, home collection, sample tracking, report on WhatsApp, centre khata",
    "u": "https://diagnostic-lab-oneview-demo.vercel.app",
-   "shot": "diagnostic-lab-oneview-demo"
+   "shot": "diagnostic-lab-oneview-demo",
+   "k": "Pathology lab software"
   },
   {
    "g": "svc",
@@ -814,7 +841,8 @@
    "t": "Hostel / PG management",
    "s": "Bed wise occupancy, monthly rent with reminders to parents, receipts, complaints, enquiries",
    "u": "https://hostel-pg-oneview-demo.vercel.app",
-   "shot": "hostel-pg-oneview-demo"
+   "shot": "hostel-pg-oneview-demo",
+   "k": "Hostel & PG management software"
   },
   {
    "g": "svc",
@@ -1032,7 +1060,8 @@
    "ic": "🏛️",
    "t": "Exam prep platform website",
    "s": "Product site with plans",
-   "u": "https://upsc-os-web.vercel.app"
+   "u": "https://upsc-os-web.vercel.app",
+   "k": "Exam prep platform website design"
   },
   {
    "g": "web",

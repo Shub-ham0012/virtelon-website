@@ -191,6 +191,11 @@
       "source": "/digital-marketing/",
       "destination": "/digital-marketing",
       "statusCode": 301
+    },
+    {
+      "source": "/solutions/:slug.html",
+      "destination": "/solutions/:slug",
+      "statusCode": 301
     }
   ],
   "rewrites": [
@@ -245,6 +250,10 @@
     {
       "source": "/digital-marketing",
       "destination": "/digital-marketing.html"
+    },
+    {
+      "source": "/solutions/:slug",
+      "destination": "/solutions/:slug.html"
     }
   ]
 }
