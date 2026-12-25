@@ -4,6 +4,7 @@
 // home/vlogo.defs.svg (logo). Output: hostinger-dist/index.html only.  Run: npm run build:home
 // Do not run `npm run build` or `npm run seo:audit` afterwards: build-hostinger.mjs recreates hostinger-dist from the old
 // root index.html and would drop this page, assets/demos and the privacy/terms pages.
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -42,7 +43,7 @@ const MK = [['Reels every month', 'Planned, shot, edited and posted for you.'], 
 const steps = [['Understand', 'You explain your process on a call. We note every step, person and pain point.'], ['Show', 'You see a working preview with your own flow before paying for the full build.'], ['Build', 'We build in visible parts. You test each part on your phone as it is ready.'], ['Go live', 'Your team is trained, old data is moved in and the system goes live.'], ['Support', 'We stay on for fixes, changes and new modules as the business grows.']];
 const faqs = [
   ['What does Virtelon build?', 'Virtelon builds custom software for businesses: CRM, ERP, billing and stock systems, owner dashboards, WhatsApp and AI automation, websites and online stores. Every system is made around the way that business already works.'],
-  ['Can I see a demo for my type of business?', `Yes. There are ${ALL.length} live demos on this page, grouped by industry: manufacturing, trading and retail, hotels and venues, clinics, schools, services and websites. Each one opens in the browser with sample data. If your business is not listed, message us on WhatsApp and we will show you a matching one.`],
+  ['Can I see a demo for my type of business?', `Yes. There are ${ALL.length} live demos on this site, grouped by industry: manufacturing, trading and retail, hotels and venues, clinics, schools, services and websites. Each one opens in the browser with sample data. If your business is not listed, message us on WhatsApp and we will show you a matching one.`],
   ['Will it work with Tally or Busy?', 'Yes, for accounting we keep Tally or Busy as it is. Bills and entries made in the system can be exported one way into Tally or Busy, so your accountant keeps working the same way.'],
   ['Is it a ready-made product or custom made?', 'It is custom made. We start from a proven base for your industry, then change screens, steps, roles and reports to match your process, so your team does not have to change how it works.'],
   ['Does it work on a phone?', 'Yes. Everything we build opens on a phone, tablet and computer. Owners usually check the dashboard on the phone, and staff use the screens meant for their role.'],
@@ -92,6 +93,7 @@ const SOL = ALL.filter(d => /\.vercel\.app/.test(d.u));
     const base = d.t.replace(/\s*\([^)]*\)/g, '').replace(/\s*\/\s*/g, ' & ').trim();
     d.k = d.k || (d.g === 'web' ? base + ' design' : SUFFIX.test(base) ? base : base + ' software');
     d.slug = slugify(d.k); d.page = '/solutions/' + d.slug;
+    if (seen.has(d.slug)) { d.k += ' (' + d.u.replace(/^https:\/\//, '').split(/[-.]/)[0] + ')'; d.slug = slugify(d.k); d.page = '/solutions/' + d.slug; }
     must(d.slug && !seen.has(d.slug), 'duplicate or empty solution slug: ' + d.slug); seen.add(d.slug);
   } }
 const cap1 = t => t.charAt(0).toUpperCase() + t.slice(1);
@@ -101,24 +103,26 @@ const card = (d, n) => `<a class="dc" href="${esc(d.u)}" target="_blank" rel="no
   + `<span class="shot">${d.shot ? `<img src="/assets/demos/thumbs/${esc(d.shot)}.webp" alt="${esc(d.t)}: demo screenshot" loading="lazy" decoding="async" width="640" height="400">` : `<span class="em" aria-hidden="true">${esc(d.ic)}</span>`}${d.live ? '<span class="lv">Live with a client</span>' : ''}</span>`
   + `<h4>${esc(d.t)}</h4><p>${esc(d.s)}</p></a>`;
 
+const HOME_N = 12, HOMEL = GK.flatMap(g => ALL.filter(d => d.g === g).slice(0, HOME_N));
 const groupsHtml = GK.map((g, gi) => {
   const list = ALL.filter(d => d.g === g);
   return `<section class="grp" id="demos-${g}" data-g="${g}"><div class="gh"><h3><span class="mono gold">${pad(gi + 1)}</span> ${esc(G[g])}</h3><a class="mono mute" href="/industries/${IND[g].slug}">${list.length} demos · see page →</a></div>`
-    + `<div class="grid">${list.map((d, i) => card(d, i + 1)).join('')}</div>`
-    + (list.length > 6 ? `<button class="more" type="button" data-n="${list.length}">Show all ${list.length} ${esc(G[g].toLowerCase())} demos</button>` : '') + '</section>';
+    + `<div class="grid">${list.slice(0, HOME_N).map((d, i) => card(d, i + 1)).join('')}</div>`
+    + (list.length > 6 ? `<button class="more" type="button">Show more ${esc(G[g].toLowerCase())} demos</button>` : '')
+    + (list.length > HOME_N ? `<a class="allg mono" href="/industries/${IND[g].slug}">All ${list.length} ${esc(G[g].toLowerCase())} demos →</a>` : '') + '</section>';
 }).join('\n');
 
 // laptop: every demo that has a screenshot, grouped in tabs; "top" is the picked ten
-const SHOTS = ALL.filter(d => d.shot);
-const TABS = [['top', 'Top picks', FEAT]].concat(GK.map(g => [g, SHORT[g], SHOTS.filter(d => d.g === g)])).filter(t => t[2].length);
+const SHOTS = ALL.filter(d => d.shot && (d.feat || ALL.filter(x => x.g === d.g && x.shot).indexOf(d) < 24));
+const TABS = [['top', 'Top picks', FEAT]].concat(GK.map(g => [g, SHORT[g], SHOTS.filter(d => d.g === g).slice(0, 24)])).filter(t => t[2].length);
 const slideA = (d, i) => `<a class="sc open" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}"><img ${i ? 'loading="lazy" decoding="async"' : 'fetchpriority="high"'} src="/assets/demos/shots/${esc(d.shot)}.webp" alt="${esc(d.t)}: ${esc(d.s)}" width="1280" height="800"></a>`;
 const screens = FEAT.map(slideA).join('');
 const tabs = TABS.map(([k, name, list], i) => `<button type="button" role="tab" data-k="${k}" aria-selected="${i ? 'false' : 'true'}">${esc(name)}</button>`).join('');
 const LAPDATA = JSON.stringify({ tabs: Object.fromEntries(TABS.map(([k, , list]) => [k, list.map(d => SHOTS.indexOf(d))])), d: SHOTS.map(d => [d.t, d.d || d.s, d.u, d.shot, SHORT[d.g]]) }).replace(/</g, '\\u003c');
 
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'ItemList', '@id': 'https://virtelon.com/#demos', name: 'Virtelon live software demos by industry', numberOfItems: ALL.length,
-    itemListElement: ALL.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.t + ' demo', description: d.s, url: d.page ? 'https://virtelon.com' + d.page : d.u })) },
+  { '@context': 'https://schema.org', '@type': 'ItemList', '@id': 'https://virtelon.com/#demos', name: 'Virtelon live software demos by industry', numberOfItems: HOMEL.length,
+    itemListElement: HOMEL.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.t + ' demo', description: d.s, url: d.page ? 'https://virtelon.com' + d.page : d.u })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', '@id': 'https://virtelon.com/#faq', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 const ldHtml = ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
 
@@ -209,7 +213,8 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(24,25,25,.86);-webki
 .cov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}.cov li{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.cov b{display:block;font-size:18px;letter-spacing:-.02em}.cov span{display:block;margin-top:6px;color:var(--mute);font-size:14.5px}
 .others{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .sl{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.sl a{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:#d6d1c5}.sl a:hover{border-color:var(--gold);color:var(--ink)}
-.find{margin-top:28px;border-top:1px solid var(--line)}.find details{border-bottom:1px solid var(--line);padding:18px 0}.find summary{cursor:pointer;font-weight:700;font-size:18px;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none}.find summary::-webkit-details-marker{display:none}.find details .sl{margin-top:14px}
+.allg{display:inline-block;margin-top:18px;color:var(--gold)}.searching .allg{display:none}#res{margin-top:28px}.iq{margin-top:28px;width:100%;max-width:520px;padding:14px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+.fnd{margin-top:28px;border-top:1px solid var(--line)}.fnd details{border-bottom:1px solid var(--line);padding:18px 0}.fnd summary{cursor:pointer;font-weight:700;font-size:18px;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none}.fnd summary::-webkit-details-marker{display:none}.fnd details .sl{margin-top:14px}
 .dshot{display:block;margin-top:36px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}.dshot img{display:block;width:100%;height:auto}
 .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}.pts li{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-weight:600;letter-spacing:-.01em}.pts li::before{content:"✓";color:var(--gold);margin-right:10px}
 @media (max-width:860px){.pts{grid-template-columns:minmax(0,1fr)}}
@@ -280,9 +285,16 @@ mx.addEventListener('click',close);modal.addEventListener('click',function(e){if
 /* all demos: show more, and search */
 var all=d.getElementById('all'),q=d.getElementById('q'),none=d.getElementById('none'),cards=[].slice.call(all.querySelectorAll('.dc')),grps=[].slice.call(all.querySelectorAll('.grp'));
 all.addEventListener('click',function(e){var b=e.target.closest('.more');if(b){b.parentNode.classList.add('open');b.remove()}});
-q.addEventListener('input',function(){var w=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean),hit=0;all.classList.toggle('searching',w.length>0);
-  cards.forEach(function(c){var on=w.every(function(x){return c.dataset.q.indexOf(x)>=0});c.hidden=!on;if(on)hit++});
-  grps.forEach(function(g){g.hidden=!g.querySelector('.dc:not([hidden])')});none.hidden=hit>0});
+var res=d.getElementById('res'),DB=null,want=false;
+function h(t){return String(t).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
+function run(){var w=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);all.classList.toggle('searching',w.length>0);
+  if(!w.length){res.hidden=true;res.innerHTML='';grps.forEach(function(g){g.hidden=false});none.hidden=true;return}
+  if(!DB){want=true;return}
+  var out=DB.filter(function(x){var s=(x[0]+' '+x[1]+' '+x[4]).toLowerCase();return w.every(function(k){return s.indexOf(k)>=0})});
+  grps.forEach(function(g){g.hidden=true});none.hidden=out.length>0;res.hidden=!out.length;
+  res.innerHTML=out.slice(0,48).map(function(x){return '<a class="dc" href="'+h(x[2])+'" target="_blank" rel="noopener" data-t="'+h(x[0])+'"><span class="shot">'+(x[3]?'<img src="/assets/demos/thumbs/'+h(x[3])+'.webp" alt="" loading="lazy" width="640" height="400">':'')+'</span><h4>'+h(x[0])+'</h4><p>'+h(x[1])+'</p></a>'}).join('')}
+function load(){if(DB||load.on)return;load.on=1;fetch('/assets/demos/all.json').then(function(r){return r.json()}).then(function(j){DB=j;if(want)run()}).catch(function(){load.on=0})}
+q.addEventListener('focus',load);q.addEventListener('input',function(){load();run()});
 })();
 `;
 
@@ -359,6 +371,7 @@ ${logoDefs}
   <p class="lead">${ALL.length} live demos with sample data. Tap any one to open it full screen, on your phone or computer.</p>
   <div class="find"><input id="q" type="search" placeholder="Search your business, e.g. pharma, gym, hotel" aria-label="Search demos" autocomplete="off"></div>
   <nav class="chips" aria-label="Industries">${GK.map(g => `<a href="#demos-${g}">${esc(G[g])}</a>`).join('')}</nav>
+  <div class="grid" id="res" hidden></div>
 ${groupsHtml}
   <p id="none" hidden>No demo with that name yet. <a class="gold" href="${esc(WA)}" target="_blank" rel="noopener">Tell us your business on WhatsApp</a> and we will show you one.</p>
 </div></section>
@@ -378,7 +391,7 @@ ${groupsHtml}
   <span class="mono lbl">Find your business</span>
   <h2 class="h2">Software and websites <b>by business type.</b></h2>
   <p class="lead" style="margin-top:14px">Each one has its own page with what it covers and a live demo you can open.</p>
-  <div class="find">${GK.map((g, i) => `<details${i ? '' : ' open'}><summary>${esc(G[g])} <span class="mono mute">${ALL.filter(d => d.g === g && d.page).length}</span></summary><div class="sl">${solLinks(ALL.filter(d => d.g === g))}</div></details>`).join('')}</div>
+  <div class="fnd">${GK.map((g, i) => `<details${i ? '' : ' open'}><summary>${esc(G[g])} <span class="mono mute">${ALL.filter(d => d.g === g && d.page).length}</span></summary><div class="sl">${solLinks(ALL.filter(d => d.g === g).slice(0, HOME_N))}<a class="gold" href="/industries/${IND[g].slug}">All ${ALL.filter(d => d.g === g && d.page).length} →</a></div></details>`).join('')}</div>
 </div></section>
 <section class="band" id="faq" style="padding-top:0"><div class="wrap">
   <span class="mono lbl">Questions owners ask</span>
@@ -409,6 +422,7 @@ ${groupsHtml}
 </html>
 `;
 fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'index.html'), html);
+fs.writeFileSync(path.join(ROOT, 'hostinger-dist/assets/demos/all.json'), JSON.stringify(ALL.map(d => [d.t, d.s, d.u, d.shot || '', G[d.g]])));
 console.log(`build-home: home written, ${ALL.length} demos, ${FEAT.length} on the laptop, ${(html.length / 1024).toFixed(0)} KB`);
 
 // ---- industry pages ----
@@ -417,7 +431,7 @@ const headerHtml = cut('<header class="nav">', '</header>'), footerHtml = cut('<
 const jsModal = `(function(){var d=document;d.documentElement.classList.remove('nojs');d.documentElement.classList.add('js');var modal=d.getElementById('modal'),mt=d.getElementById('mt'),mo=d.getElementById('mo'),mx=d.getElementById('mx'),last=null;
 function close(){modal.classList.remove('open');var f=modal.querySelector('iframe');if(f)f.remove();d.body.style.overflow='';if(last)last.focus()}
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dc,a.open');if(!a||a.dataset.ext||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();last=a;mt.textContent=a.dataset.t;mo.href=a.href;var f=d.createElement('iframe');f.title=a.dataset.t+' demo';f.src=a.href;modal.querySelector('.mf').appendChild(f);modal.classList.add('open');d.body.style.overflow='hidden';mx.focus()});
-mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});})();`;
+mx.addEventListener('click',close);modal.addEventListener('click',function(e){if(e.target===modal)close()});addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});var iq=d.getElementById('iq');if(iq){var cs=[].slice.call(d.querySelectorAll('#demos .dc'));iq.addEventListener('input',function(){var w=iq.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);cs.forEach(function(c){c.hidden=!w.every(function(x){return c.dataset.q.indexOf(x)>=0})})})}})();`;
 const jsMenu = `(function(){var d=document;d.documentElement.classList.remove('nojs');d.documentElement.classList.add('js');var hd=d.querySelector('header.nav'),mb=d.getElementById('mbtn');mb.addEventListener('click',function(){var o=hd.classList.toggle('mopen');mb.setAttribute('aria-expanded',o?'true':'false')});hd.querySelector('nav').addEventListener('click',function(){hd.classList.remove('mopen')});})();`;
 const jsonld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 fs.mkdirSync(path.join(ROOT, 'hostinger-dist', 'industries'), { recursive: true });
@@ -464,7 +478,8 @@ ${headerHtml}
 <section class="band" id="demos" style="padding-bottom:0"><div class="wrap">
   <span class="mono lbl">${list.length} live demos, sample data</span>
   <h2 class="h2">Open the one <b>closest to your business.</b></h2>
-  <div class="grid" style="margin-top:36px">${list.map(d => card(d, 1)).join('')}</div>
+  ${list.length > 24 ? `<input class="iq" id="iq" type="search" placeholder="Search in these ${list.length} demos" aria-label="Search demos" autocomplete="off">` : ''}
+  <div class="grid" style="margin-top:28px">${list.map(d => card(d, 1)).join('')}</div>
 </div></section>
 <section class="band" style="padding-bottom:0"><div class="wrap">
   <span class="mono lbl">What it covers</span>
@@ -499,6 +514,8 @@ ${modalHtml}<script>${jsModal}</script>
 }
 
 // ---- one page per demo: /solutions/<slug> ----
+const cssV = crypto.createHash('sha1').update(css).digest('hex').slice(0, 8);
+fs.writeFileSync(path.join(ROOT, 'hostinger-dist/assets/site.css'), css);
 fs.mkdirSync(path.join(ROOT, 'hostinger-dist', 'solutions'), { recursive: true });
 for (const f of fs.readdirSync(path.join(ROOT, 'hostinger-dist', 'solutions'))) fs.unlinkSync(path.join(ROOT, 'hostinger-dist', 'solutions', f));
 for (const d of SOL) {
@@ -540,7 +557,7 @@ for (const d of SOL) {
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${og}">
 ${lds.map(jsonld).join('\n')}
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<style>${css}</style>
+<link rel="stylesheet" href="/assets/site.css?v=${cssV}">
 </head>
 <body>
 <a class="skip" href="#demo">Skip to the demo</a>
