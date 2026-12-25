@@ -176,6 +176,26 @@
       "source": "/terms-of-service",
       "destination": "/terms",
       "statusCode": 301
+    },
+    {
+      "source": "/industries/:slug.html",
+      "destination": "/industries/:slug",
+      "statusCode": 301
+    },
+    {
+      "source": "/digital-marketing.html",
+      "destination": "/digital-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/digital-marketing/",
+      "destination": "/digital-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/:slug.html",
+      "destination": "/solutions/:slug",
+      "statusCode": 301
     }
   ],
   "rewrites": [
@@ -222,6 +242,18 @@
     {
       "source": "/terms",
       "destination": "/terms.html"
+    },
+    {
+      "source": "/industries/:slug",
+      "destination": "/industries/:slug.html"
+    },
+    {
+      "source": "/digital-marketing",
+      "destination": "/digital-marketing.html"
+    },
+    {
+      "source": "/solutions/:slug",
+      "destination": "/solutions/:slug.html"
     }
   ]
 }

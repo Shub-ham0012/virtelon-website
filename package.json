@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node scripts/build-hostinger.mjs",
     "preview": "node scripts/build-hostinger.mjs && node scripts/serve-dist.mjs hostinger-dist 4310",
+    "build:home": "node scripts/build-home.mjs",
     "seo:audit": "node scripts/seo-audit.mjs"
   },
   "dependencies": {

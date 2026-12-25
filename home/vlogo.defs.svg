@@ -1,0 +1,27 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+<linearGradient id="gLo" x1="0" y1="0" x2=".55" y2="1"><stop offset="0" stop-color="#9a9a98"/><stop offset=".55" stop-color="#3d3d3c"/><stop offset="1" stop-color="#121212"/></linearGradient>
+<linearGradient id="gLt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d4d3cf"/></linearGradient>
+<linearGradient id="gLb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bdbcb8"/><stop offset=".6" stop-color="#f1f0ec"/><stop offset="1" stop-color="#d9d8d3"/></linearGradient>
+<linearGradient id="gRo" x1="1" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#f2f1ed"/><stop offset="1" stop-color="#c9c8c3"/></linearGradient>
+<linearGradient id="gRt" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#5c5c5a"/><stop offset="1" stop-color="#d5d4cf"/></linearGradient>
+<linearGradient id="gRb" x1="1" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#a6a5a0"/><stop offset="1" stop-color="#5a5a58"/></linearGradient>
+<linearGradient id="gPl" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#7a7a78"/><stop offset="1" stop-color="#0d0d0d"/></linearGradient>
+<linearGradient id="gPr" x1="1" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#b4b3ae"/><stop offset="1" stop-color="#4e4e4c"/></linearGradient>
+<linearGradient id="gSh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="vClip"><path d="M0 0H396L198 326Z"/></clipPath>
+<symbol id="vlogo" viewBox="0 0 397 326">
+  <polygon points="0,0 73,48 198,246 198,326" fill="url(#gLo)"/>
+  <polygon points="0,0 160,50 120,52 73,48" fill="url(#gLt)"/>
+  <polygon points="73,48 120,52 98,61 120,67 198,196 198,246" fill="url(#gLb)"/>
+  <polygon points="396,0 198,326 198,246 326,48" fill="url(#gRo)"/>
+  <polygon points="396,0 326,48 278,52 236,50" fill="url(#gRt)"/>
+  <polygon points="326,48 278,52 300,61 278,67 198,196 198,246" fill="url(#gRb)"/>
+  <polygon points="140,72 198,88 198,170" fill="url(#gPl)"/>
+  <polygon points="255,72 198,88 198,170" fill="url(#gPr)"/>
+  <polygon points="140,72 198,64 198,88" fill="#7d7d7b"/>
+  <polygon points="198,64 255,72 198,88" fill="#d2d1cc"/>
+  <path d="M198 196V326" stroke="rgba(0,0,0,.35)" stroke-width="1"/>
+</symbol>
+  </defs>
+</svg>

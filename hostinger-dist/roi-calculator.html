@@ -85,8 +85,72 @@ footer{border-top:1px solid var(--line);padding:28px 0;font-family:'IBM Plex Mon
 @media(max-width:760px){.tool{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://virtelon.com/"},{"@type":"ListItem","position":2,"name":"Free Tools","item":"https://virtelon.com/tools"},{"@type":"ListItem","position":3,"name":"What are missed leads costing you?","item":"https://virtelon.com/roi-calculator"}]}</script>
+<!--vh--><style id="vh-css">
+@font-face{font-family:Manrope;src:url("/assets/fonts/manrope-latin.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+body>nav,body>header,.mob-menu,body>footer{display:none!important}
+.vh{position:fixed;top:0;left:0;right:0;z-index:80;background:rgba(24,25,25,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(244,240,231,.12);font-family:Manrope,system-ui,sans-serif;color:#f4f0e7}
+.vh *,.vf *{box-sizing:border-box}
+.vh-in{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px);height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.vh a,.vf a{color:inherit;text-decoration:none}
+.vh-brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}.vh-brand svg{width:30px;height:25px}
+.vh-links{display:flex;gap:26px;font-size:15px;color:#c9c4b8}.vh-links a:hover,.vh-links a[aria-current]{color:#f4f0e7}.vh-links a[aria-current]{font-weight:700}
+.vh-r{display:flex;align-items:center;gap:10px}
+.vh-cta{display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;background:#f4bb62;color:#1a1405!important;font-weight:700;font-size:14px;line-height:1.2;white-space:nowrap}
+.vh-mb{display:none;width:42px;height:42px;border-radius:50%;border:1px solid rgba(244,240,231,.25);background:none;place-items:center;align-content:center;gap:4px;padding:0;cursor:pointer}.vh-mb i{display:block;width:16px;height:2px;border-radius:2px;background:#f4f0e7}
+@media (max-width:1080px){.vh-mb{display:grid}.vh-links{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;padding:8px max(5vw,18px) 16px;background:#181919;border-bottom:1px solid rgba(244,240,231,.12);max-height:calc(100vh - 68px);overflow:auto}.vh-links a{padding:13px 0;border-bottom:1px solid rgba(244,240,231,.12);font-size:17px;color:#f4f0e7}.vh-links a:last-child{border-bottom:0}.vh.mopen .vh-links{display:flex}}
+@media (max-width:400px){.vh-cta{padding:9px 13px;font-size:13px}}
+.vf{background:#111212;border-top:1px solid rgba(244,240,231,.12);color:#9d988d;font:13.5px/1.6 Manrope,system-ui,sans-serif;position:relative;z-index:2}
+.vf-in{max-width:1240px;margin:0 auto;padding:26px max(5vw,18px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px}
+.vf-links{display:flex;flex-wrap:wrap;gap:6px 18px}.vf a:hover{color:#f4f0e7}.vf .vh-brand{color:#f4f0e7;font-size:17px}.vf .vh-brand svg{width:26px;height:22px}
+</style><!--/vh-->
 </head>
 <body>
+<!--vh--><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+<linearGradient id="gLo" x1="0" y1="0" x2=".55" y2="1"><stop offset="0" stop-color="#9a9a98"/><stop offset=".55" stop-color="#3d3d3c"/><stop offset="1" stop-color="#121212"/></linearGradient>
+<linearGradient id="gLt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d4d3cf"/></linearGradient>
+<linearGradient id="gLb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bdbcb8"/><stop offset=".6" stop-color="#f1f0ec"/><stop offset="1" stop-color="#d9d8d3"/></linearGradient>
+<linearGradient id="gRo" x1="1" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#f2f1ed"/><stop offset="1" stop-color="#c9c8c3"/></linearGradient>
+<linearGradient id="gRt" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#5c5c5a"/><stop offset="1" stop-color="#d5d4cf"/></linearGradient>
+<linearGradient id="gRb" x1="1" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#a6a5a0"/><stop offset="1" stop-color="#5a5a58"/></linearGradient>
+<linearGradient id="gPl" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#7a7a78"/><stop offset="1" stop-color="#0d0d0d"/></linearGradient>
+<linearGradient id="gPr" x1="1" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#b4b3ae"/><stop offset="1" stop-color="#4e4e4c"/></linearGradient>
+<linearGradient id="gSh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="vClip"><path d="M0 0H396L198 326Z"/></clipPath>
+<symbol id="vlogo" viewBox="0 0 397 326">
+  <polygon points="0,0 73,48 198,246 198,326" fill="url(#gLo)"/>
+  <polygon points="0,0 160,50 120,52 73,48" fill="url(#gLt)"/>
+  <polygon points="73,48 120,52 98,61 120,67 198,196 198,246" fill="url(#gLb)"/>
+  <polygon points="396,0 198,326 198,246 326,48" fill="url(#gRo)"/>
+  <polygon points="396,0 326,48 278,52 236,50" fill="url(#gRt)"/>
+  <polygon points="326,48 278,52 300,61 278,67 198,196 198,246" fill="url(#gRb)"/>
+  <polygon points="140,72 198,88 198,170" fill="url(#gPl)"/>
+  <polygon points="255,72 198,88 198,170" fill="url(#gPr)"/>
+  <polygon points="140,72 198,64 198,88" fill="#7d7d7b"/>
+  <polygon points="198,64 255,72 198,88" fill="#d2d1cc"/>
+  <path d="M198 196V326" stroke="rgba(0,0,0,.35)" stroke-width="1"/>
+</symbol>
+  </defs>
+</svg><div class="vh" id="vh" role="banner"><div class="vh-in"><a class="vh-brand" href="/" aria-label="Virtelon home"><svg viewBox="0 0 397 326" aria-hidden="true"><use href="#vlogo"/></svg>Virtelon</a><div class="vh-links" role="navigation" aria-label="Main"><a href="/#all">Live demos</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/work">Work</a><a href="/products">Products</a><a href="/digital-marketing">Marketing</a><a href="/company">About Us</a><a href="/tools">Free Tools</a></div><span class="vh-r"><a class="vh-cta" href="/start">Start a Project</a><button class="vh-mb" id="vh-mb" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button></span></div></div><!--/vh-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <div class="vign"></div><div class="grain"></div>
 <nav><div class="nav-in">
   <a class="logo" href="/"><span class="mark"></span>Virtelon</a>
@@ -166,5 +230,6 @@ function calc(){
 [miss,val,conv].forEach(el=>el.addEventListener('input',calc));
 calc();
 </script>
+<!--vh--><div class="vf" role="contentinfo"><div class="vf-in"><a class="vh-brand" href="/"><svg viewBox="0 0 397 326" aria-hidden="true"><use href="#vlogo"/></svg>Virtelon</a><div class="vf-links"><a href="/digital-marketing">Digital marketing</a><a href="/industries/manufacturing">Manufacturing software</a><a href="/industries/trading-retail-distribution">Trading &amp; retail software</a><a href="/industries/fashion-online-stores">Fashion &amp; online stores</a><a href="/industries/hotels-venues-restaurants">Hotel &amp; venue software</a><a href="/industries/clinics-schools-services">Clinic, school &amp; service software</a><a href="/industries/business-websites">Business websites</a><a href="/solutions">Solutions</a><a href="/industries">Industries</a><a href="/products">Products</a><a href="/work">Work</a><a href="/company">Company</a><a href="/tools">Free tools</a><a href="/start">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div><span>© 2026 Virtelon Private Limited · CIN U63122BR2025PTC073368</span></div></div><script id="vh-js">(function(){var h=document.getElementById('vh'),b=document.getElementById('vh-mb');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('mopen');b.setAttribute('aria-expanded',o?'true':'false')});})();</script><!--/vh-->
 </body>
 </html>
