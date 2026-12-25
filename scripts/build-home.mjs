@@ -85,7 +85,7 @@ const IND = {
 for (const g of GK) must(IND[g], 'no industry page data for group ' + g);
 
 // One page per demo: /solutions/<slug>. The page name (d.k) is the search phrase, made from the demo title; "k" in demos.json overrides it.
-const SUFFIX = /\b(software|crm|erp|platform|dashboard|online store|online shop|e-commerce|tool|app|system)\b/i;
+const SUFFIX = /\b(software|crm|erp|platform|dashboard|online store|online shop|e-commerce)\b|\b(tool|app|system)$/i;
 const slugify = t => t.toLowerCase().replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const SOL = ALL.filter(d => /\.vercel\.app/.test(d.u));
 { const seen = new Set();
@@ -103,13 +103,15 @@ const card = (d, n) => `<a class="dc" href="${esc(d.u)}" target="_blank" rel="no
   + `<span class="shot">${d.shot ? `<img src="/assets/demos/thumbs/${esc(d.shot)}.webp" alt="${esc(d.t)}: demo screenshot" loading="lazy" decoding="async" width="640" height="400">` : `<span class="em" aria-hidden="true">${esc(d.ic)}</span>`}${d.live ? '<span class="lv">Live with a client</span>' : ''}</span>`
   + `<h4>${esc(d.t)}</h4><p>${esc(d.s)}</p></a>`;
 
-const HOME_N = 12, HOMEL = GK.flatMap(g => ALL.filter(d => d.g === g).slice(0, HOME_N));
+// demos with a real screenshot (or live with a client) come first wherever a list is shown
+const inG = g => { const l = ALL.filter(d => d.g === g); return l.filter(d => d.live || d.shot).concat(l.filter(d => !d.live && !d.shot)); };
+const HOME_N = 12, HOMEL = GK.flatMap(g => inG(g).slice(0, HOME_N));
 const groupsHtml = GK.map((g, gi) => {
-  const list = ALL.filter(d => d.g === g);
+  const list = inG(g);
   return `<section class="grp" id="demos-${g}" data-g="${g}"><div class="gh"><h3><span class="mono gold">${pad(gi + 1)}</span> ${esc(G[g])}</h3><a class="mono mute" href="/industries/${IND[g].slug}">${list.length} demos · see page →</a></div>`
     + `<div class="grid">${list.slice(0, HOME_N).map((d, i) => card(d, i + 1)).join('')}</div>`
-    + (list.length > 6 ? `<button class="more" type="button">Show more ${esc(G[g].toLowerCase())} demos</button>` : '')
-    + (list.length > HOME_N ? `<a class="allg mono" href="/industries/${IND[g].slug}">All ${list.length} ${esc(G[g].toLowerCase())} demos →</a>` : '') + '</section>';
+    + (list.length > 6 ? `<button class="more" type="button">Show more</button>` : '')
+    + (list.length > HOME_N ? `<a class="allg mono" href="/industries/${IND[g].slug}">See all ${list.length} →</a>` : '') + '</section>';
 }).join('\n');
 
 // laptop: every demo that has a screenshot, grouped in tabs; "top" is the picked ten
@@ -213,7 +215,7 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(24,25,25,.86);-webki
 .cov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}.cov li{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.cov b{display:block;font-size:18px;letter-spacing:-.02em}.cov span{display:block;margin-top:6px;color:var(--mute);font-size:14.5px}
 .others{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .sl{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.sl a{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:#d6d1c5}.sl a:hover{border-color:var(--gold);color:var(--ink)}
-.allg{display:inline-block;margin-top:18px;color:var(--gold)}.searching .allg{display:none}#res{margin-top:28px}.iq{margin-top:28px;width:100%;max-width:520px;padding:14px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+.allg{display:inline-block;margin:18px 0 0 16px;color:var(--gold)}.searching .allg{display:none}#res{margin-top:28px}.iq{margin-top:28px;width:100%;max-width:520px;padding:14px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
 .fnd{margin-top:28px;border-top:1px solid var(--line)}.fnd details{border-bottom:1px solid var(--line);padding:18px 0}.fnd summary{cursor:pointer;font-weight:700;font-size:18px;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none}.fnd summary::-webkit-details-marker{display:none}.fnd details .sl{margin-top:14px}
 .dshot{display:block;margin-top:36px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}.dshot img{display:block;width:100%;height:auto}
 .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}.pts li{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-weight:600;letter-spacing:-.01em}.pts li::before{content:"✓";color:var(--gold);margin-right:10px}
@@ -391,7 +393,7 @@ ${groupsHtml}
   <span class="mono lbl">Find your business</span>
   <h2 class="h2">Software and websites <b>by business type.</b></h2>
   <p class="lead" style="margin-top:14px">Each one has its own page with what it covers and a live demo you can open.</p>
-  <div class="fnd">${GK.map((g, i) => `<details${i ? '' : ' open'}><summary>${esc(G[g])} <span class="mono mute">${ALL.filter(d => d.g === g && d.page).length}</span></summary><div class="sl">${solLinks(ALL.filter(d => d.g === g).slice(0, HOME_N))}<a class="gold" href="/industries/${IND[g].slug}">All ${ALL.filter(d => d.g === g && d.page).length} →</a></div></details>`).join('')}</div>
+  <div class="fnd">${GK.map((g, i) => `<details${i ? '' : ' open'}><summary>${esc(G[g])} <span class="mono mute">${ALL.filter(d => d.g === g && d.page).length}</span></summary><div class="sl">${solLinks(inG(g).slice(0, HOME_N))}<a class="gold" href="/industries/${IND[g].slug}">All ${ALL.filter(d => d.g === g && d.page).length} →</a></div></details>`).join('')}</div>
 </div></section>
 <section class="band" id="faq" style="padding-top:0"><div class="wrap">
   <span class="mono lbl">Questions owners ask</span>
@@ -436,7 +438,7 @@ const jsMenu = `(function(){var d=document;d.documentElement.classList.remove('n
 const jsonld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 fs.mkdirSync(path.join(ROOT, 'hostinger-dist', 'industries'), { recursive: true });
 for (const g of GK) {
-  const I = IND[g], list = ALL.filter(d => d.g === g), url = 'https://virtelon.com/industries/' + I.slug;
+  const I = IND[g], list = inG(g), url = 'https://virtelon.com/industries/' + I.slug;
   must(I.title.length <= 75 && I.desc.length <= 200, 'title or description too long for ' + g);
   const lds = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://virtelon.com/' }, { '@type': 'ListItem', position: 2, name: 'Industries', item: 'https://virtelon.com/industries' }, { '@type': 'ListItem', position: 3, name: I.nav, item: url }] },
@@ -673,7 +675,7 @@ ${headerHtml}
 </div></section>
 <section class="band"><div class="wrap">
   <span class="mono lbl">Websites and software too</span>
-  <div class="others"><a class="btn" href="/industries/business-websites">Business websites</a><a class="btn" href="/#all">All ${ALL.length} live demos</a><a class="btn" href="/solutions">Solutions</a></div>
+  <div class="others"><a class="btn gold" href="/solutions/digital-marketing-work-samples">See our marketing work samples</a><a class="btn" href="/industries/business-websites">Business websites</a><a class="btn" href="/#all">All ${ALL.length} live demos</a><a class="btn" href="/solutions">Solutions</a></div>
 </div></section>
 <section class="band contact" id="contact"><div class="wrap">
   <span class="mono lbl">Talk to us</span>

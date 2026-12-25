@@ -1278,6 +1278,422 @@
    "shot": "mosquito-repellent-oneview-demo"
   },
   {
+   "g": "mfg",
+   "ic": "🍪",
+   "t": "Biscuit, Cookie and Rusk Factory",
+   "s": "Orders and truck load plan, Oven line shifts and yield, Recipe and pack cost per SKU, Quality checks and licence dates, Distributor outstanding and beats, Contract baking reports",
+   "u": "https://biscuit-rusk-factory-oneview-demo.vercel.app",
+   "shot": "biscuit-rusk-factory-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🫘",
+   "t": "Soya Chunks, Tofu and Soya Milk Unit",
+   "s": "Extruder run yield, Tofu and soya milk batches, Morning route delivery, Cold room make date and write-off, Chunk orders with GST bills, Cost per kg and profit",
+   "u": "https://soya-tofu-unit-oneview-demo.vercel.app",
+   "shot": "soya-tofu-unit-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🌾",
+   "t": "Besan and Sattu Mill",
+   "s": "Chana purchase and landed cost, Dal besan and sattu batches with out-turn, Packing with best-before and FIFO, Orders with route sheet and bills, Lab report and godown check log, Stock rate list and udhari",
+   "u": "https://besan-sattu-mill-oneview-demo.vercel.app",
+   "shot": "besan-sattu-mill-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🍲",
+   "t": "Pressure Cooker and Non-stick Cookware Maker",
+   "s": "Model master with parts list and cost per piece, Drawing to assembly batch tracking, Pressure and coating test log, Dealer schemes and spares orders, 5 year warranty complaints by batch, Aluminium rate and price list revision",
+   "u": "https://pressure-cooker-maker-oneview-demo.vercel.app",
+   "shot": "pressure-cooker-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧵",
+   "t": "Sewing and Embroidery Thread Manufacturing",
+   "s": "Shade grid order entry, Shade wise cone stock, Dye batches and lab dips, Yarn lot to box traceability, Winding and part dispatch with backorders, Article cost and margin per cone",
+   "u": "https://sewing-thread-maker-oneview-demo.vercel.app",
+   "shot": "sewing-thread-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧺",
+   "t": "Towel and Bedsheet Manufacturer",
+   "s": "Design and GSM master, Loom-wise production, Job-work weaver yarn balance, Dyeing and process challans, Grey check and seconds, Bale orders and party dues",
+   "u": "https://towel-bedsheet-maker-oneview-demo.vercel.app",
+   "shot": "towel-bedsheet-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🛍️",
+   "t": "PP and HDPE Woven Sack Manufacturer",
+   "s": "Bag spec master, Loom and plant floor, Quality lab and drop test, Bale dispatch with weighbridge, Polymer price revision, Outstanding ageing and margin",
+   "u": "https://woven-sack-maker-oneview-demo.vercel.app",
+   "shot": "woven-sack-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧱",
+   "t": "AAC Block and Fly-Ash Brick Plant",
+   "s": "Casting and autoclave batch tracking, Density and strength test certificates, Raw material weighbridge slips, Yard stock with brick curing dates, Block calculator and floor-wise orders, Truck dispatch with site-wise outstanding",
+   "u": "https://aac-block-plant-oneview-demo.vercel.app",
+   "shot": "aac-block-plant-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🥔",
+   "t": "Potato Chips and Puffs Factory",
+   "s": "Potato lot test and cold store rent, Fryer and extruder shift yield, Packing grams and laminate wastage, FIFO stock with short shelf life, Distributor orders with ladi schemes and beats, Truck load plan and credit",
+   "u": "https://potato-chips-factory-oneview-demo.vercel.app",
+   "shot": "potato-chips-factory-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🍫",
+   "t": "Chocolate Maker",
+   "s": "Batch temper logs and moulds, Gift and wedding orders, Short-life FIFO stock, Shop bakery and online supply, Cocoa price and box costing, Temperature log and dues",
+   "u": "https://chocolate-maker-oneview-demo.vercel.app",
+   "shot": "chocolate-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "☀️",
+   "t": "Solar Water Heater Manufacturing and Installation",
+   "s": "Site survey and sizing quotes, Tank production and leak test log, Tube stock and breakage, Installation jobs and sign-off, Warranty AMC and service tickets, Dealer dues and project billing",
+   "u": "https://solar-water-heater-oneview-demo.vercel.app",
+   "shot": "solar-water-heater-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧴",
+   "t": "PET Preform and Bottle Manufacturing",
+   "s": "Injection and blow shift logs, Resin drying and lab lot tests, Customer schedules and truck cube, Job work preform ledger, Mould register and new bottle quotes, Costing per 1000 pieces and outstanding",
+   "u": "https://pet-bottle-maker-oneview-demo.vercel.app",
+   "shot": "pet-bottle-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧦",
+   "t": "Socks and Hosiery Knitting Unit",
+   "s": "Style master with needle count and yarn mix, Knitting machine shift production, Order to machine planning, Toe closing to packing lots with piece wages, Yarn and finished stock in dozens, Party outstanding with cost per dozen",
+   "u": "https://socks-hosiery-unit-oneview-demo.vercel.app",
+   "shot": "socks-hosiery-unit-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "💧",
+   "t": "Drip and Sprinkler Irrigation Maker and Installer",
+   "s": "Farmer subsidy files, Design and BOQ calculator, Subsidy claim ageing, Installation jobs and trial run, Lateral extrusion and coil stock, Dealer and service tracking",
+   "u": "https://drip-irrigation-oneview-demo.vercel.app",
+   "shot": "drip-irrigation-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🛢️",
+   "t": "Lubricant and Grease Blending Plant",
+   "s": "Blend sheet and lab release, Base oil tanks and tanker receipts, Filling lines and packing stock, Dealer orders with credit limit, Mechanic coupon points, Batch code check and barrel ledger",
+   "u": "https://lubricant-blending-oneview-demo.vercel.app",
+   "shot": "lubricant-blending-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🏗️",
+   "t": "Aluminium Extrusion Plant",
+   "s": "Section and die master with kg per metre, Die wise press plan, Press recovery and downtime, Ageing and finishing batches, Metal rate plus conversion pricing, Weighbridge billing and outstanding",
+   "u": "https://aluminium-extrusion-oneview-demo.vercel.app",
+   "shot": "aluminium-extrusion-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🍚",
+   "t": "Puffed Rice (Murmura) and Roasted Grain Unit",
+   "s": "Soaking and drying yard log, Puffing shift yield and fuel, Bag stock and crispness check, Standing and festival bag orders, Tempo route sheet and cash udhari, Daily rate list and cost per kg",
+   "u": "https://murmura-puffed-rice-oneview-demo.vercel.app",
+   "shot": "murmura-puffed-rice-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🛏️",
+   "t": "Mosquito Net Manufacturing",
+   "s": "Wholesale and export orders with bales, Government and NGO tenders, Warp knitting and fabric roll register, Cutting plan with wastage, Stitching job-work ledger, Yarn stock and party outstanding",
+   "u": "https://mosquito-net-maker-oneview-demo.vercel.app",
+   "shot": "mosquito-net-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🔥",
+   "t": "Lime Kiln and Hydrated Lime Plant",
+   "s": "Limestone inward and weighbridge, Kiln log and fuel ratio, Lime lab grading and ageing, Hydration and bagging, CaO-based rate contracts, Dispatch shortage and dues",
+   "u": "https://lime-kiln-oneview-demo.vercel.app",
+   "shot": "lime-kiln-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🫛",
+   "t": "Frozen Food Processing Plant",
+   "s": "Pea season farmer procurement, Shift wise IQF and snack production, Cold store lots and temperature log, Quality and CCP records, Orders with FEFO picking and reefer dispatch, Cost per kg and margin",
+   "u": "https://frozen-food-plant-oneview-demo.vercel.app",
+   "shot": "frozen-food-plant-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🔩",
+   "t": "Aluminium and Zinc Pressure Die Casting",
+   "s": "Die life and maintenance register, Machine-wise shot and rejection log, Furnace charges and alloy lots, Customer schedule adherence, Job work challans and invoices, RFQ costing and alloy price claims",
+   "u": "https://die-casting-unit-oneview-demo.vercel.app",
+   "shot": "die-casting-unit-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🏭",
+   "t": "TMT Bar and Steel Re-rolling Mill",
+   "s": "Billet heat and chemistry, Rolling shift yield and downtime, Bar test certificates, Daily rate and dealer bookings, Size wise stock and weighbridge dispatch, Dealer credit and cost per tonne",
+   "u": "https://tmt-rolling-mill-oneview-demo.vercel.app",
+   "shot": "tmt-rolling-mill-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "⛓️",
+   "t": "Wire Drawing, Nails and Fencing Maker",
+   "s": "Wire rod coils and daily price list, Wire drawing and die stock, Annealing and galvanising with zinc use, Nail and fencing machine jobs, Orders billed by weight with tender and EMD tracking, Fencing quantity calculator",
+   "u": "https://wire-nails-fencing-oneview-demo.vercel.app",
+   "shot": "wire-nails-fencing-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🌀",
+   "t": "Mixer Grinder and Small Appliance Maker",
+   "s": "Model master with BOM and unit margin, Motor winding shop, Assembly line rejection and rework, Serial number testing and warranty card, Dealer orders with festival schemes and tenders, Warranty claims with service centres and spares",
+   "u": "https://mixer-grinder-maker-oneview-demo.vercel.app",
+   "shot": "mixer-grinder-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧶",
+   "t": "Khadi and Village Industries Institution",
+   "s": "Spinner and weaver register with passbook, Sliver to yarn to cloth tracking, Wage sheets with welfare fund, Cost chart per metre, Bhandar billing with season rebate, Stock and transfers across godown and shops",
+   "u": "https://khadi-institution-oneview-demo.vercel.app",
+   "shot": "khadi-institution-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🎀",
+   "t": "Zari, Lace and Border Manufacturing",
+   "s": "Design master with colour-ways and hit rate, Orders with shade approval and dispatch, Machine plan and zari shade lots, Job work challans and piece rate, Stock by design lot and remnant, Dalal dues with cheque register and goods returns",
+   "u": "https://zari-lace-maker-oneview-demo.vercel.app",
+   "shot": "zari-lace-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧊",
+   "t": "Thermocol (EPS) Products Factory",
+   "s": "Bead stock with batch age FIFO, Pre-expansion and silo ageing, Block cutting and shape moulding with mould register, OEM schedules and truck volume plan, Density and fusion quality checks, GST bills with cost per piece and outstanding",
+   "u": "https://thermocol-eps-maker-oneview-demo.vercel.app",
+   "shot": "thermocol-eps-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🖍️",
+   "t": "Chalk and Crayon Factory",
+   "s": "Chalk and crayon batches with drying and breakage, Shade-wise stock and set packing plan, Wholesaler private label and tender orders, Lab test report tracking, Dispatch and transit breakage claims, Dealer outstanding ageing",
+   "u": "https://chalk-crayon-maker-oneview-demo.vercel.app",
+   "shot": "chalk-crayon-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "⚙️",
+   "t": "Gear and Gearbox Manufacturer",
+   "s": "Sample gear calculator and costing, Job cards from blank to despatch, Hobbing machine loading board, Heat treatment challan and hardness report, Hob and cutter library with inspection, Gearbox assembly and customer outstanding",
+   "u": "https://gear-maker-oneview-demo.vercel.app",
+   "shot": "gear-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🚰",
+   "t": "Industrial Valve Manufacturer",
+   "s": "Valve master with BOM and dealer price list, Foundry castings with heat number and rejection debit, Machining and assembly job cards, Hydro test by serial with test certificate, Dealer and tender orders with inspection, Outstanding retention EMD and bank guarantee",
+   "u": "https://valve-maker-oneview-demo.vercel.app",
+   "shot": "valve-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧱",
+   "t": "Precast Boundary Wall and Concrete Products Yard",
+   "s": "Running foot quotation calculator, Daily casting and curing sheet, Ready vs curing stock with cube tests, Truck dispatch by weight and breakage, Installation progress and team piece rate, Site-wise profit and outstanding",
+   "u": "https://precast-wall-yard-oneview-demo.vercel.app",
+   "shot": "precast-wall-yard-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "👓",
+   "t": "Spectacle Frame and Sunglasses Maker and Wholesaler",
+   "s": "Model and colour wise stock, Production and job work, Order booking and courier dispatch, Salesman tours and sample trays, Shop dues and collection, Private label and returns",
+   "u": "https://spectacle-frame-maker-oneview-demo.vercel.app",
+   "shot": "spectacle-frame-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🪜",
+   "t": "Aluminium Ladder and Scaffolding Maker",
+   "s": "Section stock and offcuts, Cost per ladder by aluminium rate, Cutting list and job cards, Load test and serial register, Dealer price list and orders, Truck volume dispatch plan",
+   "u": "https://ladder-maker-oneview-demo.vercel.app",
+   "shot": "ladder-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🔩",
+   "t": "Ball and Roller Bearing Manufacturing",
+   "s": "Bearing number master with drawing, Stage-wise route cards and WIP, Heat treatment and noise-vibration testing, Distributor orders with scheme and OEM schedules, Boxed stock by brand, Cost per bearing and outstanding",
+   "u": "https://bearing-maker-oneview-demo.vercel.app",
+   "shot": "bearing-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🛞",
+   "t": "Tractor Trolley and Trailer Maker",
+   "s": "Order booking by trolley size, Steel estimate vs issue, Build stages and welder piece rate, Axle tyre and jack stock, Harvest credit village-wise dues, Old trolley exchange and repair",
+   "u": "https://tractor-trolley-maker-oneview-demo.vercel.app",
+   "shot": "tractor-trolley-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🔌",
+   "t": "Cable Tray and Slotted Angle Maker",
+   "s": "BOQ quotation by weight, Coil slitting and thickness stock, Punching bending welding job cards, Galvanising challans with zinc pickup, Project part dispatches and inspection reports, PO billing with retention",
+   "u": "https://cable-tray-maker-oneview-demo.vercel.app",
+   "shot": "cable-tray-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🏷️",
+   "t": "Label and Sticker Printing",
+   "s": "Job ticket per label, Proof approval and repeat recall, Die and plate library with life, Jumbo and slit reel stock, Day-wise press plan, Rate per 1,000 labels",
+   "u": "https://label-sticker-printing-oneview-demo.vercel.app",
+   "shot": "label-sticker-printing-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "💇‍♀️",
+   "t": "Human Hair, Wig and Extension Makers and Exporters",
+   "s": "Raw hair lots in kg by source, Length and grade sorting yield, Weft and wig job cards on piece rate, Stock by length grade colour and texture, USD proforma with packing list and tracking, Costing per 100 g and buyer outstanding",
+   "u": "https://wig-maker-oneview-demo.vercel.app",
+   "shot": "wig-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "⚖️",
+   "t": "Electronic Weighing Scale Makers and Dealers",
+   "s": "Model master by capacity and class, Serial and seal numbers on every sale, Stamping due register with WhatsApp reminder preview, Assembly and parts stock, Service and calibration job cards, Factory AMC visits and dealer dues",
+   "u": "https://weighing-scale-maker-oneview-demo.vercel.app",
+   "shot": "weighing-scale-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🫧",
+   "t": "Industrial and Medical Gas Filling Plant",
+   "s": "Cylinder master by serial number, Manifold filling log with purity, Full out and empty in ledger with rent, Route wise delivery challans, Hospital contracts and liquid oxygen refills, Hydro test due and missing cylinders",
+   "u": "https://oxygen-gas-plant-oneview-demo.vercel.app",
+   "shot": "oxygen-gas-plant-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧢",
+   "t": "Cap and Hat Manufacturer",
+   "s": "Order sheets with sample approval, Rush order daily target vs actual, Cutting to packing floor in dozens, Embroidery job work by stitch count, Material stock per 100 caps, Wholesale dozen price list and dues",
+   "u": "https://cap-hat-maker-oneview-demo.vercel.app",
+   "shot": "cap-hat-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🪧",
+   "t": "Signboard and Signage Maker",
+   "s": "Site measurement enquiry with photo note, Sq ft and letter height quote calculator, Design proof approval, Job cards and print queue, Fitting and repair visit schedule, Advance balance and material wastage",
+   "u": "https://signboard-maker-oneview-demo.vercel.app",
+   "shot": "signboard-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🪘",
+   "t": "Musical Instrument Makers and Sellers",
+   "s": "Karigar job cards and piece rate, Serial-wise showroom stock, Custom and bulk orders with advance, Repair and tuning estimates, Export and courier packing lists, Warranty register and outstanding",
+   "u": "https://musical-instrument-maker-oneview-demo.vercel.app",
+   "shot": "musical-instrument-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🚿",
+   "t": "Tap and Bath Fittings Manufacturer",
+   "s": "Series and MRP master, Brass rate costing, Plating job work pieces out and in, Pressure leak test, Distributor orders with target slabs and plumber points, Warranty replacement claims",
+   "u": "https://bath-fittings-maker-oneview-demo.vercel.app",
+   "shot": "bath-fittings-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🧤",
+   "t": "Safety Gloves and Workwear PPE Manufacturer",
+   "s": "Cut to pack lots with grading, Split leather yield, Knitting shift log, Factory rate contracts, Export test report tracking, Cost per dozen and outstanding",
+   "u": "https://safety-gloves-maker-oneview-demo.vercel.app",
+   "shot": "safety-gloves-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🎚️",
+   "t": "Electrical Switch and Accessories Manufacturing",
+   "s": "Range master with item codes packing and MRP, Mould-wise shift shots and parts stock, Piece rate assembly and wages, Testing and ISI lot register, Distributor orders with schemes and LR, Outstanding ageing and area targets",
+   "u": "https://electrical-switch-maker-oneview-demo.vercel.app",
+   "shot": "electrical-switch-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🏬",
+   "t": "Rolling Shutter Maker and Installer",
+   "s": "Site measurement and per sq ft quotation, Workshop job cards with cut list, Coil and roll forming stock, Installation team schedule, Motor warranty and AMC reminders, Builder part billing and outstanding",
+   "u": "https://rolling-shutter-maker-oneview-demo.vercel.app",
+   "shot": "rolling-shutter-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🥫",
+   "t": "Tin Container Manufacturing",
+   "s": "Tinplate stock by gauge and temper, Print design approval, Cutting plan with scrap %, Line output and leak rejects, Rate contracts linked to tinplate price, Daily truck dispatch and dues",
+   "u": "https://tin-container-maker-oneview-demo.vercel.app",
+   "shot": "tin-container-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🛠️",
+   "t": "FRP and Fibreglass Products Manufacturing",
+   "s": "Mould register with pulls and repair due, Lay-up job cards with curing and QC, Resin and glass mat stock with shelf life, Costing per piece by weight, Truck space dispatch with site installation, Outstanding and retention",
+   "u": "https://frp-products-maker-oneview-demo.vercel.app",
+   "shot": "frp-products-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🖲️",
+   "t": "PCB Assembly and Electronics Contract Manufacturing",
+   "s": "BOM and revision control, Customer kit shortage list, Stage-wise work orders and first article approval, Defect log and first pass yield, Reel stock with MSL and alternates, Job work and turnkey bills with material reconciliation",
+   "u": "https://pcb-assembly-unit-oneview-demo.vercel.app",
+   "shot": "pcb-assembly-unit-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🎨",
+   "t": "Printing Ink Manufacturer",
+   "s": "Shade matching and lab trials, Versioned shade recipe cards, Batch milling and QC readings, Solvent licence quantity register, Returnable drum ledger, Press complaint visits",
+   "u": "https://printing-ink-maker-oneview-demo.vercel.app",
+   "shot": "printing-ink-maker-oneview-demo"
+  },
+  {
+   "g": "mfg",
+   "ic": "🪵",
+   "t": "Wooden Pallet and Packing Case Manufacturers",
+   "s": "Pallet specs with cft and cost per pallet, Timber purchase and sawing yield, Cutting list and piece rate nailing, Heat treatment register, Machinery crate jobs with site visit, Customer schedules and truck dispatch",
+   "u": "https://wooden-pallet-maker-oneview-demo.vercel.app",
+   "shot": "wooden-pallet-maker-oneview-demo"
+  },
+  {
    "g": "trade",
    "ic": "🛵",
    "t": "Mart online shop & delivery",
@@ -1738,6 +2154,54 @@
    "s": "Mawa arrival with tare and spot test, Daily mandi rate board, Bhatti yield and paneer batches, Cold room lot age and spoilage, Buyer udhari khata and tins, Festival bookings and supplier shortfall",
    "u": "https://mawa-wholesale-oneview-demo.vercel.app",
    "shot": "mawa-wholesale-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🍽️",
+   "t": "Crockery, Kitchenware and Gift Store",
+   "s": "Barcode billing with set and loose piece, Wedding and bidaai list quotations, Corporate gift orders with logo printing, Hotel and caterer bulk supply on credit, Rack stock with slow-moving ageing, Transit breakage claims and warranty service",
+   "u": "https://crockery-gift-store-oneview-demo.vercel.app",
+   "shot": "crockery-gift-store-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🎧",
+   "t": "Mobile Accessories Wholesaler and Importer",
+   "s": "Model-wise cover and glass stock, Salesman beat orders and daily settlement, Shop credit limits and weekly collection, Warranty replacement and supplier claims, Import lot landed cost per piece, GST bills and estimate slips",
+   "u": "https://mobile-accessories-wholesale-oneview-demo.vercel.app",
+   "shot": "mobile-accessories-wholesale-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "⚡",
+   "t": "Diesel Generator Dealer, Service and Rental",
+   "s": "Load sheet to kVA quotation, Order to commissioning tracker, Engine serial and running hours register, A B C check AMC reminders, Breakdown tickets and spare parts, DG rental with diesel and hour billing",
+   "u": "https://genset-dealer-oneview-demo.vercel.app",
+   "shot": "genset-dealer-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🔬",
+   "t": "Optical Lens Wholesale and Rx Fitting Lab",
+   "s": "Right and left power job orders, Sphere by cylinder lens stock grid, Lab stages with late list, Breakage and remake register, Shop price list and credit statement, Runner route sheet",
+   "u": "https://lens-lab-oneview-demo.vercel.app",
+   "shot": "lens-lab-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "🪨",
+   "t": "Coal Depot and Coal Trader",
+   "s": "Purchase lots with transit shortage and moisture, Heap wise yard stock and daily report, Weighbridge slips and billing, Coal screening yield and stock survey, Transporter trips with shortage recovery, Party ledger with interest and cheque tracking",
+   "u": "https://coal-depot-oneview-demo.vercel.app",
+   "shot": "coal-depot-oneview-demo"
+  },
+  {
+   "g": "trade",
+   "ic": "💌",
+   "t": "Wedding Card Shop and Printer",
+   "s": "Design albums with slab rates, Matter sheet with proof sign-off, Print queue by machine and colour, Muhurat season calendar, Blank card stock and reorder, Advance balance and referral commission",
+   "u": "https://wedding-card-printer-oneview-demo.vercel.app",
+   "shot": "wedding-card-printer-oneview-demo"
   },
   {
    "g": "fashion",
@@ -2670,6 +3134,54 @@
    "shot": "motor-rewinding-oneview-demo"
   },
   {
+   "g": "svc",
+   "ic": "🚘",
+   "t": "Car Accessories and Decor Shop",
+   "s": "Job card with fitting bay, Package builder by car model, Stock with serials and warranty cards, Seat cover stitching orders, Showroom tie-up settlement, Coating wash reminders",
+   "u": "https://car-accessories-shop-oneview-demo.vercel.app",
+   "shot": "car-accessories-shop-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🖌️",
+   "t": "Painting and Waterproofing Contractors",
+   "s": "Room-wise measurement sheet, Economy Premium Luxury quotations with material and labour split, Room-wise shade code record, Site stage tracker with painter attendance and wages, Site material issue and leftover return, Milestone payments with RA bills and warranty register",
+   "u": "https://painting-contractor-oneview-demo.vercel.app",
+   "shot": "painting-contractor-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🔊",
+   "t": "DJ, Sound, Light and LED Wall Rental",
+   "s": "Date-wise booking calendar with clash check, Package builder with LED wall per sq ft, Serial-wise equipment and loading checklist, Crew duty and per-event payment, Sub-hire and cross-hire with repair log, Advance and after-event collection",
+   "u": "https://dj-sound-light-oneview-demo.vercel.app",
+   "shot": "dj-sound-light-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🐾",
+   "t": "Pet Shop, Grooming and Boarding",
+   "s": "Pet and owner profiles, Food refill reminders and subscriptions, Grooming slots and groomer commission, Boarding kennel calendar, Billing with batch expiry and loyalty points, Aquarium tank stock and mortality",
+   "u": "https://pet-shop-grooming-oneview-demo.vercel.app",
+   "shot": "pet-shop-grooming-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "🩸",
+   "t": "Dialysis Centre",
+   "s": "Shift-wise machine board, Patient schedule and scheme approvals, Session sheet with consumables, Missed session follow-up, Batch and expiry stock with per-session cost, Billing and claim batches",
+   "u": "https://dialysis-centre-oneview-demo.vercel.app",
+   "shot": "dialysis-centre-oneview-demo"
+  },
+  {
+   "g": "svc",
+   "ic": "✨",
+   "t": "Skin, Hair and Laser Clinic",
+   "s": "Enquiry pipeline with follow-ups, Session packages with EMI, Room and machine calendar, Consent and session sheet, Laser shot counter and service, Advance vs earned revenue",
+   "u": "https://skin-hair-clinic-oneview-demo.vercel.app",
+   "shot": "skin-hair-clinic-oneview-demo"
+  },
+  {
    "g": "web",
    "ic": "🏨",
    "t": "Hotel website",
@@ -3329,7 +3841,8 @@
    "t": "Digital marketing samples",
    "s": "Posts, playing reels, ad, Google listing and month plan for 64 businesses",
    "u": "https://marketing-samples-virtelon.vercel.app",
-   "shot": "marketing-samples-virtelon"
+   "shot": "marketing-samples-virtelon",
+   "k": "Digital marketing work samples"
   },
   {
    "g": "web",
@@ -4802,6 +5315,1030 @@
    "s": "Hold to spin the giant wheel",
    "u": "https://mela-rides-website-virtelon.vercel.app",
    "shot": "mela-rides-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🚕",
+   "t": "Valet parking website",
+   "s": "Tap the cars and free the taxi",
+   "u": "https://valet-parking-website-virtelon.vercel.app",
+   "shot": "valet-parking-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪢",
+   "t": "Wooden jhula website",
+   "s": "Push Dadi without spilling the tea",
+   "u": "https://wooden-jhula-website-virtelon.vercel.app",
+   "shot": "wooden-jhula-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🛏️",
+   "t": "Razai and blanket website",
+   "s": "Pull the quilt, the feet come out",
+   "u": "https://razai-blanket-website-virtelon.vercel.app",
+   "shot": "razai-blanket-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🔐",
+   "t": "Safe and tijori website",
+   "s": "Turn the dial and open the safe",
+   "u": "https://safe-locker-website-virtelon.vercel.app",
+   "shot": "safe-locker-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🖋️",
+   "t": "Calligraphy class website",
+   "s": "Write on the page with a flat nib",
+   "u": "https://calligraphy-class-website-virtelon.vercel.app",
+   "shot": "calligraphy-class-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍭",
+   "t": "Cotton candy stall website",
+   "s": "Swish the stick and grow a cloud",
+   "u": "https://cotton-candy-website-virtelon.vercel.app",
+   "shot": "cotton-candy-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🚠",
+   "t": "Ropeway website",
+   "s": "Drag the cabin across the valley",
+   "u": "https://ropeway-website-virtelon.vercel.app",
+   "shot": "ropeway-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎀",
+   "t": "Handmade rakhi website",
+   "s": "Make a rakhi and tie it",
+   "u": "https://handmade-rakhi-website-virtelon.vercel.app",
+   "shot": "handmade-rakhi-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥨",
+   "t": "Jalebi shop website",
+   "s": "Draw your own jalebi in hot oil",
+   "u": "https://jalebi-shop-website-virtelon.vercel.app",
+   "shot": "jalebi-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍣",
+   "t": "Sushi bar website",
+   "s": "Pick plates off the moving belt",
+   "u": "https://sushi-bar-website-virtelon.vercel.app",
+   "shot": "sushi-bar-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌯",
+   "t": "Shawarma shop website",
+   "s": "Shave the spit and roll it",
+   "u": "https://shawarma-shop-website-virtelon.vercel.app",
+   "shot": "shawarma-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌳",
+   "t": "Bonsai nursery website",
+   "s": "Prune the tree, then wait one year",
+   "u": "https://bonsai-nursery-website-virtelon.vercel.app",
+   "shot": "bonsai-nursery-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎯",
+   "t": "Darts club website",
+   "s": "Time your throw at the board",
+   "u": "https://darts-club-website-virtelon.vercel.app",
+   "shot": "darts-club-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥁",
+   "t": "Drum classes website",
+   "s": "Play the drums and wake the uncle upstairs",
+   "u": "https://drum-classes-website-virtelon.vercel.app",
+   "shot": "drum-classes-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🐕",
+   "t": "Dog trainer website",
+   "s": "Give a command, see if he listens",
+   "u": "https://dog-trainer-website-virtelon.vercel.app",
+   "shot": "dog-trainer-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧸",
+   "t": "Soft toy shop and repair website",
+   "s": "Stitch the teddy back together",
+   "u": "https://soft-toy-repair-website-virtelon.vercel.app",
+   "shot": "soft-toy-repair-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍩",
+   "t": "Donut shop website",
+   "s": "Glaze it, shake sprinkles, take a bite",
+   "u": "https://donut-shop-website-virtelon.vercel.app",
+   "shot": "donut-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥪",
+   "t": "Sandwich and toast stall website",
+   "s": "Open the toaster at the right second",
+   "u": "https://sandwich-toast-website-virtelon.vercel.app",
+   "shot": "sandwich-toast-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🖥️",
+   "t": "Web hosting company website",
+   "s": "Plug the cables, the cat pulls them out",
+   "u": "https://web-hosting-website-virtelon.vercel.app",
+   "shot": "web-hosting-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🦜",
+   "t": "Translation office website",
+   "s": "A parrot says it in six languages",
+   "u": "https://translation-office-website-virtelon.vercel.app",
+   "shot": "translation-office-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "💃",
+   "t": "Zumba classes website",
+   "s": "Tap to add one more person to the floor",
+   "u": "https://zumba-classes-website-virtelon.vercel.app",
+   "shot": "zumba-classes-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪈",
+   "t": "Bansuri and flute shop website",
+   "s": "Play the flute, the peacock opens",
+   "u": "https://bansuri-shop-website-virtelon.vercel.app",
+   "shot": "bansuri-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "⚖️",
+   "t": "Gold loan website",
+   "s": "Weigh the ornaments and get them back",
+   "u": "https://gold-loan-website-virtelon.vercel.app",
+   "shot": "gold-loan-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧋",
+   "t": "Bubble tea shop website",
+   "s": "Sip it and chase the last pearl",
+   "u": "https://bubble-tea-website-virtelon.vercel.app",
+   "shot": "bubble-tea-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍔",
+   "t": "Vada pav stall website",
+   "s": "Build it layer by layer, then bite",
+   "u": "https://vada-pav-website-virtelon.vercel.app",
+   "shot": "vada-pav-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥊",
+   "t": "Boxing gym website",
+   "s": "Write EMI on the bag and hit it",
+   "u": "https://boxing-gym-website-virtelon.vercel.app",
+   "shot": "boxing-gym-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌲",
+   "t": "Treehouse stay website",
+   "s": "Drag to turn day into night",
+   "u": "https://treehouse-stay-website-virtelon.vercel.app",
+   "shot": "treehouse-stay-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🖨️",
+   "t": "3D printing website",
+   "s": "Type a name and watch it print",
+   "u": "https://3d-printing-website-virtelon.vercel.app",
+   "shot": "3d-printing-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎤",
+   "t": "Karaoke lounge website",
+   "s": "Tap the words and get a sur score",
+   "u": "https://karaoke-lounge-website-virtelon.vercel.app",
+   "shot": "karaoke-lounge-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🚜",
+   "t": "Excavator rental website",
+   "s": "Dig, and the crowd grows",
+   "u": "https://excavator-rental-website-virtelon.vercel.app",
+   "shot": "excavator-rental-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🏓",
+   "t": "Table tennis hall website",
+   "s": "Play first to 5 against Sharma uncle",
+   "u": "https://table-tennis-website-virtelon.vercel.app",
+   "shot": "table-tennis-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪂",
+   "t": "Paragliding website",
+   "s": "Fly over the hills and get clicked",
+   "u": "https://paragliding-website-virtelon.vercel.app",
+   "shot": "paragliding-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧗",
+   "t": "Climbing gym website",
+   "s": "Tap the next hold and climb the wall",
+   "u": "https://climbing-gym-website-virtelon.vercel.app",
+   "shot": "climbing-gym-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎤",
+   "t": "Comedy club website",
+   "s": "Hear the punchline, watch Papa not laugh",
+   "u": "https://comedy-club-website-virtelon.vercel.app",
+   "shot": "comedy-club-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧇",
+   "t": "Waffle shop website",
+   "s": "Pour chocolate in every square",
+   "u": "https://waffle-shop-website-virtelon.vercel.app",
+   "shot": "waffle-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎹",
+   "t": "Piano school website",
+   "s": "Play the keys, light up the city",
+   "u": "https://piano-school-website-virtelon.vercel.app",
+   "shot": "piano-school-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🤼",
+   "t": "Kabaddi academy website",
+   "s": "Raid, touch and come home in one breath",
+   "u": "https://kabaddi-academy-website-virtelon.vercel.app",
+   "shot": "kabaddi-academy-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🚣",
+   "t": "River rafting website",
+   "s": "Paddle left and right past the rocks",
+   "u": "https://river-rafting-website-virtelon.vercel.app",
+   "shot": "river-rafting-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🐪",
+   "t": "Camel safari website",
+   "s": "Slide the sun down, tap the camel",
+   "u": "https://camel-safari-website-virtelon.vercel.app",
+   "shot": "camel-safari-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌶️",
+   "t": "Polyhouse builder website",
+   "s": "Pull the cover and save the crop from hail",
+   "u": "https://polyhouse-website-virtelon.vercel.app",
+   "shot": "polyhouse-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧣",
+   "t": "Pashmina shawl website",
+   "s": "Pull a whole shawl through a finger ring",
+   "u": "https://pashmina-shawl-website-virtelon.vercel.app",
+   "shot": "pashmina-shawl-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🫓",
+   "t": "Chole bhature shop website",
+   "s": "Fry it, watch it puff, lift it in time",
+   "u": "https://chole-bhature-website-virtelon.vercel.app",
+   "shot": "chole-bhature-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌽",
+   "t": "Bhutta stall website",
+   "s": "Turn the corn on coal, then nimbu masala",
+   "u": "https://bhutta-stall-website-virtelon.vercel.app",
+   "shot": "bhutta-stall-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🏚️",
+   "t": "Demolition contractor website",
+   "s": "Swing the ball, bring the building down",
+   "u": "https://demolition-website-virtelon.vercel.app",
+   "shot": "demolition-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥽",
+   "t": "VR arcade website",
+   "s": "Move the lens, uncle becomes a knight",
+   "u": "https://vr-arcade-website-virtelon.vercel.app",
+   "shot": "vr-arcade-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🔆",
+   "t": "Laser cutting website",
+   "s": "Draw one line, get a full jaali",
+   "u": "https://laser-cutting-website-virtelon.vercel.app",
+   "shot": "laser-cutting-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎲",
+   "t": "Board game house website",
+   "s": "Play snakes and ladders against Nani",
+   "u": "https://board-game-house-website-virtelon.vercel.app",
+   "shot": "board-game-house-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥾",
+   "t": "Trekking company website",
+   "s": "Walk from the village to the snow",
+   "u": "https://trekking-website-virtelon.vercel.app",
+   "shot": "trekking-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧵",
+   "t": "Khadi store website",
+   "s": "Turn the charkha, thread becomes cloth",
+   "u": "https://khadi-store-website-virtelon.vercel.app",
+   "shot": "khadi-store-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "⛲",
+   "t": "Fountain maker website",
+   "s": "Tap the jets and play the water",
+   "u": "https://fountain-maker-website-virtelon.vercel.app",
+   "shot": "fountain-maker-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🕰️",
+   "t": "Clock shop website",
+   "s": "Turn the hand, the whole day changes",
+   "u": "https://clock-shop-website-virtelon.vercel.app",
+   "shot": "clock-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌯",
+   "t": "Kathi roll shop website",
+   "s": "Fill the paratha and roll it",
+   "u": "https://kathi-roll-website-virtelon.vercel.app",
+   "shot": "kathi-roll-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "💪",
+   "t": "Akhada website",
+   "s": "Tap for one dand, the pehlwan grows",
+   "u": "https://akhada-website-virtelon.vercel.app",
+   "shot": "akhada-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "💎",
+   "t": "Gemstone shop website",
+   "s": "Cut a rough stone and turn it in the light",
+   "u": "https://gemstone-shop-website-virtelon.vercel.app",
+   "shot": "gemstone-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥞",
+   "t": "Paratha house website",
+   "s": "Roll the dough, see how round it is",
+   "u": "https://paratha-house-website-virtelon.vercel.app",
+   "shot": "paratha-house-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍾",
+   "t": "Goli soda website",
+   "s": "Shake, push the marble, stand back",
+   "u": "https://goli-soda-website-virtelon.vercel.app",
+   "shot": "goli-soda-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍚",
+   "t": "Idli shop website",
+   "s": "Stack hot idlis on the leaf",
+   "u": "https://idli-shop-website-virtelon.vercel.app",
+   "shot": "idli-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪞",
+   "t": "Mirror shop website",
+   "s": "Wipe the steam, see who is there",
+   "u": "https://mirror-shop-website-virtelon.vercel.app",
+   "shot": "mirror-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌿",
+   "t": "Terrarium studio website",
+   "s": "Build a forest in a jar",
+   "u": "https://terrarium-studio-website-virtelon.vercel.app",
+   "shot": "terrarium-studio-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎙️",
+   "t": "Podcast studio website",
+   "s": "Tap a guest, watch the recording build",
+   "u": "https://podcast-studio-website-virtelon.vercel.app",
+   "shot": "podcast-studio-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🛶",
+   "t": "Kayaking website",
+   "s": "Paddle left and right down the river",
+   "u": "https://kayaking-website-virtelon.vercel.app",
+   "shot": "kayaking-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🦴",
+   "t": "Orthopaedic clinic website",
+   "s": "Slide the X-ray and find the crack",
+   "u": "https://orthopaedic-clinic-website-virtelon.vercel.app",
+   "shot": "orthopaedic-clinic-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "💦",
+   "t": "Irrigation website",
+   "s": "Place sprinklers, the field turns green",
+   "u": "https://irrigation-website-virtelon.vercel.app",
+   "shot": "irrigation-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪜",
+   "t": "Ladder shop website",
+   "s": "Add steps till you reach the cat",
+   "u": "https://ladder-shop-website-virtelon.vercel.app",
+   "shot": "ladder-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥗",
+   "t": "Salad bar website",
+   "s": "Fill the bowl, then toss it",
+   "u": "https://salad-bar-website-virtelon.vercel.app",
+   "shot": "salad-bar-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "👶",
+   "t": "Child clinic website",
+   "s": "Blow bubbles till the baby laughs",
+   "u": "https://child-clinic-website-virtelon.vercel.app",
+   "shot": "child-clinic-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🚁",
+   "t": "Helicopter ride website",
+   "s": "Hold to climb over the hills",
+   "u": "https://helicopter-ride-website-virtelon.vercel.app",
+   "shot": "helicopter-ride-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "⛷️",
+   "t": "Ski school website",
+   "s": "Steer the skier through the flags",
+   "u": "https://ski-school-website-virtelon.vercel.app",
+   "shot": "ski-school-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🏄",
+   "t": "Surf school website",
+   "s": "Jump off the wave and spin",
+   "u": "https://surf-school-website-virtelon.vercel.app",
+   "shot": "surf-school-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧭",
+   "t": "Vastu consultant website",
+   "s": "Turn the house on the compass",
+   "u": "https://vastu-consultant-website-virtelon.vercel.app",
+   "shot": "vastu-consultant-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧠",
+   "t": "Counselling website",
+   "s": "Slowly untangle the thread",
+   "u": "https://counselling-website-virtelon.vercel.app",
+   "shot": "counselling-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍛",
+   "t": "Thali restaurant website",
+   "s": "Say bas, maharaj does not stop",
+   "u": "https://thali-restaurant-website-virtelon.vercel.app",
+   "shot": "thali-restaurant-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🔥",
+   "t": "Tandoor restaurant website",
+   "s": "Baste the kebabs, the fire jumps",
+   "u": "https://tandoor-restaurant-website-virtelon.vercel.app",
+   "shot": "tandoor-restaurant-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🛖",
+   "t": "Houseboat website",
+   "s": "Open the windows, see who is inside",
+   "u": "https://houseboat-website-virtelon.vercel.app",
+   "shot": "houseboat-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍝",
+   "t": "Pasta restaurant website",
+   "s": "Twirl the spaghetti on the fork",
+   "u": "https://pasta-restaurant-website-virtelon.vercel.app",
+   "shot": "pasta-restaurant-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎣",
+   "t": "Fishing trips website",
+   "s": "Drop the hook and pull up a fish",
+   "u": "https://fishing-trips-website-virtelon.vercel.app",
+   "shot": "fishing-trips-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "💻",
+   "t": "Laptop repair website",
+   "s": "Slide and the laptop opens in layers",
+   "u": "https://laptop-repair-website-virtelon.vercel.app",
+   "shot": "laptop-repair-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🤡",
+   "t": "Circus and joker website",
+   "s": "Add balls till the clown drops them",
+   "u": "https://circus-joker-website-virtelon.vercel.app",
+   "shot": "circus-joker-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🛺",
+   "t": "Auto rickshaw tours website",
+   "s": "Honk your way through the old city",
+   "u": "https://auto-tours-website-virtelon.vercel.app",
+   "shot": "auto-tours-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍪",
+   "t": "Cookie shop website",
+   "s": "Tap the cookie to take a bite",
+   "u": "https://cookie-shop-website-virtelon.vercel.app",
+   "shot": "cookie-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍲",
+   "t": "Soup shop website",
+   "s": "Stir the bowl, letters make a word",
+   "u": "https://soup-kitchen-website-virtelon.vercel.app",
+   "shot": "soup-kitchen-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌱",
+   "t": "Lawn care website",
+   "s": "Drag the mower and find lost things",
+   "u": "https://lawn-care-website-virtelon.vercel.app",
+   "shot": "lawn-care-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧀",
+   "t": "Cheese maker website",
+   "s": "Catch the mouse living in the cheese",
+   "u": "https://cheese-maker-website-virtelon.vercel.app",
+   "shot": "cheese-maker-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧩",
+   "t": "Puzzle shop website",
+   "s": "Drag the pieces and finish the picture",
+   "u": "https://puzzle-shop-website-virtelon.vercel.app",
+   "shot": "puzzle-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌮",
+   "t": "Taco stall website",
+   "s": "Fill the taco till it breaks",
+   "u": "https://taco-stall-website-virtelon.vercel.app",
+   "shot": "taco-stall-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌵",
+   "t": "Cactus shop website",
+   "s": "Tap a cactus and it flowers",
+   "u": "https://cactus-shop-website-virtelon.vercel.app",
+   "shot": "cactus-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧊",
+   "t": "Ice supplier website",
+   "s": "Break the block, see what is frozen inside",
+   "u": "https://ice-supplier-website-virtelon.vercel.app",
+   "shot": "ice-supplier-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥽",
+   "t": "Welding school website",
+   "s": "Drag the torch and join the broken heart",
+   "u": "https://welding-school-website-virtelon.vercel.app",
+   "shot": "welding-school-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥟",
+   "t": "Samosa shop website",
+   "s": "Fry one and lift it before it burns",
+   "u": "https://samosa-shop-website-virtelon.vercel.app",
+   "shot": "samosa-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🐑",
+   "t": "Sleep clinic website",
+   "s": "Count sheep till he falls asleep",
+   "u": "https://sleep-clinic-website-virtelon.vercel.app",
+   "shot": "sleep-clinic-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🦜",
+   "t": "Bird shop website",
+   "s": "Type a word and the bird says it",
+   "u": "https://bird-shop-website-virtelon.vercel.app",
+   "shot": "bird-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "👕",
+   "t": "Press wala website",
+   "s": "Iron the wrinkles out of a kurta",
+   "u": "https://press-wala-website-virtelon.vercel.app",
+   "shot": "press-wala-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎂",
+   "t": "Cake decorating studio website",
+   "s": "Pipe cream on the cake with a finger",
+   "u": "https://cake-studio-website-virtelon.vercel.app",
+   "shot": "cake-studio-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌬️",
+   "t": "Wind energy website",
+   "s": "Blow, and the village lights up",
+   "u": "https://wind-energy-website-virtelon.vercel.app",
+   "shot": "wind-energy-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🛼",
+   "t": "Roller skating rink website",
+   "s": "Tap and the skater does a trick",
+   "u": "https://roller-disco-website-virtelon.vercel.app",
+   "shot": "roller-disco-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🐍",
+   "t": "Snake rescue website",
+   "s": "Guide the snake into the bag",
+   "u": "https://snake-rescue-website-virtelon.vercel.app",
+   "shot": "snake-rescue-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🏖️",
+   "t": "Beach stay website",
+   "s": "Write on the sand, the wave reads it",
+   "u": "https://beach-stay-website-virtelon.vercel.app",
+   "shot": "beach-stay-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🎀",
+   "t": "Gift wrapping website",
+   "s": "Tap to fold, tie and add the bow",
+   "u": "https://gift-wrapping-website-virtelon.vercel.app",
+   "shot": "gift-wrapping-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🥞",
+   "t": "Pancake house website",
+   "s": "Flip it, or the dog gets it",
+   "u": "https://pancake-house-website-virtelon.vercel.app",
+   "shot": "pancake-house-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🩺",
+   "t": "Diabetes clinic website",
+   "s": "See how many spoons of sugar are in a drink",
+   "u": "https://diabetes-clinic-website-virtelon.vercel.app",
+   "shot": "diabetes-clinic-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "😷",
+   "t": "Air purifier website",
+   "s": "Switch on and the smog leaves the room",
+   "u": "https://air-purifier-website-virtelon.vercel.app",
+   "shot": "air-purifier-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧦",
+   "t": "Socks brand website",
+   "s": "Match the pairs on the washing line",
+   "u": "https://socks-brand-website-virtelon.vercel.app",
+   "shot": "socks-brand-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🔦",
+   "t": "Detective agency website",
+   "s": "Move the torch and find four clues",
+   "u": "https://detective-agency-website-virtelon.vercel.app",
+   "shot": "detective-agency-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🐂",
+   "t": "Wood pressed oil website",
+   "s": "Walk the bull and fill the bottle",
+   "u": "https://kolhu-oil-website-virtelon.vercel.app",
+   "shot": "kolhu-oil-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🌍",
+   "t": "Globe and map shop website",
+   "s": "Spin the globe, it lands on a city",
+   "u": "https://globe-shop-website-virtelon.vercel.app",
+   "shot": "globe-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "💡",
+   "t": "Lamp shop website",
+   "s": "Pull the cord and the mood changes",
+   "u": "https://lamp-shop-website-virtelon.vercel.app",
+   "shot": "lamp-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍒",
+   "t": "Litchi orchard website",
+   "s": "Swipe to peel the litchi",
+   "u": "https://litchi-orchard-website-virtelon.vercel.app",
+   "shot": "litchi-orchard-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🚧",
+   "t": "Road construction website",
+   "s": "Drag the roller and flatten the road",
+   "u": "https://road-construction-website-virtelon.vercel.app",
+   "shot": "road-construction-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🚢",
+   "t": "Freight forwarder website",
+   "s": "Drop containers on the ship",
+   "u": "https://freight-forwarder-website-virtelon.vercel.app",
+   "shot": "freight-forwarder-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "👖",
+   "t": "Denim repair website",
+   "s": "Tap a hole and a patch is stitched",
+   "u": "https://denim-repair-website-virtelon.vercel.app",
+   "shot": "denim-repair-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🍧",
+   "t": "Falooda shop website",
+   "s": "Build the glass layer by layer",
+   "u": "https://falooda-shop-website-virtelon.vercel.app",
+   "shot": "falooda-shop-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪷",
+   "t": "Makhana brand website",
+   "s": "Hit the seed and it pops white",
+   "u": "https://makhana-brand-website-virtelon.vercel.app",
+   "shot": "makhana-brand-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪧",
+   "t": "Hoarding advertising website",
+   "s": "Type your shop name, see it on a hoarding",
+   "u": "https://hoarding-ads-website-virtelon.vercel.app",
+   "shot": "hoarding-ads-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪵",
+   "t": "Timber mart website",
+   "s": "Saw the log and count its rings",
+   "u": "https://timber-mart-website-virtelon.vercel.app",
+   "shot": "timber-mart-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🛏️",
+   "t": "Hospital bed rental website",
+   "s": "Raise the bed and find the easy position",
+   "u": "https://hospital-bed-rental-website-virtelon.vercel.app",
+   "shot": "hospital-bed-rental-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🔪",
+   "t": "Kitchen knife website",
+   "s": "Swipe to slice flying vegetables",
+   "u": "https://kitchen-knives-website-virtelon.vercel.app",
+   "shot": "kitchen-knives-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🪗",
+   "t": "Harmonium maker website",
+   "s": "Play sa re ga ma on a real tuned harmonium",
+   "u": "https://harmonium-maker-website-virtelon.vercel.app",
+   "shot": "harmonium-maker-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧷",
+   "t": "Zip and button wholesale website",
+   "s": "Pull the zip open to see the buttons",
+   "u": "https://zip-button-website-virtelon.vercel.app",
+   "shot": "zip-button-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🫓",
+   "t": "Fresh roti delivery website",
+   "s": "Take the roti off when it puffs",
+   "u": "https://fresh-roti-website-virtelon.vercel.app",
+   "shot": "fresh-roti-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🚂",
+   "t": "Model train hobby shop website",
+   "s": "Drive a toy train around a small town",
+   "u": "https://model-train-website-virtelon.vercel.app",
+   "shot": "model-train-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🛏️",
+   "t": "Bedsheet and home linen website",
+   "s": "Shake the sheet and a new print lands",
+   "u": "https://bedsheet-brand-website-virtelon.vercel.app",
+   "shot": "bedsheet-brand-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🏗️",
+   "t": "TMT sariya and cement dealer website",
+   "s": "Bend the bar and watch it spring back",
+   "u": "https://tmt-sariya-website-virtelon.vercel.app",
+   "shot": "tmt-sariya-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "📮",
+   "t": "Parcel and courier booking website",
+   "s": "Pick two cities and send the parcel",
+   "u": "https://parcel-courier-website-virtelon.vercel.app",
+   "shot": "parcel-courier-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🕶️",
+   "t": "Sunglasses brand website",
+   "s": "Drag the glasses and see what the glare hid",
+   "u": "https://sunglasses-website-virtelon.vercel.app",
+   "shot": "sunglasses-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🧖",
+   "t": "Steam room and sauna builder website",
+   "s": "Wipe the foggy glass to look inside",
+   "u": "https://sauna-spa-website-virtelon.vercel.app",
+   "shot": "sauna-spa-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "📸",
+   "t": "Xerox and passport photo shop website",
+   "s": "Click the photo and eight copies print",
+   "u": "https://xerox-photo-website-virtelon.vercel.app",
+   "shot": "xerox-photo-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "🛝",
+   "t": "Playground equipment website",
+   "s": "Bounce two kids on a see-saw",
+   "u": "https://playground-equipment-website-virtelon.vercel.app",
+   "shot": "playground-equipment-website-virtelon"
+  },
+  {
+   "g": "web",
+   "ic": "📦",
+   "t": "Carton box maker website",
+   "s": "Fold a flat sheet into a full box",
+   "u": "https://carton-box-website-virtelon.vercel.app",
+   "shot": "carton-box-website-virtelon"
   }
  ]
 }
