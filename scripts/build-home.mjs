@@ -97,6 +97,16 @@ const SOL = ALL.filter(d => /\.vercel\.app/.test(d.u));
     must(d.slug && !seen.has(d.slug), 'duplicate or empty solution slug: ' + d.slug); seen.add(d.slug);
   } }
 const cap1 = t => t.charAt(0).toUpperCase() + t.slice(1);
+// Digital marketing samples by industry: /digital-marketing/<slug>. Data in home/marketing.json (made from the marketing samples source).
+const MKD = JSON.parse(fs.readFileSync(path.join(ROOT, 'home/marketing.json'), 'utf8'));
+const MKT = MKD.list, MKG = MKD.groups, mkByU = new Map();
+{ const byU = new Map(ALL.map(d => [d.u.replace(/\/$/, ''), d]));
+  for (const m of MKT) {
+    m.page = '/digital-marketing/' + m.slug;
+    m.low = /^(IT|DJ)\b/.test(m.ind) ? m.ind : m.ind[0].toLowerCase() + m.ind.slice(1);
+    m.an = /^[aeiou]/i.test(m.low) && !/^(IT|DJ)\b/.test(m.ind) || /^IT\b/.test(m.ind) ? 'an' : 'a';
+    for (const k of ['sw', 'web']) { const d = m[k] && byU.get(m[k].replace(/\/$/, '')); m[k] = d && d.page ? d : null; if (m[k]) mkByU.set(d.u, m); }
+  } }
 const solLinks = list => list.filter(d => d.page).map(d => `<a href="${d.page}">${esc(d.k)}</a>`).join('');
 
 const card = (d, n) => `<a class="dc" href="${esc(d.u)}" target="_blank" rel="noopener" data-t="${esc(d.t)}" data-q="${esc((d.t + ' ' + d.s + ' ' + G[d.g]).toLowerCase())}"${d.ext ? ' data-ext="1"' : ''}${n > 6 ? ' data-more="1"' : ''}>`
@@ -218,6 +228,9 @@ header.nav{position:sticky;top:0;z-index:30;background:rgba(24,25,25,.86);-webki
 .allg{display:inline-block;margin:18px 0 0 16px;color:var(--gold)}.searching .allg{display:none}#res{margin-top:28px}.iq{margin-top:28px;width:100%;max-width:520px;padding:14px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
 .fnd{margin-top:28px;border-top:1px solid var(--line)}.fnd details{border-bottom:1px solid var(--line);padding:18px 0}.fnd summary{cursor:pointer;font-weight:700;font-size:18px;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none}.fnd summary::-webkit-details-marker{display:none}.fnd details .sl{margin-top:14px}
 .dshot{display:block;margin-top:36px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}.dshot img{display:block;width:100%;height:auto}
+.mk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}.mk3 li{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.mk3 b{display:block;font-size:18px;letter-spacing:-.02em}.mk3 span,.mk3 em{display:block;margin-top:8px;color:var(--mut);font-size:15px;line-height:1.5;font-style:normal}.mk3 em{color:#d6d1c5}.mk3 ol{margin:10px 0 0 18px;color:var(--mut);font-size:15px;line-height:1.5}
+@media (max-width:860px){.mk3{grid-template-columns:minmax(0,1fr)}}
+.mnote{margin-top:14px;color:var(--mut);font-size:14px}.mgl{margin-top:26px}.mgl h3{font-size:16px;letter-spacing:-.01em;color:var(--mut)}
 .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}.pts li{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-weight:600;letter-spacing:-.01em}.pts li::before{content:"✓";color:var(--gold);margin-right:10px}
 @media (max-width:860px){.pts{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:860px){.cov{grid-template-columns:minmax(0,1fr)}}
@@ -595,7 +608,7 @@ ${headerHtml}
 <section class="band"><div class="wrap">
   <span class="mono lbl">Related</span>
   <div class="sl">${solLinks(rel)}</div>
-  <div class="others"><a class="btn" href="/industries/${I.slug}">All ${esc(I.nav.toLowerCase())}</a><a class="btn" href="/#all">All ${ALL.length} live demos</a></div>
+  <div class="others"><a class="btn" href="/industries/${I.slug}">All ${esc(I.nav.toLowerCase())}</a>${mkByU.has(d.u) ? `<a class="btn" href="${mkByU.get(d.u).page}">${esc(mkByU.get(d.u).ind)} digital marketing</a>` : ''}<a class="btn" href="/#all">All ${ALL.length} live demos</a></div>
 </div></section>
 <section class="band contact" id="contact"><div class="wrap">
   <span class="mono lbl">Start a project</span>
@@ -673,6 +686,12 @@ ${headerHtml}
   <span class="mono lbl">Questions owners ask</span>
   <div class="faq">${mfaq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
 </div></section>
+<section class="band" id="industries" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">By industry</span>
+  <h2 class="h2">Marketing samples for <b>${MKT.length} kinds of business.</b></h2>
+  <p class="lead">Each page shows sample posts, reel ideas, an ad and the Google searches we would work on for that business.</p>
+  ${Object.keys(MKG).map(g => `<div class="mgl"><h3>${esc(MKG[g])}</h3><div class="sl">${MKT.filter(m => m.grp === g).map(m => `<a href="${m.page}">${esc(m.ind)}</a>`).join('')}</div></div>`).join('')}
+</div></section>
 <section class="band"><div class="wrap">
   <span class="mono lbl">Websites and software too</span>
   <div class="others"><a class="btn gold" href="/solutions/digital-marketing-work-samples">See our marketing work samples</a><a class="btn" href="/industries/business-websites">Business websites</a><a class="btn" href="/#all">All ${ALL.length} live demos</a><a class="btn" href="/solutions">Solutions</a></div>
@@ -691,6 +710,111 @@ ${footerHtml}
 `;
   fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'digital-marketing.html'), page);
 }
+
+// ---- digital marketing by industry: /digital-marketing/<slug> ----
+fs.rmSync(path.join(ROOT, 'hostinger-dist', 'digital-marketing'), { recursive: true, force: true });
+fs.mkdirSync(path.join(ROOT, 'hostinger-dist', 'digital-marketing'), { recursive: true });
+for (const m of MKT) {
+  const url = 'https://virtelon.com' + m.page, live = 'https://virtelon-links.vercel.app/marketing/' + m.slug;
+  let title = `Digital Marketing for ${m.ind}: Reels, Posts & Ads | Virtelon`;
+  if (title.length > 70) title = `Digital Marketing for ${m.ind} | Virtelon`;
+  const desc = `Monthly digital marketing for ${m.an} ${m.low} business: sample Instagram posts, reel ideas, a WhatsApp ad and Google listing work. See the live sample.`.replace(/ business: /, m.low.length > 28 ? ': ' : ' business: ');
+  const img = `/assets/marketing/${m.slug}.webp`, og = 'https://virtelon.com' + img;
+  const kind = { ph: 'Photo post', ty: 'Question post', ls: 'Steps post', of: 'Offer post', sp: 'Speciality post', ct: 'Enquiry post' };
+  const fq = [
+    [`What do you post for ${m.an} ${m.low} business?`, `A mix of photo posts, question posts that get comments, step-by-step posts, offers and reels shot at your place. The samples on this page show the style for ${m.an} ${m.low} business. Your own plan is made for your brand and your city.`],
+    ['Are these real client posts?', `No. They are samples made by our team to show the style. "${m.brand}" is an example name, not a client. Your posts are made with your own photos, name and offers.`],
+    ['Do you also run ads?', 'Yes. We set up and run Instagram and Facebook ads through Meta. Most of our ads open a WhatsApp chat with your business, so enquiries come straight to your phone.'],
+    ['Will you work on Google also?', `Yes. We set up and keep your Google Business Profile active, so people who search for ${m.an} ${m.low} nearby can find you, call you and get directions.`],
+    ['How do we start?', 'Send your business name and your Instagram or Google link on WhatsApp. We look at it and tell you honestly what we would do.']];
+  const rel = MKT.filter(x => x.grp === m.grp && x !== m);
+  const lds = [
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://virtelon.com/' }, { '@type': 'ListItem', position: 2, name: 'Digital marketing', item: 'https://virtelon.com/digital-marketing' }, { '@type': 'ListItem', position: 3, name: m.ind, item: url }] },
+    { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#service', name: `Digital marketing for ${m.low}`, serviceType: 'Digital marketing', description: desc, url, image: og, areaServed: 'IN', provider: { '@id': 'https://virtelon.com/#organization' } },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+  const page = `<!DOCTYPE html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#181919">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${url}">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:site_name" content="Virtelon"><meta property="og:type" content="website"><meta property="og:locale" content="en_IN">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}">
+<meta property="og:image" content="${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${og}">
+${lds.map(jsonld).join('\n')}
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=${cssV}">
+</head>
+<body>
+<a class="skip" href="#sample">Skip to the sample</a>
+${logoDefs}
+${headerHtml}
+<main>
+<section class="ihero"><div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/digital-marketing">Digital marketing</a> / ${esc(m.ind)}</nav>
+  <h1>${esc(m.ind)} <b>digital marketing.</b></h1>
+  <p class="lead">Reels, posts, stories and Meta ads for ${m.an} ${esc(m.low)} business, planned and posted every month. Below is a sample of the kind of work we do, so you can see it before you talk to us.</p>
+  <div class="cta"><a class="btn gold" href="${live}" target="_blank" rel="noopener">See the live sample</a><a class="btn" href="${esc(WAM)}" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+  <a class="dshot" id="sample" href="${live}" target="_blank" rel="noopener"><img src="${img}" alt="Digital marketing sample for ${esc(m.low)}: Instagram posts and reels" width="1200" height="630" fetchpriority="high"></a>
+  <p class="mnote">Sample brand "${esc(m.brand)}" is an example name, not a client.</p>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Sample posts</span>
+  <h2 class="h2">Six post ideas for <b>your pages.</b></h2>
+  <ul class="mk3">${m.posts.map(([k, t, u, c]) => `<li><b>${esc(t)}</b><span>${esc(kind[k] || 'Post')}: ${esc(u.split(';').join(', '))}</span><em>${esc(c)}</em></li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Sample reels</span>
+  <h2 class="h2">Three reels we would <b>shoot at your place.</b></h2>
+  <ul class="mk3">${m.reels.map(r => `<li><b>${esc(r.t)}</b><span>Opening line: ${esc(r.h)}</span><ol>${r.s.map(x => `<li>${esc(x)}</li>`).join('')}</ol><em>Ends with: ${esc(r.e)}</em></li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Ads and Google</span>
+  <h2 class="h2">Enquiries on WhatsApp, <b>found on Google.</b></h2>
+  <ul class="mk3"><li><b>Sample ad</b><span>${esc(m.ad[0])}</span><em>Headline: ${esc(m.ad[1])}</em></li><li><b>Who sees the ad</b><span>${esc(m.who.join('. '))}</span><em>The ad opens a WhatsApp chat with your business.</em></li><li><b>Google searches we work on</b><span>${esc(m.gq.join(', '))}</span><em>Through your Google Business Profile, kept active with posts and photos.</em></li></ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Festival stories</span>
+  <h2 class="h2">Story ideas around <b>the calendar.</b></h2>
+  <ul class="pts">${m.fest.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">What is included</span>
+  <h2 class="h2">Everything your pages need, <b>every month.</b></h2>
+  <ul class="cov">${MK.map(([h, p]) => `<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('')}</ul>
+</div></section>
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <span class="mono lbl">Questions owners ask</span>
+  <div class="faq">${fq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+</div></section>
+<section class="band"><div class="wrap">
+  <span class="mono lbl">Related</span>
+  <div class="others">${m.sw ? `<a class="btn" href="${m.sw.page}">${esc(m.sw.k)}</a>` : ''}${m.web ? `<a class="btn" href="${m.web.page}">${esc(m.web.k)}</a>` : ''}<a class="btn" href="/digital-marketing">All digital marketing</a></div>
+  <div class="sl">${rel.map(x => `<a href="${x.page}">${esc(x.ind)} marketing</a>`).join('')}</div>
+</div></section>
+<section class="band contact" id="contact"><div class="wrap">
+  <span class="mono lbl">Talk to us</span>
+  <h2>Send your Instagram or Google link.</h2>
+  <p class="lead">Share your business name and your Instagram or Google link on WhatsApp. We will look at it and tell you honestly what we would do.</p>
+  <div class="cta"><a class="btn gold" href="${esc(WAM)}" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+</div></section>
+</main>
+${footerHtml}
+<script>${jsMenu}</script>
+</body>
+</html>
+`;
+  fs.writeFileSync(path.join(ROOT, 'hostinger-dist', 'digital-marketing', m.slug + '.html'), page);
+}
+console.log(`build-home: ${MKT.length} marketing industry pages written`);
 
 // ---- older pages (solutions, industries, work, products, company, start, tools...): same header, menu and footer as the home page.
 // Their own nav and footer stay in the file but are hidden, so their scripts keep working. Text, titles and URLs are not touched.
@@ -740,6 +864,7 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
 const smPath = path.join(ROOT, 'hostinger-dist', 'sitemap.xml'), today = new Date().toISOString().slice(0, 10);
 let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url><loc>https:\/\/virtelon\.com\/(industries\/|solutions\/|digital-marketing)[^<]*<\/loc>.*?<\/url>/g, '')
   .replace(/(<loc>https:\/\/virtelon\.com\/<\/loc><lastmod>)[^<]+/, '$1' + today);
-sm = sm.replace('</urlset>', `  <url><loc>https://virtelon.com/digital-marketing</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>\n` + GK.map(g => `  <url><loc>https://virtelon.com/industries/${IND[g].slug}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>\n`).join('') + SOL.map(d => `  <url><loc>https://virtelon.com${d.page}</loc><lastmod>${today}</lastmod><priority>0.7</priority></url>\n`).join('') + '</urlset>');
+sm = sm.replace('</urlset>', `  <url><loc>https://virtelon.com/digital-marketing</loc><lastmod>${today}</lastmod><priority>0.8</priority></url>\n` + MKT.map(m => `  <url><loc>https://virtelon.com${m.page}</loc><lastmod>${today}</lastmod><priority>0.7</priority><image:image><image:loc>https://virtelon.com/assets/marketing/${m.slug}.webp</image:loc></image:image></url>\n`).join('') + GK.map(g => `  <url><loc>https://virtelon.com/industries/${IND[g].slug}</loc><lastmod>${today}</lastmod><priority>0.9</priority></url>\n`).join('') + SOL.map(d => `  <url><loc>https://virtelon.com${d.page}</loc><lastmod>${today}</lastmod><priority>0.7</priority>${d.shot ? `<image:image><image:loc>https://virtelon.com/assets/demos/shots/${d.shot}.webp</image:loc></image:image>` : ''}</url>\n`).join('') + '</urlset>');
+if (!sm.includes('xmlns:image')) sm = sm.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">');
 fs.writeFileSync(smPath, sm);
 console.log(`build-home: ${GK.length} industry pages + sitemap written`);
