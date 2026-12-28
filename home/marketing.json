@@ -1,0 +1,7223 @@
+{
+"groups": {
+"food": "Food",
+"shop": "Shops",
+"health": "Beauty & health",
+"edu": "Education",
+"home": "Property & home",
+"travel": "Travel & stay",
+"auto": "Auto",
+"biz": "B2B & services"
+},
+"list": [
+{
+"slug": "restaurant",
+"ind": "Restaurant",
+"brand": "Handi House",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Biryani ka dhakkan khulte hi",
+"Aaj shaam handi taiyaar hai",
+"Dhakkan khula aur poori gali ko pata chal gaya. Aaj kis ke saath aa rahe ho? Tag karo."
+],
+[
+"ty",
+"Naan ya roti?",
+"Comment mein ladai shuru karo",
+"Ek hi chun sakte ho. Naan team ya roti team? Neeche likho."
+],
+[
+"ls",
+"Ghar ki party ka khana, 3 step mein",
+"Kitne log hain, batao;Menu WhatsApp par chuno;Time par khana ghar pahunchega",
+"Birthday ho ya kitty party, khana hum par chhodo. \"PARTY\" likh kar bhejo."
+],
+[
+"of",
+"Thali of the day",
+"Roz naya menu, roz dopahar",
+"Aaj ki thali mein kya hai? Story dekho ya seedha WhatsApp karo."
+],
+[
+"sp",
+"Tandoor se seedha plate tak",
+"Garam hi serve hota hai",
+"Paneer tikka thanda ho gaya to maza kya. Isliye plate tandoor ke paas hi lagti hai."
+],
+[
+"ct",
+"Sunday ko kitchen band rakho",
+"Ghar walon ko bahar le aao",
+"Mummy ko bhi chhutti chahiye. Sunday table book karne ke liye WhatsApp karo."
+]
+],
+"reels": [
+{
+"t": "Dhakkan khulne wala shot",
+"h": "Ye awaaz suno",
+"s": [
+"Close-up: handi par chammach, seal todne ki awaaz",
+"Slow motion bhaap, peeche se halki light",
+"Ghee girta hua, camera bilkul paas",
+"Table par haath aate hue, sab ek saath kha rahe hain"
+],
+"e": "Aaj raat ka plan?"
+},
+{
+"t": "Ek din kitchen mein",
+"h": "Subah 7 baje kitchen aisa dikhta hai",
+"s": [
+"Shutter khulta hai, chef apron pehnta hai",
+"Kadhai mein pyaaz, haath se masala",
+"Fast cuts: plates, orders, waiter",
+"Chef khud plate rakhta hai aur muskurata hai"
+],
+"e": "Mehnat dikhti nahi, swaad mein aati hai"
+},
+{
+"t": "Customer se ek sawaal",
+"h": "Yahan sabse pehle kya khaoge?",
+"s": [
+"Owner mic lekar table par poochta hai",
+"Asli customer ka jawab, permission lekar",
+"Doosri table, bachche ka jawab best hota hai",
+"Owner camera ki taraf dekh kar poochta hai"
+],
+"e": "Comment mein likho"
+}
+],
+"bio": [
+"North Indian khana, dheemi aanch par",
+"Dine in, takeaway, party orders"
+],
+"ad": [
+"Aaj raat khana kaun banayega? Koi nahi. Handi garam hai, table khaali hai. WhatsApp par table book karo.",
+"Family dinner tonight?"
+],
+"who": [
+"5 km ke andar rehne wale log",
+"Families, 24 to 50, evening 5 to 10 baje"
+],
+"chat": [
+"Hi, aaj 8 baje 6 logon ki table milegi?",
+"Ji bilkul. Kis naam se book karun? AC hall ya terrace?",
+"Terrace. Menu bhi bhej do",
+"Ye raha menu. 8 baje terrace, 6 log, booking pakki. Milte hain!"
+],
+"gc": "Restaurant",
+"gu": "Sunday special menu is out. Table booking open on WhatsApp.",
+"gq": [
+"best restaurant near me",
+"biryani near me",
+"family restaurant",
+"party order khana"
+],
+"fest": [
+"Til ke laddoo ke saath Sankranti thali",
+"Tiranga thali, sirf aaj",
+"Do log, ek table, no phone",
+"Holi ke baad gujiya aur garam khana"
+],
+"sw": "https://restaurant-oneview-demo.vercel.app",
+"web": "https://neighbourhood-demo.vercel.app"
+},
+{
+"slug": "cafe",
+"ind": "Cafe & coffee shop",
+"brand": "Kulhad & Co",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Do coffee, ek lambi baat",
+"Table 4 sabse shaant hai",
+"Jis dost se mahino se baat nahi hui, usko tag karo. Coffee yahin peeyenge."
+],
+[
+"ty",
+"Chai log ya coffee log?",
+"Sach bolna",
+"Is sawaal par dosti toot sakti hai. Comment mein apni team chuno."
+],
+[
+"ls",
+"Laptop lekar aa rahe ho?",
+"Wifi password counter par;Plug har deewar ke paas;Dopahar 12 se 4 sabse shaant",
+"Ghar se kaam boring ho gaya? Apna corner yahan dhoondho."
+],
+[
+"of",
+"Croissant abhi nikla hai",
+"Subah ka pehla batch",
+"Subah wale log hi samjhenge. Garam croissant, black coffee, aur 10 minute shaanti."
+],
+[
+"sp",
+"Chai ko bhi time do",
+"Paanch minute, bina phone ke",
+"Achhi chai jaldi mein nahi banti. Aur jaldi mein peeni bhi nahi chahiye."
+],
+[
+"ct",
+"Aapka doosra ghar",
+"Bas yahan bartan nahi dhone",
+"Subah se shaam tak darwaza khula hai. Aa jao, jagah hai."
+]
+],
+"reels": [
+{
+"t": "Ek cup kaise banta hai",
+"h": "30 second mein ek cup",
+"s": [
+"Grinder ki awaaz se shuru, koi music nahi",
+"Kettle, thermometer, haath",
+"Top shot, latte art banta hua",
+"Barista cup camera ki taraf badhata hai"
+],
+"e": "Agla cup aapka"
+},
+{
+"t": "Cafe ke 4 type ke log",
+"h": "Aap kaunse wale ho?",
+"s": [
+"Cafe ka wide shot",
+"Staff khud acting kare",
+"Ek chai, poora akhbaar",
+"Coffee thandi, photo perfect"
+],
+"e": "Apne dost ko tag karo"
+},
+{
+"t": "Subah 7 baje",
+"h": "Shehar uthne se pehle",
+"s": [
+"Khaali sadak, shutter khulta hai",
+"Staff table lagata hai, natural light",
+"Coffee machine on",
+"Roz aane wale uncle, permission lekar"
+],
+"e": "Subah milte hain"
+}
+],
+"bio": [
+"Coffee, chai aur lambi baatein",
+"Work friendly, wifi, plug point"
+],
+"ad": [
+"Ghar par kaam nahi ho raha? Wifi, plug point, coffee aur shaanti, sab yahan hai. Aaj apna corner chuno.",
+"Your work corner is free"
+],
+"who": [
+"3 se 4 km, colleges aur offices ke paas",
+"18 to 35, students, freelancers, couples"
+],
+"chat": [
+"Hi, 10 logon ka birthday kar sakte hain?",
+"Haan ji, upar wala corner book ho jayega. Kaunsi date?",
+"Saturday 6 baje. Cake bahar se la sakte?",
+"Bilkul. Saturday 6 baje, 10 log, corner aapka. Menu bhej raha hoon."
+],
+"gc": "Cafe",
+"gu": "New winter menu on the board this week.",
+"gq": [
+"cafe near me",
+"coffee shop with wifi",
+"birthday cafe",
+"work cafe"
+],
+"fest": [
+"Til chikki ke saath adrak chai",
+"Chhutti ka din, lambi coffee",
+"Do cup, ek table",
+"Rang chhudao, coffee pilao"
+],
+"web": "https://dopahar-cafe.vercel.app"
+},
+{
+"slug": "bakery",
+"ind": "Bakery & cakes",
+"brand": "Meethi Oven",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Chocolate se koi naraz nahi rehta",
+"Aaj ka fresh batch",
+"Kisi se maafi maangni hai? Is cake ke saath jao. Kaam ho jayega."
+],
+[
+"ty",
+"Last slice kiska?",
+"Apne us dost ko tag karo",
+"Har group mein ek hota hai jo last slice chura leta hai. Tag karo."
+],
+[
+"ls",
+"Custom cake order kaise karein",
+"Date aur kitne log;Flavour aur theme ki photo;Hum design bhejenge, aap OK karo",
+"Birthday yaad aaya abhi? Ghabrao mat, WhatsApp karo."
+],
+[
+"of",
+"Cupcake box",
+"Office party ke liye bana",
+"Chhota box, badi khushi. Kitne chahiye, WhatsApp par batao."
+],
+[
+"sp",
+"Strawberry season aa gaya",
+"Asli fruit, asli cream",
+"Season chhota hota hai, isliye jaldi. Strawberry cake ke order khule hain."
+],
+[
+"ct",
+"Naam hum likhenge, sundar likhenge",
+"Spelling do baar check hoti hai",
+"Cake par galat naam se bura kuch nahi. Isliye likhne se pehle aapko photo bhejte hain."
+]
+],
+"reels": [
+{
+"t": "Cake par drip",
+"h": "Ruko, drip dekho",
+"s": [
+"Chocolate girti hui, extreme close-up",
+"Alag rang, wahi satisfaction",
+"Chhuri andar jaati hai, layers dikhti hain",
+"Ek ek strawberry haath se"
+],
+"e": "Aapka cake kaunsa?"
+},
+{
+"t": "Raat 11 baje ka order",
+"h": "\"Bhaiya, kal subah chahiye\"",
+"s": [
+"Phone par message, baker ka expression",
+"Fast cuts: aata, butter, whisk",
+"Topper aur sprinkles lagte hue",
+"Box band, ribbon, customer ki smile"
+],
+"e": "Kal birthday hai?"
+},
+{
+"t": "Flavour ladai",
+"h": "Chocolate ya strawberry?",
+"s": [
+"Dono cake aamne saamne",
+"Staff ek side khada",
+"Baaki sab doosri side",
+"Dono plate camera ki taraf"
+],
+"e": "Vote comment mein"
+}
+],
+"bio": [
+"Cakes, cupcakes aur breads",
+"Custom cake: 1 din pehle batao"
+],
+"ad": [
+"Birthday kal hai aur cake abhi tak nahi socha? Photo bhejo, naam batao, baaki hum dekh lenge.",
+"Order a custom cake"
+],
+"who": [
+"7 km, ghar tak delivery wala area",
+"Parents, couples, office teams, 22 to 45"
+],
+"chat": [
+"Mujhe unicorn wala cake chahiye, Sunday ko",
+"Bahut pyaara rahega! Kitne log honge, aur egg ya eggless?",
+"15 log, eggless",
+"Theek hai. 3 design bhej raha hoon, jo pasand aaye uspe OK kar dijiye."
+],
+"gc": "Bakery",
+"gu": "Strawberry cakes are in season. Order one day ahead.",
+"gq": [
+"cake shop near me",
+"eggless cake",
+"birthday cake delivery",
+"custom cake"
+],
+"fest": [
+"Til gur cookies ka box",
+"Tiranga cupcakes",
+"Dil wala cake, dil se",
+"Holi ke rang, cake par"
+],
+"sw": "https://sweets-bakery-oneview-demo.vercel.app",
+"web": "https://bakery-website-virtelon.vercel.app"
+},
+{
+"slug": "icecream",
+"ind": "Ice cream & desserts",
+"brand": "Barfeela",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Pighalne se pehle kha lo",
+"Photo baad mein",
+"Teen second ka rule: photo lo, phir seedha khao. Pighal gayi to humari galti nahi."
+],
+[
+"ty",
+"Cup ya cone?",
+"Galat jawab koi nahi",
+"Cup wale safe khelte hain. Cone wale zindagi jeete hain. Aap?"
+],
+[
+"ls",
+"Sundae khud banao",
+"Do scoop chuno;Ek sauce chuno;Topping jitni himmat ho",
+"Aapka combo comment mein likho. Sabse ajeeb wala hum banakar dekhenge."
+],
+[
+"of",
+"Berry stick",
+"Naya flavour, thoda khatta",
+"Khatta, meetha, thanda. Pehli bite par aankh band ho jaati hai."
+],
+[
+"sp",
+"Ek photo mein kitne flavour?",
+"Gino aur batao",
+"Sahi ginti comment karo. Chalo dekhte hain kiski nazar tez hai."
+],
+[
+"ct",
+"Bachchon ki party, thandi party",
+"Ice cream counter aapke ghar",
+"Birthday par ice cream counter lagwao. Date bhejo, details WhatsApp par."
+]
+],
+"reels": [
+{
+"t": "Scoop wali awaaz",
+"h": "Volume badhao",
+"s": [
+"Scoop karne ki awaaz, mic paas",
+"Cone par pehla scoop",
+"Doosra scoop, thoda jhukta hua",
+"Sprinkles girte hue slow motion"
+],
+"e": "Raat ko niklo"
+},
+{
+"t": "Sardi mein ice cream",
+"h": "Kaun bola sardi mein nahi khaate?",
+"s": [
+"Dost jacket mein ice cream kha rahe hain",
+"Funny close-up",
+"Haath phir counter par",
+"Sab hanste hue"
+],
+"e": "Us dost ko tag karo"
+},
+{
+"t": "Naya flavour test",
+"h": "Aankh band, flavour batao",
+"s": [
+"Customer aankh band, spoon",
+"Galat jawab par buzzer",
+"Suspense pause",
+"Sab taali bajate hain"
+],
+"e": "Aap try karoge?"
+}
+],
+"bio": [
+"Scoops, sundaes aur kulfi",
+"Raat 11 tak khula"
+],
+"ad": [
+"Khaane ke baad kuch meetha? Aaj raat family ko lekar niklo. Flavours ka board naya hai.",
+"Tonight's dessert plan"
+],
+"who": [
+"4 km, shaam 7 ke baad",
+"Families, students, 16 to 45"
+],
+"chat": [
+"Kids party ke liye ice cream milegi? 25 bachche",
+"Haan ji. Counter lagwana hai ya cups deliver karein?",
+"Counter. 5 tareekh",
+"Done. 5 tareekh, 25 bachche. 6 flavour ki list bhej raha hoon, 3 chun lijiye."
+],
+"gc": "Ice cream shop",
+"gu": "New berry stick is on the board this week.",
+"gq": [
+"ice cream near me",
+"late night dessert",
+"kulfi",
+"ice cream party order"
+],
+"fest": [
+"Patang udao, kulfi khao",
+"Teen rang, teen scoop",
+"Ek sundae, do spoon",
+"Holi ki garmi, thanda jawab"
+],
+"sw": "https://ice-cream-dairy-oneview-demo.vercel.app",
+"web": "https://ice-cream-website-virtelon.vercel.app"
+},
+{
+"slug": "venue",
+"ind": "Banquet & wedding venue",
+"brand": "Shagun Lawns",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Mandap se vidaai tak",
+"Sab ek hi jagah",
+"Guests ka parking, khana, stage, kamre. Ek baar visit karo, tension khatam."
+],
+[
+"ty",
+"Shaadi 2027 mein hai?",
+"Achhi dates pehle jaati hain",
+"Muhurat wale din sabse pehle book hote hain. Apni date comment ya WhatsApp karo."
+],
+[
+"ls",
+"Venue dekhne jao to ye poochho",
+"Parking kitni gaadi ki hai;Baarish hui to backup kya;Light jaaye to kitni der",
+"Save kar lo. Kisi bhi venue par jao, ye teen sawaal zaroor poochho."
+],
+[
+"of",
+"Birthday bhi yahin",
+"Chhota hall, poori masti",
+"Pehla birthday ho ya pachaswa. Chhote functions ke liye alag hall hai."
+],
+[
+"sp",
+"Table bhi kahani kehti hai",
+"Phool, light, naam",
+"Decor chhoti cheezon se banta hai. Ye setup kis function par achha lagega?"
+],
+[
+"ct",
+"Din ka function, alag hi raunak",
+"Haldi aur mehndi ke liye",
+"Dhoop, peela rang aur dhol. Haldi ke liye open lawn dekhne aao."
+]
+],
+"reels": [
+{
+"t": "Khaali hall se shaadi tak",
+"h": "Subah aur raat ka fark",
+"s": [
+"Khaali hall ka wide shot, tripod wahin rahe",
+"Team kaam karti hui, timelapse",
+"Usi jagah se raat ka shot",
+"Couple ki entry, family ki permission lekar"
+],
+"e": "Aapki date kaunsi hai?"
+},
+{
+"t": "Venue ka tour",
+"h": "60 second mein poora venue",
+"s": [
+"Gate se walk shuru, ek hi shot",
+"Dining area",
+"Open lawn",
+"Chhota hall"
+],
+"e": "Asli mein dekhna hai?"
+},
+{
+"t": "Baraat aane wali hai",
+"h": "10 minute bache hain",
+"s": [
+"Manager walkie par, energy high",
+"Fast cuts",
+"Light tester",
+"Dhol, baraat, slow motion"
+],
+"e": "Shaadi ka stress humara"
+}
+],
+"bio": [
+"Shaadi, reception, birthday, corporate",
+"Visit ke liye WhatsApp karo"
+],
+"ad": [
+"Shaadi ki date fix ho gayi? Venue bhi fix kar lo. Date bhejo, availability aaj hi batate hain. Visit free hai.",
+"Check your wedding date"
+],
+"who": [
+"40 km ke shehar aur gaon",
+"Engaged couples, maa baap 45 se 60, recently engaged"
+],
+"chat": [
+"22 February ko lawn khaali hai?",
+"Check karke batata hoon. Kitne guest honge, aur din ka function hai ya raat ka?",
+"Raat, 400 log",
+"22 Feb raat available hai. Kal shaam 5 baje visit rakh dein? Hall, lawn aur menu sab dikha denge."
+],
+"gc": "Banquet hall",
+"gu": "Haldi and mehndi setups in the open lawn. Visits open daily.",
+"gq": [
+"marriage hall near me",
+"wedding lawn",
+"birthday party hall",
+"banquet with rooms"
+],
+"fest": [
+"Naye saal ki pehli dates khuli hain",
+"Corporate function, tiranga setup",
+"Ring ceremony ka mausam",
+"Holi milan ke liye lawn"
+],
+"sw": "https://virtelon-venue-os.vercel.app",
+"web": "https://green-heritage-resort.vercel.app"
+},
+{
+"slug": "hotel",
+"ind": "Hotel & resort",
+"brand": "Neelkanth Bay",
+"grp": "travel",
+"posts": [
+[
+"ph",
+"Out of office, aaj se",
+"Alarm band rakhna",
+"Boss ko mail bhej do. Baaki intezaam ho jayega."
+],
+[
+"ty",
+"Monday ko bhi chhutti le lo",
+"Sunday raat ka dar khatam",
+"Ek extra din sab badal deta hai. Kaun sa weekend?"
+],
+[
+"ls",
+"Pack karne se pehle",
+"ID card sabka;Swimwear, warna pachtaoge;Charger, haan wahi",
+"Har trip par charger kaun bhoolta hai? Tag karo."
+],
+[
+"of",
+"Room with a yawn",
+"Itna aaram ki neend aa jaye",
+"Subah der tak sona allowed hai. Late breakfast bhi."
+],
+[
+"sp",
+"Pool subah 7 baje",
+"Jab koi nahi hota",
+"Jaldi uthne walon ka secret. Paani shaant, chai garam."
+],
+[
+"ct",
+"Nadi kinare ek raat",
+"Room se 10 minute ki doori",
+"Ghoomne ki list hum bana kar dete hain. Bas pooch lena."
+]
+],
+"reels": [
+{
+"t": "Check-in moment",
+"h": "Darwaza kholo",
+"s": [
+"Guest POV, key card ki awaaz",
+"View reveal, music drop yahin",
+"Bare feet walking shot",
+"Phone table par ulta"
+],
+"e": "Kab aa rahe ho?"
+},
+{
+"t": "24 ghante yahan",
+"h": "Ek din, zero plan",
+"s": [
+"Drone ya chhat se shot",
+"Garam poori ya toast",
+"Hammock, kitaab",
+"Sunset, silhouettes"
+],
+"e": "Kuch na karne aao"
+},
+{
+"t": "Staff ki pasand",
+"h": "Hum khud kahan jaate hain",
+"s": [
+"Staff member camera se baat karta hai",
+"Local jagah",
+"Local dhaba ya cafe",
+"Loop back"
+],
+"e": "Local tips free hain"
+}
+],
+"bio": [
+"Rooms, pool aur subah ki shaanti",
+"Direct booking WhatsApp par"
+],
+"ad": [
+"Is weekend kahin nahi ja rahe? Ab ja rahe ho. Direct WhatsApp par room dekho, date batao, book karo.",
+"Weekend rooms available"
+],
+"who": [
+"200 km ke bade shehar",
+"Couples aur families, 25 to 50, travel pasand"
+],
+"chat": [
+"Friday se Sunday 2 rooms chahiye",
+"Zaroor. Kitne adults aur bachche hain?",
+"4 adults, 2 bachche",
+"Do pool facing rooms khaali hain. Photos aur total bhej raha hoon, OK ho to hold kar deta hoon."
+],
+"gc": "Resort",
+"gu": "Poolside breakfast is back this month.",
+"gq": [
+"resort near me",
+"hotel with pool",
+"weekend stay",
+"family resort"
+],
+"fest": [
+"Long weekend, Sankranti wala",
+"26 January ka break",
+"Do log, ek view",
+"Holi yahan, safai hamari"
+],
+"sw": "https://virtelon-hotel-operations-demo.vercel.app",
+"web": "https://virtelon-hotel-demo.vercel.app"
+},
+{
+"slug": "travel",
+"ind": "Travel agency",
+"brand": "Musafir Trips",
+"grp": "travel",
+"posts": [
+[
+"ph",
+"Baadal neeche, aap upar",
+"Pahaadon ka season",
+"Is photo mein kaun hona chahiye? Usko bhejo."
+],
+[
+"ty",
+"Goa ka plan phir cancel?",
+"Group ka naam batao",
+"Sach batao, kitne saal se chal raha hai ye plan?"
+],
+[
+"ls",
+"Family trip bigadne se bachao",
+"Din mein do jagah, bas;Hotel station se door na ho;Ek din khaali rakho",
+"Mummy papa ke saath ja rahe ho to ye save kar lo."
+],
+[
+"of",
+"Kerala, dheere dheere",
+"Houseboat wali raat",
+"Paani, naariyal ke ped aur koi jaldi nahi. Plan maango."
+],
+[
+"sp",
+"Jaipur, sirf 2 din mein",
+"Subah kila, shaam bazaar",
+"Weekend mein ho jaata hai. Din ka plan caption se nahi, WhatsApp se lo."
+],
+[
+"ct",
+"Barf pehli baar dekhni hai?",
+"Kapde hum batayenge",
+"Pehli barf hamesha yaad rehti hai. January aur February sabse achhe."
+]
+],
+"reels": [
+{
+"t": "Budget nahi, plan chahiye",
+"h": "Ye galti sab karte hain",
+"s": [
+"Founder camera ke saamne, 1 line",
+"Fast cuts, thaka hua traveller",
+"Slow shots",
+"Wide view, 2 second chup"
+],
+"e": "Plan sahi banwao"
+},
+{
+"t": "Trip se pehle aur baad",
+"h": "Office se seedha yahan",
+"s": [
+"Laptop band hone ki awaaz par cut",
+"Client ka apna clip, permission lekar",
+"Khaana, hansi",
+"Airport par funny face"
+],
+"e": "Agla number aapka"
+},
+{
+"t": "3 jagah February ke liye",
+"h": "February mein yahan jao",
+"s": [
+"Location ka best 3 second clip",
+"Rang, bazaar",
+"Barf",
+"Teeno ek screen par"
+],
+"e": "Save kar lo"
+}
+],
+"bio": [
+"Family trips, honeymoon, group tours",
+"Plan WhatsApp par, 1 din mein"
+],
+"ad": [
+"Family trip ka plan har baar group chat mein hi mar jaata hai? Dates aur kitne log bhejo, plan hum bana dete hain.",
+"Get a trip plan"
+],
+"who": [
+"Aapka shehar aur aas paas ke district",
+"Families, newly married, 25 to 55"
+],
+"chat": [
+"Feb mein 5 din, 2 adults 1 bachcha",
+"Badhiya. Pahaad, beach ya Kerala jaisa green?",
+"Kerala",
+"Munnar 2 raat, Alleppey houseboat 1 raat, Kochi 1 raat. Din wise plan PDF bhej raha hoon."
+],
+"gc": "Travel agency",
+"gu": "February family plans are ready. Ask for the day-wise plan.",
+"gq": [
+"travel agent near me",
+"kerala package",
+"honeymoon package",
+"family tour"
+],
+"fest": [
+"Patang wali trip: Gujarat",
+"Long weekend nikal lo",
+"Honeymoon ya phir se honeymoon",
+"Holi Mathura mein"
+],
+"sw": "https://travel-oneview-demo.vercel.app",
+"web": "https://travel-website-virtelon.vercel.app"
+},
+{
+"slug": "builder",
+"ind": "Real estate & builder",
+"brand": "Aangan Homes",
+"grp": "home",
+"posts": [
+[
+"ph",
+"Shaam ko ghar aisa lage",
+"Sample flat dekhne aao",
+"Light, hawa aur thoda sa garden. Site visit ke liye WhatsApp."
+],
+[
+"ty",
+"Kiraya ya EMI?",
+"Aapka number kya kehta hai",
+"Dono ka hisaab ek kaagaz par likh kar dekho. Sheet chahiye to WhatsApp karo."
+],
+[
+"ls",
+"Flat lene se pehle 3 kaagaz",
+"RERA number, website par check;Title aur approved map;Carpet area likha hua",
+"Kisi se bhi khareedo, ye teen cheezein zaroor dekho. Save kar lo."
+],
+[
+"of",
+"Sample flat khula hai",
+"Roz 10 se 6",
+"Photo se faisla mat karo. Aakar deewar chhoo kar dekho."
+],
+[
+"sp",
+"Dhoop kis kamre mein aati hai?",
+"Naksha dekh kar poochho",
+"Achha ghar wo jahan subah light na jalani pade."
+],
+[
+"ct",
+"Site par is hafte kya hua",
+"Har mahine asli photo",
+"Kaam kahan tak pahuncha, wo chhupana kyun. Har mahine update milega."
+]
+],
+"reels": [
+{
+"t": "Khaali plot se ghar tak",
+"h": "Yahan kuch nahi tha",
+"s": [
+"Purani photo, date likhi hui",
+"Construction timelapse",
+"Pehli baar darwaza khulta hai",
+"Family andar aati hai, permission lekar"
+],
+"e": "Aapka number kab?"
+},
+{
+"t": "2 BHK ka tour",
+"h": "Carpet area samjho",
+"s": [
+"Agent tape lekar khada hai",
+"Asli furniture ke saath",
+"Kapde aur chai dono",
+"Walkthrough end"
+],
+"e": "Tape lekar aao"
+},
+{
+"t": "Ek sawaal, sachcha jawab",
+"h": "Loan milega ya nahi?",
+"s": [
+"Customer ka sawaal text mein",
+"Expert simple bhasha mein",
+"Whiteboard par 2 line",
+"Ulta mat karo"
+],
+"e": "Apna sawaal bhejo"
+}
+],
+"bio": [
+"2 aur 3 BHK, plots, ready flats",
+"Site visit har din 10 se 6"
+],
+"ad": [
+"Har mahine kiraya jaata hai aur ghar kisi aur ka rehta hai. Sample flat ek baar dekh lo, faisla baad mein.",
+"Book a free site visit"
+],
+"who": [
+"Shehar aur 25 km ke andar",
+"28 to 50, home loan aur property dekhne wale"
+],
+"chat": [
+"2 BHK ka size aur location bhejo",
+"Ji. Rehne ke liye dekh rahe hain ya investment?",
+"Rehne ke liye, school paas chahiye",
+"Samajh gaya. School wali side ka floor plan bhej raha hoon. Sunday 11 baje visit theek rahegi?"
+],
+"gc": "Real estate developer",
+"gu": "This month's construction photos are up.",
+"gq": [
+"2 bhk flat near me",
+"plots for sale",
+"ready to move flat",
+"builder near me"
+],
+"fest": [
+"Naye saal mein nayi chaabi",
+"Apni zameen, apna jhanda",
+"Shubh din, griha pravesh",
+"Apne aangan ki pehli Holi"
+],
+"sw": "https://real-estate-oneview-demo.vercel.app",
+"web": "https://builder-website-virtelon.vercel.app"
+},
+{
+"slug": "interior",
+"ind": "Interior design & furniture",
+"brand": "Lakdi Studio",
+"grp": "home",
+"posts": [
+[
+"ph",
+"Deewar khaali thi, ab nahi",
+"Ek shelf, bees photo",
+"Ghar badalne ke liye deewar todna zaroori nahi. Kabhi shelf kaafi hai."
+],
+[
+"ty",
+"Sofa pehle ya rang pehle?",
+"Zyada log ulta karte hain",
+"Pehle sofa, phir rang. Kapde ka shade limited hota hai, paint ka nahi."
+],
+[
+"ls",
+"Chhota kamra bada dikhana hai",
+"Parda chhat se lagao;Sofa deewar se thoda door;Ek badi light nahi, teen chhoti",
+"Aaj hi try karo. Before after bhejna mat bhoolna."
+],
+[
+"of",
+"Light 40 percent decor hai",
+"Ek lamp se shuru karo",
+"Tube light band karo, ek lamp jalao. Fark khud dekho."
+],
+[
+"sp",
+"Hara sofa, himmat ka kaam",
+"Aur sabse zyada tareef",
+"Beige safe hai. Hara yaad rehta hai. Aap kaunsa loge?"
+],
+[
+"ct",
+"Office jahan log rukna chahein",
+"Reception se canteen tak",
+"Team ko naya office nahi, sahi layout chahiye. Floor plan bhejo."
+]
+],
+"reels": [
+{
+"t": "Before after",
+"h": "Isi kamre ko pehchano",
+"s": [
+"Before shot, same angle",
+"Haath se lamp lagta hua",
+"Delivery aur placement",
+"After, same angle, match cut"
+],
+"e": "Apne kamre ki photo bhejo"
+},
+{
+"t": "Kaarigar ka haath",
+"h": "Machine se nahi bana",
+"s": [
+"Workshop, lakdi ka buraada",
+"Awaaz ke saath close-up",
+"Rang badalta hua",
+"Final placement"
+],
+"e": "Custom size banta hai"
+},
+{
+"t": "3 galtiyan ghar banate waqt",
+"h": "Ye mat karna",
+"s": [
+"Designer camera ke saamne",
+"Asli example dikhao",
+"Flat dikhta hai kamra",
+"Darwaze mein atka sofa, funny"
+],
+"e": "Save kar lo"
+}
+],
+"bio": [
+"Ghar, office aur custom furniture",
+"Pehli meeting mein layout"
+],
+"ad": [
+"Ghar mil gaya, ab andar kya karein samajh nahi aa raha? Kamre ki ek photo bhejo, pehla layout idea hum dete hain.",
+"Send a photo of your room"
+],
+"who": [
+"Naye flats wale area, 20 km",
+"Naye ghar wale, 28 to 55"
+],
+"chat": [
+"3 BHK ka interior karwana hai",
+"Congratulations! Floor plan hai kya, aur kab shift hona hai?",
+"Haan, April tak",
+"Achha time hai. Plan bhej dijiye, 2 din mein living aur kitchen ka layout dikhata hoon."
+],
+"gc": "Interior designer",
+"gu": "New living room layouts added to photos.",
+"gq": [
+"interior designer near me",
+"modular kitchen",
+"custom furniture",
+"sofa shop"
+],
+"fest": [
+"Naya saal, naya kona",
+"Ghar mein teen rang, dhang se",
+"Do log, ek reading corner",
+"Holi se pehle sofa cover"
+],
+"sw": "https://virtelon-interior-os.vercel.app",
+"web": "https://interior-website-virtelon.vercel.app"
+},
+{
+"slug": "solar",
+"ind": "Solar company",
+"brand": "Suraj Shakti",
+"grp": "home",
+"posts": [
+[
+"ph",
+"Chhat khaali hai, dhoop free hai",
+"Dono ko milao",
+"Chhat par abhi kya rakha hai? Purana cooler? Usse behtar idea hai."
+],
+[
+"ty",
+"Bijli bill aaya kya?",
+"Photo bhejo, hisaab hum karenge",
+"Bill ki ek photo se pata chal jaata hai kitne panel chahiye."
+],
+[
+"ls",
+"Panel lagwane se pehle",
+"Chhat par chhaya kahan aati hai;Pichhle 12 mahine ke unit;Warranty likhit mein",
+"Kisi se bhi lagwao, ye teen cheezein pehle dekh lo."
+],
+[
+"of",
+"Suraj ki chhutti nahi hoti",
+"Baadal mein bhi thoda kaam",
+"Baarish mein kam banti hai, band nahi hoti. Sawaal ho to poochho."
+],
+[
+"sp",
+"Panel saaf kaise karein",
+"Subah, sirf paani se",
+"Dopahar mein garam panel par thanda paani mat daalna. Subah ka time sahi hai."
+],
+[
+"ct",
+"Factory ki chhat bhi kaam kare",
+"Din ki shift, din ki bijli",
+"Jab machine din mein chalti hai, solar sabse zyada kaam aata hai."
+]
+],
+"reels": [
+{
+"t": "Meter ulta kaise ghoomta hai",
+"h": "Ye meter dekho",
+"s": [
+"Net meter ka close-up",
+"Panel, dhoop ka timelapse",
+"Simple arrow animation",
+"Ghar ki light on"
+],
+"e": "Apna bill bhejo"
+},
+{
+"t": "Ek din mein installation",
+"h": "Subah 8 se shaam 5",
+"s": [
+"Team ki gaadi aati hai",
+"Drill, safety belt dikhao",
+"Drone shot",
+"Owner switch dabata hai"
+],
+"e": "Chhat ka survey"
+},
+{
+"t": "Sach ya jhooth",
+"h": "Solar sardi mein band?",
+"s": [
+"Sadak par logon se poochho",
+"Thandi dhoop mein bhi kaam karta hai",
+"Doosra sawaal",
+"Engineer jawab deta hai"
+],
+"e": "Aur sawaal?"
+}
+],
+"bio": [
+"Ghar, dukaan aur factory ke liye rooftop solar",
+"Chhat ka survey book karo"
+],
+"ad": [
+"Bijli bill ki photo bhejo. Hum batayenge aapki chhat par kitne panel lagenge aur kitne unit banenge. Survey ke baad likhit plan.",
+"Send your bill photo"
+],
+"who": [
+"50 km, apne makaan wale area",
+"Makaan malik, factory owner, 30 to 60"
+],
+"chat": [
+"Mera bill 3 kamre ka hai, solar lagega?",
+"Haan lag sakta hai. Bill ki photo aur chhat ki ek photo bhejenge?",
+"Bhej di",
+"Mil gayi. Chhat par sheher ki taraf chhaya hai, isliye survey zaroori hai. Kal 11 baje theek?"
+],
+"gc": "Solar energy company",
+"gu": "How to clean your panels: early morning, plain water.",
+"gq": [
+"solar panel near me",
+"rooftop solar",
+"solar for home",
+"solar for factory"
+],
+"fest": [
+"Suraj uttarayan, bill dakshinayan",
+"Apni bijli, apni azaadi",
+"Peela rang, asli dhoop",
+"Rang chhat par, panel dhak kar"
+],
+"sw": "https://solar-fieldops.vercel.app",
+"web": "https://solar-website-virtelon.vercel.app"
+},
+{
+"slug": "construction",
+"ind": "Construction & contractor",
+"brand": "Neev Infra",
+"grp": "home",
+"posts": [
+[
+"ph",
+"Neev dikhti nahi, par yaad rehti hai",
+"Sariya check, har baar",
+"Plaster ke neeche kya hai, wo hum photo mein dete hain."
+],
+[
+"ty",
+"Thekedar phone nahi utha raha?",
+"Ye post usko bhejo",
+"Har ghar banane wale ne ye din dekha hai. Hum roz shaam update bhejte hain."
+],
+[
+"ls",
+"Slab se pehle check",
+"Sariya ki doori;Cover block lage hain;Pipe aur conduit pakke",
+"Slab ke baad kuch nahi badalta. Ye list engineer ke saath milao."
+],
+[
+"of",
+"Naksha pehle, eent baad mein",
+"Pehli meeting mein scope",
+"Kaagaz par galti sasti hai. Deewar par mehngi."
+],
+[
+"sp",
+"Team site par hai",
+"Helmet, belt, attendance",
+"Safety dikhawe ke liye nahi. Har subah ginti hoti hai."
+],
+[
+"ct",
+"Chaabi dene ka din",
+"Sabse achha din",
+"Mahino ki mehnat ek second mein. Agli chaabi kiski?"
+]
+],
+"reels": [
+{
+"t": "Slab wala din",
+"h": "Aaj slab hai",
+"s": [
+"Subah 5 baje, mixer ki awaaz",
+"Drone ya chhat se shot",
+"Fast cuts, concrete girta hua",
+"Same angle, din khatam"
+],
+"e": "Apna project batao"
+},
+{
+"t": "Material kaise check hota hai",
+"h": "Ye eent giraao",
+"s": [
+"Engineer eent girata hai, tooti nahi",
+"Vernier close-up",
+"Bag par date dikhao",
+"Mix shuru"
+],
+"e": "Quality dikhegi"
+},
+{
+"t": "Kitna time lagta hai",
+"h": "Ghar kitne mahine mein?",
+"s": [
+"Client ka sawaal",
+"Calendar graphic",
+"Kaam ke clips",
+"Sach bolo, buffer batao"
+],
+"e": "Aapka plot kitna hai?"
+}
+],
+"bio": [
+"Ghar, dukaan, godown, factory shed",
+"Naksha se chaabi tak"
+],
+"ad": [
+"Ghar banwana hai par thekedar ke chakkar se darr lagta hai? Har shaam photo update, likhit scope, aur ek hi number.",
+"Planning to build?"
+],
+"who": [
+"40 km, naye plots wale area",
+"Plot owners, factory owners, 30 to 60"
+],
+"chat": [
+"1500 sq ft par G+1 banwana hai",
+"Ji. Naksha pass hai ya banwana hai?",
+"Banwana hai",
+"Theek hai. Plot ki photo aur location bhejiye. Engineer kal aakar naap le lega, phir likhit estimate."
+],
+"gc": "Construction company",
+"gu": "Slab day at our current site. New photos added.",
+"gq": [
+"building contractor near me",
+"house construction",
+"factory shed contractor",
+"civil contractor"
+],
+"fest": [
+"Naye saal, nayi neev",
+"Desh bhi, ghar bhi, eent eent se",
+"Bhoomi pujan ka shubh din",
+"Site par Holi, helmet ke saath"
+],
+"sw": "https://construction-oneview-demo.vercel.app"
+},
+{
+"slug": "jewellery",
+"ind": "Jewellery shop",
+"brand": "Noor Jewels",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Haan bolne wali ring",
+"Design aap socho, banayenge hum",
+"Size nahi pata? Uski koi purani ring chupke se le aao."
+],
+[
+"ty",
+"Sona pehno, sirf locker mein mat rakho",
+"Daily wear collection",
+"Dadi ka haar saal mein ek baar kyun? Halki design roz pehno."
+],
+[
+"ls",
+"Sona lene se pehle",
+"HUID number dekho;Making charge alag poochho;Bill zaroor lo",
+"Kisi bhi dukaan se lo, ye teen cheezein kabhi mat bhoolna."
+],
+[
+"of",
+"Kangan, jo awaaz na kare",
+"Office ke liye bhi",
+"Halke, chamakdar aur meeting mein shaant."
+],
+[
+"sp",
+"Moti phir se fashion mein",
+"Kabhi gaye hi nahi the",
+"Saree ho ya shirt, moti dono par chalta hai. Aap kaise pehnoge?"
+],
+[
+"ct",
+"Purane sone se naya design",
+"Pehle design, phir faisla",
+"Purani jewellery le aao. Naya sketch dekh kar hi aage badhna."
+]
+],
+"reels": [
+{
+"t": "Ring banne ka safar",
+"h": "Ye dhool nahi, sona hai",
+"s": [
+"Karigar ki table, macro shot",
+"Karigar ka haath, asli awaaz",
+"Tweezer close-up",
+"Box khulta hai"
+],
+"e": "Apna design banwao"
+},
+{
+"t": "Bridal set reveal",
+"h": "Dulhan ne pehli baar dekha",
+"s": [
+"Trial ka asli reaction, permission lekar",
+"Dheere se pehnate hue",
+"Khanak ki awaaz",
+"2 second chup, bas expression"
+],
+"e": "Trial book karo"
+},
+{
+"t": "Asli kaise pehchane",
+"h": "30 second mein hallmark",
+"s": [
+"Owner loupe lekar",
+"HUID ka close-up",
+"Phone screen recording",
+"Bill dikhao"
+],
+"e": "Kisi ko bhejo"
+}
+],
+"bio": [
+"Bridal, daily wear, custom design",
+"Hallmark ke saath, bill ke saath"
+],
+"ad": [
+"Shaadi February mein hai aur set abhi final nahi? Trial ke liye aao, design aaram se dekho. Purana sona bhi laa sakte ho.",
+"Book a bridal trial"
+],
+"who": [
+"25 km, shaadi wale ghar",
+"Women 23 to 55, engaged couples, parents"
+],
+"chat": [
+"Bridal set dekhna hai, Feb mein shaadi hai",
+"Mubarak ho! Polki, kundan ya plain gold pasand hai?",
+"Kundan",
+"10 design ki photo bhej raha hoon. Jo pasand ho mark kar dijiye, Saturday trial par nikaal kar rakhenge."
+],
+"gc": "Jewelry store",
+"gu": "How to check a hallmark in 30 seconds. Ask us in store.",
+"gq": [
+"jewellery shop near me",
+"bridal set",
+"hallmark gold",
+"silver jewellery"
+],
+"fest": [
+"Naye saal ka pehla sikka",
+"Sona khara, jaise vaada",
+"Haan bolne wali ring",
+"Holi se pehle gehne utaar lena"
+],
+"sw": "https://jewellery-oneview-demo.vercel.app",
+"web": "https://jewellery-website-virtelon.vercel.app"
+},
+{
+"slug": "saree",
+"ind": "Saree & ethnic wear",
+"brand": "Resham Gali",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Pallu hi sab keh deta hai",
+"Naya silk aaya hai",
+"Ek saree, do blouse, poora season. Kaunsa blouse jayega?"
+],
+[
+"ty",
+"Bas dekhne aaye the?",
+"Hum sab jaante hain",
+"\"Bas dekh rahe hain\" se shuru, teen bag par khatam. Tag karo us behen ko."
+],
+[
+"ls",
+"Silk saree kaise rakhein",
+"Cotton kapde mein lapeto;3 mahine mein fold badlo;Perfume seedha mat lagao",
+"Mummy ki saree bhi bach jaayegi. Save kar lo."
+],
+[
+"of",
+"Halka dupatta, bhaari tareef",
+"Din ke function ke liye",
+"Mehndi, haldi, ya bas ek achha din."
+],
+[
+"sp",
+"Laal kabhi purana nahi hota",
+"Shaadi season picks",
+"Kiski shaadi mein pehnogi? Comment karo."
+],
+[
+"ct",
+"Har rang ka apna mood",
+"Aaj kaunsa hai?",
+"Beige wala din ya laal wala din? Rack khula hai."
+]
+],
+"reels": [
+{
+"t": "Ek saree, teen drape",
+"h": "Ek saree, teen look",
+"s": [
+"Seedha pallu, classic",
+"Snap transition",
+"Doosra snap",
+"Teeno ek saath"
+],
+"e": "Comment mein 1, 2 ya 3"
+},
+{
+"t": "Naya stock khulta hai",
+"h": "Gaanth khul rahi hai",
+"s": [
+"Bundle khulne ki awaaz",
+"Saree hawa mein khulti hui",
+"Same motion, match cut",
+"Staff apni favourite chupata hai"
+],
+"e": "Pehle dekhna hai?"
+},
+{
+"t": "Video call shopping",
+"h": "Ghar baithe saree",
+"s": [
+"Customer phone par",
+"Staff zoom karta hai",
+"Turant doosri nikalti hai",
+"Parcel, address, dispatch"
+],
+"e": "Kab call karein?"
+}
+],
+"bio": [
+"Sarees, suits, lehenga",
+"Video call par bhi dikhate hain"
+],
+"ad": [
+"Shaadi mein kya pehnein, abhi tak decide nahi? Function batao, hum 5 saree chun kar video call par dikhate hain.",
+"See sarees on video call"
+],
+"who": [
+"Shehar aur poora state",
+"Women, 25 to 55, saree aur wedding pasand"
+],
+"chat": [
+"Behen ki shaadi ke liye saree chahiye",
+"Wah! Din ka function hai ya raat ka? Koi rang socha hai?",
+"Raat, green ya wine",
+"5 photo bhej rahi hoon. Jo pasand aaye uska number likh dijiye, video call par paas se dikha dungi."
+],
+"gc": "Saree shop",
+"gu": "New silk collection is on the rack.",
+"gq": [
+"saree shop near me",
+"silk saree",
+"bridal lehenga",
+"suit piece"
+],
+"fest": [
+"Peele rang ki pehli saree",
+"Teen rang ka dupatta",
+"Basant ka peela",
+"Safed suit, Holi ready"
+],
+"sw": "https://saree-wholesale-oneview-demo.vercel.app",
+"web": "https://saree-website-virtelon.vercel.app"
+},
+{
+"slug": "menswear",
+"ind": "Menswear & tailor",
+"brand": "Darzi & Sons",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Kandhe theek, to sab theek",
+"Fitting yahin se shuru",
+"Suit ka brand baad mein, kandha pehle. Naap ke liye aa jao."
+],
+[
+"ty",
+"Dost ki shaadi, wahi purana coat?",
+"Photo mein sab yaad rakhenge",
+"Pichhle teen function ki photo dekho. Coat ek hi hai na?"
+],
+[
+"ls",
+"Suit ki fitting check",
+"Kandha haath ke end par;Aasteen se shirt thodi dikhe;Button band karke baitho",
+"Trial room mein ye teen kaam zaroor karo."
+],
+[
+"of",
+"Teen piece, ek baar",
+"Shaadi, office, interview",
+"Waistcoat alag bhi chalta hai. Ek suit, teen look."
+],
+[
+"sp",
+"Kapda haath se chuno",
+"Photo se nahi",
+"Wool, cotton, linen. Chhoo kar fark samajh aata hai."
+],
+[
+"ct",
+"Dulhe ka din bhi hai",
+"Sherwani trial khula hai",
+"Sab dulhan ki baat karte hain. Dulhe bhai, tum bhi aa jao."
+]
+],
+"reels": [
+{
+"t": "Naap se suit tak",
+"h": "7 naap, ek suit",
+"s": [
+"Tape khulta hai, tez cuts",
+"Kapde par chalk, awaaz",
+"Pin lagte hue",
+"Sheeshe ke saamne button"
+],
+"e": "Kab naap dena hai?"
+},
+{
+"t": "Galat vs sahi fitting",
+"h": "Ye galti mat karna",
+"s": [
+"Dheela suit, side view",
+"Finger se dikhao",
+"Same banda, doosra coat",
+"Split screen"
+],
+"e": "Purana suit bhi theek hota hai"
+},
+{
+"t": "Dulhe ke dost",
+"h": "5 dost, 5 look",
+"s": [
+"Dulha beech mein",
+"Beat par entry",
+"Beat par entry",
+"Slow motion"
+],
+"e": "Group naap hota hai"
+}
+],
+"bio": [
+"Suits, sherwani, shirts",
+"Naap ek baar, record hamesha"
+],
+"ad": [
+"Shaadi ka card aa gaya, kapde nahi aaye? Naap do, trial lo, function se pehle taiyaar. Group ke liye bhi.",
+"Book your fitting"
+],
+"who": [
+"15 km",
+"Men 21 to 50, shaadi aur office wear"
+],
+"chat": [
+"Sherwani banwani hai, 20 Feb ko shaadi",
+"Bahut mubarak! Rang socha hai? Dulhan ke lehenga ka rang bata dein to match kar denge",
+"Maroon lehenga",
+"Ivory ya gold achha jayega. Kal kapda dikhata hoon, naap bhi le lenge. 5 baje theek?"
+],
+"gc": "Tailor",
+"gu": "Wedding season fittings are open all week.",
+"gq": [
+"tailor near me",
+"sherwani for groom",
+"suit stitching",
+"coat pant"
+],
+"fest": [
+"Bandhgala wala mausam",
+"Khadi, dhang ki fitting mein",
+"Date ke liye ek achhi shirt",
+"Holi wali purani shirt bacha lo"
+],
+"web": "https://tailor-website-virtelon.vercel.app"
+},
+{
+"slug": "grocery",
+"ind": "Grocery & supermarket",
+"brand": "Roz Mart",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Subah ki sabzi, subah hi",
+"Mandi se seedha rack tak",
+"Gajar dekh kar halwa yaad aaya? Humein bhi."
+],
+[
+"ty",
+"Dhaniya free milega?",
+"Har customer ka sawaal",
+"Sach batao, aap bhi poochte ho na?"
+],
+[
+"ls",
+"List bhejo, baaki hum",
+"Photo ya voice note bhejo;Hum total bata denge;Ghar tak pahunchega",
+"Haath se likhi list bhi chalegi. Mummy wali handwriting bhi."
+],
+[
+"of",
+"Shaam ki chai ka saamaan",
+"Biscuit, rusk, namkeen",
+"Mehmaan 10 minute mein aa rahe hain? List bhejo."
+],
+[
+"sp",
+"Masale khule mein dekho",
+"Khushboo se pata chalta hai",
+"Haldi, mirch, dhaniya. Dekh kar, soongh kar lo."
+],
+[
+"ct",
+"Mahine ka raashan, ek baar mein",
+"Bhool gaye? List hamare paas hai",
+"Pichhle mahine ki list save rehti hai. Bas \"same\" likh do."
+]
+],
+"reels": [
+{
+"t": "Mummy ki list",
+"h": "List padh paoge?",
+"s": [
+"Asli handwriting wali list",
+"Staff ka confused face",
+"Fast cuts, tokri bharti hui",
+"Doorbell, mummy check karti hain"
+],
+"e": "Apni list bhejo"
+},
+{
+"t": "Subah 5 baje mandi",
+"h": "Jab aap so rahe the",
+"s": [
+"Mandi, andhera, truck",
+"Haath se chunna",
+"Rack bharta hua",
+"Pehla customer"
+],
+"e": "Fresh ka time subah 8"
+},
+{
+"t": "Aaj ke 3 kaam ke deal",
+"h": "Ye teen dekh lo",
+"s": [
+"Owner counter se",
+"Product haath mein, price tag",
+"Product haath mein, price tag",
+"Sabzi section"
+],
+"e": "Aaj raat tak"
+}
+],
+"bio": [
+"Kirana, sabzi, dairy, ghar ka sab kuch",
+"List bhejo, ghar pahunchega"
+],
+"ad": [
+"Bike nikaalne ka mann nahi? Raashan ki list ki photo bhejo. Total bata denge, ghar pahuncha denge.",
+"Send your grocery list"
+],
+"who": [
+"3 km, colony aur apartments",
+"Ghar chalane wale log, 25 to 60"
+],
+"chat": [
+"(photo) Ye list bhej do",
+"Mil gayi. 14 cheezein hain. Aata 5 kilo ya 10 kilo?",
+"10 kilo",
+"Theek hai. Sab available hai, total bhej raha hoon. Shaam 6 tak ghar par."
+],
+"gc": "Supermarket",
+"gu": "Fresh vegetables on the rack from 8 every morning.",
+"gq": [
+"grocery store near me",
+"kirana home delivery",
+"fresh vegetables",
+"supermarket"
+],
+"fest": [
+"Til, gur, moongphali sab ready",
+"26 January ko bhi khula",
+"Peele chawal ka saamaan",
+"Gulaal, gujiya ka saamaan, ek jagah"
+],
+"sw": "https://supermart-oneview-demo.vercel.app"
+},
+{
+"slug": "florist",
+"ind": "Florist & gifts",
+"brand": "Phool Patti",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Sorry bolne ka sahi tareeka",
+"Phool pehle, baat baad mein",
+"Kisko bhejna hai? Hum poochhenge nahi."
+],
+[
+"ty",
+"Aakhri baar phool kab diye the?",
+"Sochne mein time lag raha hai na",
+"Koi mauka zaroori nahi. Aaj Friday hai, itna kaafi hai."
+],
+[
+"ls",
+"Phool zyada din kaise chalein",
+"Dandi tirchhi kaato;Paani roz badlo;Phalon se door rakho",
+"Haan, kele ke paas rakha to jaldi murjha jaate hain."
+],
+[
+"of",
+"Gift box, naam ke saath",
+"Card hum likh denge",
+"Kya likhna hai samajh nahi aa raha? Usme bhi madad kar dete hain."
+],
+[
+"sp",
+"Haath se bandha, dil se",
+"Har bouquet alag",
+"Koi do bouquet ek jaise nahi. Photo bhej kar OK lete hain."
+],
+[
+"ct",
+"Office ki table par ek phool",
+"Har Monday, naya",
+"Monday thoda kam bura lagta hai. Weekly phool ke liye likho."
+]
+],
+"reels": [
+{
+"t": "Bouquet bante dekho",
+"h": "Ek phool se shuru",
+"s": [
+"Khaali table, ek phool",
+"Haath ka close-up, kaagaz ki awaaz",
+"Spin karte hue banta hai",
+"Delivery ka reaction, permission lekar"
+],
+"e": "Kiske liye banayein?"
+},
+{
+"t": "Card par kya likha",
+"h": "Log card par kya likhte hain",
+"s": [
+"Bina naam ke, permission lekar",
+"Haath se likhta hua",
+"Doosra card",
+"Funny ending"
+],
+"e": "Aap kya likhoge?"
+},
+{
+"t": "Same day delivery",
+"h": "2 baje order aaya",
+"s": [
+"Phone notification",
+"Fast cuts",
+"Rider POV",
+"Darwaza khulta hai"
+],
+"e": "Aaj hi bhejna hai?"
+}
+],
+"bio": [
+"Bouquets, decor, gift box",
+"Same day, shehar ke andar"
+],
+"ad": [
+"Anniversary aaj hai aur yaad abhi aaya? Ghabrao mat. Address bhejo, bouquet ki photo OK karo, baaki hum.",
+"Same day flowers"
+],
+"who": [
+"Poora shehar",
+"Men aur women 20 to 45, birthday aur anniversary"
+],
+"chat": [
+"Aaj shaam tak bouquet pahunch jayega?",
+"Haan ji. Kis liye hai, aur pasand ka rang?",
+"Birthday, pink",
+"Do photo bhej raha hoon. Ek chun lijiye, aur card par kya likhna hai bata dijiye."
+],
+"gc": "Florist",
+"gu": "Tulips are in this week. Limited bunches.",
+"gq": [
+"flower shop near me",
+"bouquet delivery",
+"same day flowers",
+"gift shop"
+],
+"fest": [
+"Genda phool, Sankranti decor",
+"Kesariya, safed, hara bouquet",
+"14 February ke order khule hain",
+"Phoolon wali Holi"
+],
+"web": "https://florist-website-virtelon.vercel.app"
+},
+{
+"slug": "nursery",
+"ind": "Plant nursery",
+"brand": "Hara Kona",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Aaj beej, kal jungle",
+"Sabr wali khushi",
+"Pehla patta nikalne ka maza alag hai. Aapne aakhri baar kya ugaya?"
+],
+[
+"ty",
+"Phir se paani zyada daal diya?",
+"Sabse aam galti",
+"Paudhe pyaar se nahi, zyada paani se marte hain. Mitti chhoo kar dekho."
+],
+[
+"ls",
+"Paani kab daalein",
+"Ungli mitti mein daalo;Sookhi hai to daalo;Geeli hai to ruko",
+"Itna hi hai. Koi app nahi chahiye."
+],
+[
+"of",
+"Bhoolne walon ka paudha",
+"Cactus maaf kar deta hai",
+"Mahine mein do baar paani. Isse aasaan rishta nahi milega."
+],
+[
+"sp",
+"Mitti hi asli khaana hai",
+"Khaad, cocopeat, ret",
+"Gamla sundar ho to kya, mitti sahi honi chahiye."
+],
+[
+"ct",
+"Desk par thoda hara",
+"Office ke liye best",
+"Boss se zyada shaant, meeting se zyada kaam ka."
+]
+],
+"reels": [
+{
+"t": "Repotting, asli awaaz",
+"h": "Ye awaaz pasand aayegi",
+"s": [
+"Mitti girne ki awaaz, no music",
+"Purane gamle se nikalna",
+"Naye gamle mein",
+"Shower, slow motion"
+],
+"e": "Gamla badalna hai?"
+},
+{
+"t": "Paudhe ka doctor",
+"h": "Ye patta peela kyun hai?",
+"s": [
+"Customer paudha lekar aata hai",
+"Expert mitti dikhata hai",
+"Jagah badalna",
+"Asli follow-up shot"
+],
+"e": "Beemar paudhe ki photo bhejo"
+},
+{
+"t": "Balcony makeover",
+"h": "Khaali balcony, 1 ghanta",
+"s": [
+"Before shot",
+"Placement",
+"Rang",
+"After, chai ke saath"
+],
+"e": "Balcony ki photo bhejo"
+}
+],
+"bio": [
+"Indoor, outdoor, gamle, mitti",
+"Paudha beemar hai? Photo bhejo"
+],
+"ad": [
+"Balcony mein sirf kapde sookhte hain? Ek photo bhejo. Dhoop dekh kar batate hain kaunse paudhe chalenge.",
+"Send a balcony photo"
+],
+"who": [
+"10 km, apartments",
+"25 to 60, ghar aur garden pasand"
+],
+"chat": [
+"Balcony mein dhoop kam aati hai, kya lagau?",
+"Kitne ghante aati hai? Subah ya shaam?",
+"Subah 2 ghante",
+"Snake plant, pothos aur peace lily achhe rahenge. Photo bhej raha hoon, gamle ke saath delivery bhi ho jayegi."
+],
+"gc": "Plant nursery",
+"gu": "Winter flowering plants have arrived.",
+"gq": [
+"nursery near me",
+"indoor plants",
+"gamla shop",
+"garden soil"
+],
+"fest": [
+"Sardi ke phool aa gaye",
+"Kesariya genda, safed, hari patti",
+"Phool murjhate hain, paudha nahi",
+"Holi ke rang, phoolon se"
+],
+"sw": "https://plant-nursery-oneview-demo.vercel.app",
+"web": "https://plant-nursery-website-virtelon.vercel.app"
+},
+{
+"slug": "pet",
+"ind": "Pet shop & clinic",
+"brand": "Doggo Dost",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Kisne treat bola?",
+"Kaan khade ho gaye",
+"Apne dog ki best photo comment mein bhejo. Story par lagayenge."
+],
+[
+"ty",
+"Dog ka naam kya hai?",
+"Sabse funny naam jeetega",
+"Sheru, Tommy, Biscuit... aapka?"
+],
+[
+"ls",
+"Sardi mein dog ka dhyan",
+"Nahana kam, brush zyada;Bistar zameen se upar;Paani gunguna",
+"Save karo, aur us dost ko bhejo jiske paas puppy hai."
+],
+[
+"of",
+"Billi ne approve kiya",
+"Bahut mushkil se",
+"Billi khush hai ya nahi, wo khud bhi nahi jaanti."
+],
+[
+"sp",
+"Hawa mein kaan, dil mein khushi",
+"Weekend walk",
+"Kaunsa park sabse achha hai? Local list bana rahe hain."
+],
+[
+"ct",
+"Do dost, ek grooming slot",
+"Saath mein aao",
+"Ek hi ghar ke do pets ko ek hi din le aao."
+]
+],
+"reels": [
+{
+"t": "Grooming glow up",
+"h": "Pehchano kaun?",
+"s": [
+"Before: bikhre baal",
+"Funny bubbles shot",
+"Blow dry, kaan hawa mein",
+"After, slow motion entry"
+],
+"e": "Slot book karo"
+},
+{
+"t": "Dog vs treat",
+"h": "5 second ka test",
+"s": [
+"Treat naak ke saamne",
+"Aankhein treat par",
+"Sabr toot raha hai",
+"Treat milta hai"
+],
+"e": "Apne dog ka test bhejo"
+},
+{
+"t": "Vet ka ek tip",
+"h": "Ye kabhi mat khilana",
+"s": [
+"Vet camera ke saamne",
+"Cross mark",
+"Cross mark",
+"Cross mark"
+],
+"e": "Pet wale dost ko bhejo"
+}
+],
+"bio": [
+"Grooming, food, vaccine reminder",
+"Billi wale bhi welcome"
+],
+"ad": [
+"Aapka dog bhi parlour jaana chahta hai, bas bol nahi paata. Is hafte ka grooming slot chuno.",
+"Book a grooming slot"
+],
+"who": [
+"10 km",
+"Pet owners, 20 to 50"
+],
+"chat": [
+"Labrador ki grooming karni hai",
+"Zaroor! Naam kya hai uska aur umar?",
+"Bruno, 3 saal",
+"Hi Bruno! Saturday 11 ya 4 baje slot khaali hai. Vaccine card saath le aaiyega."
+],
+"gc": "Pet store",
+"gu": "Winter coat care tips. Ask at the counter.",
+"gq": [
+"pet shop near me",
+"dog grooming",
+"cat food",
+"vet near me"
+],
+"fest": [
+"Manjha se pets ko bachao",
+"Tez awaaz mein pet ka dhyan",
+"Mera valentine, chaar pair wala",
+"Pets par rang mat lagao"
+],
+"sw": "https://pet-shop-grooming-oneview-demo.vercel.app",
+"web": "https://pet-clinic-website-virtelon.vercel.app"
+},
+{
+"slug": "salon",
+"ind": "Salon & beauty parlour",
+"brand": "Roop Studio",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Baal khule, mood theek",
+"Hair spa wala din",
+"Hafte bhar ki thakaan 45 minute mein. Slot ke liye WhatsApp."
+],
+[
+"ty",
+"Bangs kaatne se pehle ruko",
+"Raat 1 baje wala faisla mat lo",
+"Pehle hum se baat karo. Phir kaatenge. Shayad."
+],
+[
+"ls",
+"Baal toot rahe hain?",
+"Geele baal mat kangha karo;Takiye ka cover cotton nahi, satin;Trim har 10 hafte",
+"Save karo aur us dost ko bhejo jo roz straightener chalati hai."
+],
+[
+"of",
+"Naya rang, naya aap",
+"Pehle patch test",
+"Color se pehle patch test hamesha. Skin pehle, style baad mein."
+],
+[
+"sp",
+"Kursi aapki, gossip hamari",
+"Chai bhi",
+"Yahan sab sunte hain, kisi ko batate nahi."
+],
+[
+"ct",
+"Stylist se dosti fayde ki",
+"Wo aapke baal yaad rakhti hai",
+"Har baar same person chahiye? Naam se booking karo."
+]
+],
+"reels": [
+{
+"t": "Hair transformation",
+"h": "Ye wahi ladki hai",
+"s": [
+"Before, back shot",
+"Client ka nervous face",
+"Fast cuts, foil, wash",
+"Hair flip, slow motion"
+],
+"e": "Agla glow up aapka"
+},
+{
+"t": "Dulhan ke 3 ghante",
+"h": "Subah 4 baje shuru",
+"s": [
+"Venue ki shaanti",
+"Prep close-up",
+"Phool lagte hue",
+"Maa ka reaction, permission lekar"
+],
+"e": "Bridal trial khula hai"
+},
+{
+"t": "Client kya bolti hai, matlab kya hota hai",
+"h": "\"Bas thoda sa\"",
+"s": [
+"Client acting",
+"Stylist ka look",
+"Doosri client",
+"Phone screen"
+],
+"e": "Tum kaunsi ho?"
+}
+],
+"bio": [
+"Hair, makeup, skin, bridal",
+"Appointment WhatsApp par"
+],
+"ad": [
+"Shaadi, function ya bas ek thaka hua hafta. Apna slot chuno, aane se pehle naam pata hoga aur chai bhi.",
+"Pick your salon slot"
+],
+"who": [
+"6 km",
+"Women 18 to 50, bridal aur beauty"
+],
+"chat": [
+"Saturday ko hair spa ka slot hai?",
+"Haan ji, 12 aur 4 baje khaali hai. Baal ki length kitni hai?",
+"Shoulder tak",
+"4 baje aapka slot pakka. Agar color karwaya hai to bata dijiye, product usi hisaab se lenge."
+],
+"gc": "Beauty salon",
+"gu": "Bridal trials are open on weekdays.",
+"gq": [
+"salon near me",
+"bridal makeup",
+"hair spa",
+"parlour near me"
+],
+"fest": [
+"Sardi mein skin sookhi? Aao",
+"Tricolour nails, chhota sa",
+"Date se pehle ek ghanta",
+"Holi se pehle tel, baad mein spa"
+],
+"sw": "https://virtelon-growthos-bridal.vercel.app",
+"web": "https://mitusha-salon-patna.vercel.app"
+},
+{
+"slug": "gym",
+"ind": "Gym & fitness",
+"brand": "Dum Fitness",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Dumbbell wait kar rahe hain",
+"Subah 5:30 se",
+"Membership ghar par nahi chalti. Aa jao."
+],
+[
+"ty",
+"Monday se pakka?",
+"Kaunse Monday se",
+"Us dost ko tag karo jiska Monday kabhi nahi aata."
+],
+[
+"ls",
+"Pehle mahine mein bas ye karo",
+"Hafte mein 3 din;Form pehle, weight baad mein;Neend 7 ghante",
+"Itna simple hai. Isi liye log nahi karte."
+],
+[
+"of",
+"Core day",
+"10 minute kaafi hain",
+"Roti chhodne se pet nahi jaata. Kaam karne se jaata hai."
+],
+[
+"sp",
+"Stretch mat chhodo",
+"Kal seedhi chadhni hai",
+"Leg day ke baad seedhi dekh kar dar lagta hai na?"
+],
+[
+"ct",
+"Group class, group masti",
+"Sab saath mein thakte hain",
+"Akele mann nahi karta? Class mein aao, bahana nahi chalega."
+]
+],
+"reels": [
+{
+"t": "Pehla din vs 60 din",
+"h": "Din 1",
+"s": [
+"Asli member, permission lekar",
+"Funny seedhi wala shot",
+"Subah ka alarm, uthna",
+"Same exercise, same angle"
+],
+"e": "Tumhara din 1 kab?"
+},
+{
+"t": "Squat ki 3 galtiyan",
+"h": "Tumhara squat galat hai",
+"s": [
+"Trainer point karta hai",
+"Galat form, red mark",
+"Close-up",
+"Sahi form, side angle"
+],
+"e": "Form check free hai"
+},
+{
+"t": "Gym ke log",
+"h": "Har gym mein ye 4 hote hain",
+"s": [
+"Wide shot",
+"Staff acting",
+"2 ghante, 1 set",
+"Sabse shaant, sabse strong"
+],
+"e": "Tum kaunse ho?"
+}
+],
+"bio": [
+"Strength, weight loss, personal training",
+"Pehla din free nahi, mehnat lagegi"
+],
+"ad": [
+"Kal se, Monday se, naye saal se. Ya aaj shaam 7 baje se. Ek trial session book karo, trainer saath rahega.",
+"Book a trial session"
+],
+"who": [
+"4 km",
+"18 to 45, office aur college"
+],
+"chat": [
+"Weight loss ke liye join karna hai",
+"Badhiya. Koi injury ya medical condition hai? Subah aa paoge ya shaam?",
+"Shaam, koi issue nahi",
+"Kal 7 baje trial rakhte hain. Trainer pehle assessment karega, phir plan banayega. Shoes laana."
+],
+"gc": "Gym",
+"gu": "Morning batch starts 5:30. Trial sessions open.",
+"gq": [
+"gym near me",
+"personal trainer",
+"ladies gym",
+"zumba class"
+],
+"fest": [
+"Laddoo khao, phir aa jao",
+"Republic Day group workout",
+"Couple workout, zero excuses",
+"Holi ke baad gujiya jalao"
+],
+"sw": "https://gym-oneview-demo.vercel.app",
+"web": "https://virtelon-gym-demo.vercel.app"
+},
+{
+"slug": "yoga",
+"ind": "Yoga & wellness",
+"brand": "Shvas Yoga",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Pehle saans, phir sab",
+"Subah 6 baje",
+"Phone uthane se pehle paanch gehri saans. Bas itna aaj se."
+],
+[
+"ty",
+"Lachak nahi hai? Isliye to aao",
+"Yoga ka eligibility koi nahi",
+"\"Main flexible nahi hoon\" bolna, matlab \"main ganda hoon isliye nahaunga nahi.\""
+],
+[
+"ls",
+"Desk job ke liye 3 minute",
+"Gardan dheere ghumao;Kandhe upar, phir chhodo;Khade hokar aage jhuko",
+"Meeting ke beech bhi chalega. Camera off kar lena."
+],
+[
+"of",
+"Suryanamaskar",
+"12 step, dheere dheere",
+"Jaldi karoge to exercise hai. Dheere karoge to yoga."
+],
+[
+"sp",
+"Weekend batch",
+"Khule aasman ke neeche",
+"Mahine mein ek class bahar. Mat hum la denge."
+],
+[
+"ct",
+"Akele shuru, saath mein jaari",
+"Group class ki energy",
+"Pehle din sab ek doosre ko dekhte hain. Teesre din sab hanste hain."
+]
+],
+"reels": [
+{
+"t": "Subah ka sannata",
+"h": "5 second ruk jao",
+"s": [
+"Suraj nikalta hua, no music",
+"Text saans ke saath bada hota hai",
+"Text chhota hota hai",
+"Loop, seamless"
+],
+"e": "Roz subah 6"
+},
+{
+"t": "Beginner ka pehla din",
+"h": "Sab flexible honge na?",
+"s": [
+"Nervous voiceover",
+"Funny wobble shot",
+"Haath se support",
+"Class ke baad chai"
+],
+"e": "Pehli class try karo"
+},
+{
+"t": "Kamar akdi hui hai?",
+"h": "Ye galat baithte ho",
+"s": [
+"Laptop par jhuka hua",
+"Cat cow, side view",
+"Timer dikhao",
+"Teacher seedhi baat"
+],
+"e": "Save kar lo"
+}
+],
+"bio": [
+"Subah aur shaam ki class",
+"Beginners sabse zyada welcome"
+],
+"ad": [
+"Subah 6 baje uthna mushkil hai. 6:45 par achha lagna aasaan. Ek trial class aao.",
+"Try one class"
+],
+"who": [
+"5 km, aur online poora India",
+"25 to 60, wellness, office workers"
+],
+"chat": [
+"Pehle kabhi yoga nahi kiya",
+"Bilkul theek, zyadatar log aise hi aate hain. Koi dard ya surgery hui hai?",
+"Kamar mein thoda dard",
+"Pehle doctor se ek baar pooch lijiye. Phir beginner batch mein aaiye, 6:45 PM. Teacher ko pehle se bata dunga."
+],
+"gc": "Yoga studio",
+"gu": "Weekend outdoor class. Mats provided.",
+"gq": [
+"yoga classes near me",
+"morning yoga",
+"beginner yoga",
+"online yoga"
+],
+"fest": [
+"Uttarayan, suraj ko namaskar",
+"108 suryanamaskar challenge",
+"Peele kapde, nayi shuruaat",
+"Rang se pehle saans"
+],
+"web": "https://yoga-website-virtelon.vercel.app"
+},
+{
+"slug": "dental",
+"ind": "Dental & health clinic",
+"brand": "Muskaan Dental",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Kursi se darr? Samajhte hain",
+"Pehle baat, phir ilaaj",
+"Pehli visit mein sirf dekhte aur samjhate hain. Sawaal likh kar laana."
+],
+[
+"ty",
+"Raat ko brush kiya?",
+"Sach bolna",
+"Subah wala sab karte hain. Raat wala zyada zaroori hai."
+],
+[
+"ls",
+"Brush sahi kaise karein",
+"Do minute, ghadi dekh kar;Gol gol, zor se nahi;Brush teen mahine mein badlo",
+"Bachchon ke saath mil kar karo, wo dekh kar seekhte hain."
+],
+[
+"of",
+"Reception par seedhi baat",
+"Kharcha pehle, likhit mein",
+"Ilaaj se pehle plan aur kharcha dono samjhate hain."
+],
+[
+"sp",
+"Appointment WhatsApp par",
+"Line mein kyun baithna",
+"Time chuno, reminder aayega. Bas time par aa jana."
+],
+[
+"ct",
+"Bachche ki pehli visit",
+"Khel khel mein",
+"Daant dikhane ko saza mat banao. Pehle kursi ki sawari, phir ginti."
+]
+],
+"reels": [
+{
+"t": "Doctor se 1 sawaal",
+"h": "Thanda lagta hai to?",
+"s": [
+"Patient ka sawaal text mein",
+"Doctor model se samjhata hai",
+"Seedhi baat",
+"Clinic shot"
+],
+"e": "Apna sawaal bhejo"
+},
+{
+"t": "Clinic ka tour",
+"h": "Andar kya hota hai?",
+"s": [
+"Darwaze se shuru",
+"Kursi, light, screen",
+"Sterilisation process",
+"Doctor smile"
+],
+"e": "Ab darr kam hua?"
+},
+{
+"t": "Bachcha vs brush",
+"h": "2 minute ka gaana",
+"s": [
+"Bachcha aur parent brush karte hue",
+"Animation arrows",
+"Funny face",
+"Sticker milta hai"
+],
+"e": "Ghar par try karo"
+}
+],
+"bio": [
+"Family dental clinic",
+"Appointment WhatsApp par, wait kam"
+],
+"ad": [
+"Daant dikhana kab se taal rahe ho? Time WhatsApp par chuno, pehle baat hogi, phir faisla aapka.",
+"Choose a visit time"
+],
+"who": [
+"7 km",
+"Families, 25 to 60"
+],
+"chat": [
+"Daant mein dard hai, aaj dikha sakte hain?",
+"Ji. Kab se hai, aur soojan ya bukhar to nahi?",
+"Do din se, soojan nahi",
+"Aaj 6:15 par doctor dekh lenge. Purani X-ray ho to le aaiye. Location bhej raha hoon."
+],
+"gc": "Dental clinic",
+"gu": "Brush twice, two minutes each. Ask us for a kids brushing chart.",
+"gq": [
+"dentist near me",
+"child dentist",
+"dental clinic open today",
+"tooth pain"
+],
+"fest": [
+"Til chikki ke baad kulla",
+"Clinic ka time, 26 January",
+"Bachchon ki pehli visit",
+"Rang se pehle honthon par balm"
+],
+"sw": "https://dental-oneview-demo.vercel.app",
+"web": "https://nakoda-dental-raipur.vercel.app"
+},
+{
+"slug": "school",
+"ind": "School",
+"brand": "Gyaan Public School",
+"grp": "edu",
+"posts": [
+[
+"ph",
+"Sawaal poochna yahan allowed hai",
+"Balki zaroori hai",
+"Jo bachcha poochta hai, wahi seekhta hai. Aapke bachche ka favourite sawaal kya hai?"
+],
+[
+"ty",
+"Tiffin mein aaj kya tha?",
+"Sabse achha tiffin batao",
+"Parents, idea exchange post hai ye. Comment mein likho."
+],
+[
+"ls",
+"School chunne se pehle dekho",
+"Class mein kitne bachche;Toilet aur paani saaf;Teacher bachche ka naam jaante hain",
+"Kisi bhi school jao, ye teen cheezein khud dekho."
+],
+[
+"of",
+"Library period",
+"Phone nahi, kahani",
+"Hafte mein ek kitaab ghar jaati hai, ek kahani wapas aati hai."
+],
+[
+"sp",
+"Haath gande, dimaag tez",
+"Art room ka din",
+"Rang kapdon par lag jaaye to maaf kar dena. Kuch naya bana hai."
+],
+[
+"ct",
+"Campus visit khula hai",
+"Bachche ko saath lao",
+"Brochure se nahi, class mein baith kar faisla karo."
+]
+],
+"reels": [
+{
+"t": "School ka ek din",
+"h": "Ghanti baji",
+"s": [
+"Khaali class bharti hai",
+"Haath uthte hue",
+"Rang, hansi",
+"Gate par daud, chehre parents ki permission se"
+],
+"e": "Ek din dekhne aao"
+},
+{
+"t": "Teacher se milo",
+"h": "Ma'am ka asli naam?",
+"s": [
+"Bachche mazedaar jawab dete hain",
+"Teacher ka jawab",
+"Library shot",
+"Teacher ki purani photo"
+],
+"e": "Apne teacher ko tag karo"
+},
+{
+"t": "Admission kaise hota hai",
+"h": "3 step mein admission",
+"s": [
+"Front office",
+"Campus walk",
+"Friendly, test nahi",
+"List screen par"
+],
+"e": "List chahiye?"
+}
+],
+"bio": [
+"Nursery se Class 10",
+"Admission enquiry WhatsApp par"
+],
+"ad": [
+"Agle session ka school dhoondh rahe ho? Campus dekho, teacher se milo, bachche ko class mein baithao.",
+"Book a campus visit"
+],
+"who": [
+"10 km",
+"Parents 26 to 42, bachche 3 se 14 saal"
+],
+"chat": [
+"Class 1 ka admission chahiye",
+"Namaste ji. Bachche ka naam aur janm tithi bata dijiye. Bus chahiye?",
+"Aarav, bus chahiye",
+"Dhanyavaad. Aapke area mein bus route hai. Saturday 10 baje campus visit rakhein? Documents ki list bhej raha hoon."
+],
+"gc": "School",
+"gu": "Campus visits every Saturday, 10 to 1.",
+"gq": [
+"school near me",
+"nursery admission",
+"cbse school",
+"school with bus"
+],
+"fest": [
+"Patang banane ki class",
+"Parade, tayyari shuru",
+"Saraswati puja, school mein",
+"Exam ke baad Holi"
+],
+"sw": "https://virtelon-school-demo.vercel.app",
+"web": "https://school-website-virtelon.vercel.app"
+},
+{
+"slug": "playschool",
+"ind": "Play school & daycare",
+"brand": "Chhota Hathi",
+"grp": "edu",
+"posts": [
+[
+"ph",
+"Aaj ki masterpiece",
+"Fridge par jagah banao",
+"Kya bana hai mat poochho. Bas bolo \"Waah!\""
+],
+[
+"ty",
+"Pehla shabd kya tha?",
+"Mamma ya Papa?",
+"Papa log, sach batana. Comment section ladai ke liye khula hai."
+],
+[
+"ls",
+"Pehle din rona kam ho",
+"Ek khilona saath bhejo;Bye bolkar jao, chupke se nahi;Pehle hafte chhota din",
+"Rona dono ko aata hai. Bachche ko bhi, mummy ko bhi."
+],
+[
+"of",
+"Birthday class mein",
+"Gubbare hamare, cake aapka",
+"Dost, gaana aur topi. Ghar saaf rahega."
+],
+[
+"sp",
+"Block girte hain, seekh khadi hoti hai",
+"Khel hi padhai hai",
+"Girana bhi seekhna hai. Phir se banana usse zyada."
+],
+[
+"ct",
+"Daycare, office ke time tak",
+"Shaam tak nishchint",
+"Tiffin, nap, khel aur din ki photo. Sab parents ke group mein."
+]
+],
+"reels": [
+{
+"t": "Din ki photo",
+"h": "Mummy, dekho kya kiya",
+"s": [
+"Bachche ka haath, rang",
+"Block girta hai, hansi",
+"Chhote plate",
+"Peeche se shot, chehre nahi"
+],
+"e": "Kal aap aao"
+},
+{
+"t": "Rona se hasna",
+"h": "Pehla din, 9 baje",
+"s": [
+"Gate par haath, chehra nahi",
+"Khilona milta hai",
+"Rang mein busy",
+"\"Ghar nahi jaana\""
+],
+"e": "Sab ke saath hota hai"
+},
+{
+"t": "Safety tour",
+"h": "Gate par kaun hai?",
+"s": [
+"Guard aur register",
+"Furniture close-up",
+"Packet dikhao",
+"Pickup card system"
+],
+"e": "Khud aakar dekho"
+}
+],
+"bio": [
+"1.5 se 5 saal",
+"Play, nap, tiffin, kahani"
+],
+"ad": [
+"Office bhi hai, bachcha bhi hai. Dono ka din achha ja sakta hai. Ek baar aakar room dekho, teacher se milo.",
+"Visit the play school"
+],
+"who": [
+"5 km",
+"Parents 24 to 38, bachche 1 se 5 saal"
+],
+"chat": [
+"2 saal ki beti hai, daycare chahiye",
+"Kitni pyaari age hai! Kis time se kis time tak?",
+"10 se 6",
+"Ji, ho jayega. Khaane mein koi allergy? Kal 11 baje aakar room aur nap area dekh lijiye."
+],
+"gc": "Preschool",
+"gu": "This week's theme is animals. Visits open 10 to 12.",
+"gq": [
+"play school near me",
+"daycare near me",
+"creche",
+"nursery school"
+],
+"fest": [
+"Chhoti patang, badi hansi",
+"Chhote sipahi, bada din",
+"Pehla akshar, Saraswati puja",
+"Phoolon ki Holi, bachchon wali"
+],
+"sw": "https://play-school-daycare-oneview-demo.vercel.app",
+"web": "https://play-school-website-virtelon.vercel.app"
+},
+{
+"slug": "coaching",
+"ind": "Coaching & study abroad",
+"brand": "Udaan Academy",
+"grp": "edu",
+"posts": [
+[
+"ph",
+"Topi hawa mein, maa ki aankh mein aansu",
+"Us din ke liye padhte hain",
+"Kis cheez ka degree le rahe ho? Comment karo."
+],
+[
+"ty",
+"Kal se padhunga",
+"Kal kabhi nahi aata",
+"Screenshot lo aur us dost ko bhejo jo reels dekh raha hai. Haan, tum."
+],
+[
+"ls",
+"Revision jo kaam karta hai",
+"Padho, kitaab band karo, likho;1 din, 7 din, 30 din baad;Galti ki alag copy",
+"Highlighter se rang bharta hai, dimaag nahi."
+],
+[
+"of",
+"Demo class",
+"Pehle baitho, phir faisla",
+"Teacher samajh aata hai ya nahi, ek class mein pata chal jaata hai."
+],
+[
+"sp",
+"Bahar padhna hai? Pehle ye socho",
+"Course, phir country, phir college",
+"Zyadatar log ulta chalte hain. Counselling mein seedha karte hain."
+],
+[
+"ct",
+"Library raat 10 tak khuli",
+"Ghar par neend aati hai na",
+"Shaant jagah, wifi aur chai paas mein. Seat ke liye poochho."
+]
+],
+"reels": [
+{
+"t": "Visa interview practice",
+"h": "\"Why this university?\"",
+"s": [
+"Mock interview, strict face",
+"\"Because my friend...\"",
+"Course aur plan ki baat",
+"Desk par"
+],
+"e": "Mock interview book karo"
+},
+{
+"t": "Teacher 60 second mein",
+"h": "Ye trick yaad rakhna",
+"s": [
+"Teacher board par",
+"Slow, clear",
+"Timer 5 second",
+"Board reveal"
+],
+"e": "Aise roz ek"
+},
+{
+"t": "Student ka din",
+"h": "Subah 5:30, alarm",
+"s": [
+"Asli student, permission lekar",
+"Desk timelapse",
+"Haath uthte hue",
+"Kitaab band"
+],
+"e": "Tumhara routine kya hai?"
+}
+],
+"bio": [
+"Coaching, IELTS, admission guidance",
+"Pehli counselling free"
+],
+"ad": [
+"Course samajh nahi aa raha ya country? Dono baatein ek call mein saaf ho jaati hain. Pehle suno, phir faisla.",
+"Book a counselling call"
+],
+"who": [
+"30 km",
+"17 to 26, aur unke parents"
+],
+"chat": [
+"12th ke baad Canada jaana hai",
+"Achha. 12th mein kaunsa stream, aur IELTS diya hai?",
+"Commerce, IELTS nahi",
+"Theek hai. Pehle course shortlist karte hain, saath mein IELTS batch. Sunday 12 baje parents ke saath call rakhein?"
+],
+"gc": "Coaching center",
+"gu": "Demo classes this week. Walk in after 4 PM.",
+"gq": [
+"coaching near me",
+"ielts classes",
+"study abroad consultant",
+"tuition class 12"
+],
+"fest": [
+"Patang ki tarah upar",
+"Desh ka naam, apna kaam",
+"Saraswati puja aur nayi copy",
+"Exam pehle, rang baad mein"
+],
+"sw": "https://virtelon-coaching-os.vercel.app",
+"web": "https://virtelon-coaching-demo.vercel.app"
+},
+{
+"slug": "music",
+"ind": "Music & dance academy",
+"brand": "Sur Taal",
+"grp": "edu",
+"posts": [
+[
+"ph",
+"Guitar deewar ke liye nahi hai",
+"Utaaro, seekho",
+"Jis guitar par dhool hai, uski photo bhejo. Judge nahi karenge."
+],
+[
+"ty",
+"Bathroom singer? Aa jao",
+"Mic yahan hai",
+"Shower mein high note lagta hai to talent hai. Bas jagah badalni hai."
+],
+[
+"ls",
+"Roz 15 minute aise karo",
+"5 minute dheere scale;5 minute mushkil hissa;5 minute jo mann ho",
+"Ek din 2 ghante se behtar hai roz 15 minute."
+],
+[
+"of",
+"Sur padhna seekho",
+"Dikhta mushkil hai, hai nahi",
+"Pehle mahine mein chhota gaana khud padh loge."
+],
+[
+"sp",
+"Studio ka din",
+"Pehli baar apni awaaz suno",
+"Sabko apni awaaz ajeeb lagti hai. Teesri baar achhi lagti hai."
+],
+[
+"ct",
+"Stage par pehla kadam",
+"Har batch ka ek show",
+"Haath kaanpenge. Phir taali bajegi. Phir aur karne ka mann karega."
+]
+],
+"reels": [
+{
+"t": "1 chord se gaana",
+"h": "1 chord, ek gaana",
+"s": [
+"Teacher aur naya student",
+"Close-up",
+"Pehli koshish, galat note bhi",
+"Student ki hansi"
+],
+"e": "Trial class lo"
+},
+{
+"t": "Umar sirf number hai",
+"h": "62 saal, pehli class",
+"s": [
+"Asli student, permission lekar",
+"Chhota interview",
+"Haath tez chalte hue",
+"Family taali bajati hai"
+],
+"e": "Kaun seekhna chahta tha?"
+},
+{
+"t": "Guess the song",
+"h": "3 note, gaana batao",
+"s": [
+"Student 3 note bajata hai",
+"Suspense",
+"Pause",
+"Jawab kal"
+],
+"e": "Roz ek challenge"
+}
+],
+"bio": [
+"Guitar, vocals, tabla, dance",
+"Umar koi bhi, 5 se 70"
+],
+"ad": [
+"Bachche ko phone ke alawa kuch do. Guitar, tabla, gaana ya dance. Ek trial class, phir faisla.",
+"Book a trial class"
+],
+"who": [
+"8 km",
+"Parents of 5 to 15, aur 18 to 40 khud ke liye"
+],
+"chat": [
+"Beta 8 saal ka hai, kya seekh sakta hai?",
+"Bahut achhi umar hai. Usko gaana pasand hai ya kuch bajana?",
+"Table bajata rehta hai",
+"Haha, tabla ya drums ke liye perfect. Saturday 5 baje trial laaiye, dono try karwa denge."
+],
+"gc": "Music school",
+"gu": "Weekend trial classes are open.",
+"gq": [
+"guitar classes near me",
+"singing class",
+"dance class for kids",
+"tabla class"
+],
+"fest": [
+"Patang aur dhol",
+"Desh ke gaane ki shaam",
+"Sangeet ki devi ka din",
+"Dhol par Holi"
+],
+"sw": "https://musical-instrument-maker-oneview-demo.vercel.app",
+"web": "https://music-academy-website-virtelon.vercel.app"
+},
+{
+"slug": "car",
+"ind": "Car showroom & detailing",
+"brand": "Chamak Motors",
+"grp": "auto",
+"posts": [
+[
+"ph",
+"Gaadi nayi nahi, bas saaf hai",
+"Farq dekha?",
+"Aakhri baar gaadi ne apna asli rang kab dekha tha?"
+],
+[
+"ty",
+"Baarish ne dho di, chal jayega?",
+"Nahi chalega bhai",
+"Us dost ko tag karo jo barish ko car wash bolta hai."
+],
+[
+"ls",
+"Ghar par gaadi dhote waqt",
+"Do balti rakho;Dhoop mein mat dho;Bartan wala sabun nahi",
+"Paint bachega. Aur humse milne kam aana padega, chalega."
+],
+[
+"of",
+"Engine bay bhi",
+"Jahan koi nahi dekhta",
+"Bonnet kholkar garv hona chahiye."
+],
+[
+"sp",
+"Raat ki light, mirror finish",
+"Coating ke baad",
+"Street light ab gaadi mein dikhti hai."
+],
+[
+"ct",
+"Purani gaadi, purana pyaar",
+"Restore karte hain",
+"Papa ki pehli gaadi abhi bhi ghar par hai? Photo bhejo."
+]
+],
+"reels": [
+{
+"t": "Foam wash, asli awaaz",
+"h": "Foam time",
+"s": [
+"Foam girta hua, no music",
+"Mitt ka close-up",
+"Water sheet utarta hua",
+"Reveal, slow pan"
+],
+"e": "Aaj kaunsi gaadi?"
+},
+{
+"t": "Paisa kahan jaata hai",
+"h": "Coating karwayein ya nahi?",
+"s": [
+"Expert camera ke saamne",
+"Seedhi baat",
+"Paani bead shot",
+"After shot"
+],
+"e": "Sach bolte hain"
+},
+{
+"t": "Pehchano kaunsi gaadi",
+"h": "3 clue, ek gaadi",
+"s": [
+"Extreme close-up",
+"Headlight",
+"Tail light",
+"Full reveal"
+],
+"e": "Comment mein score"
+}
+],
+"bio": [
+"Detailing, coating, accessories",
+"Pickup aur drop, shehar mein"
+],
+"ad": [
+"Gaadi ka rang yaad hai? Ek photo bhejo, hum batate hain kya chahiye aur kya nahi.",
+"Send a photo of your car"
+],
+"who": [
+"12 km",
+"Car owners, 24 to 55"
+],
+"chat": [
+"White car hai, peeli pad gayi",
+"Samajh gaya. Kaunsi car, aur kitne saal purani?",
+"2021 ki Baleno",
+"Ek photo dhoop mein lekar bhejiye. Dekh kar bataunga wash se hoga ya polish lagegi. Pickup bhi kar lenge."
+],
+"gc": "Car detailing service",
+"gu": "Water spots after the rains? Send a photo.",
+"gq": [
+"car wash near me",
+"ceramic coating",
+"car polish",
+"car accessories"
+],
+"fest": [
+"Long drive se pehle check",
+"Tiranga dashboard, saaf sheesha",
+"Date se pehle car wash",
+"Holi ka rang gaadi par? Turant aao"
+],
+"sw": "https://used-car-dealer-oneview-demo.vercel.app",
+"web": "https://car-detailing-website-virtelon.vercel.app"
+},
+{
+"slug": "photographer",
+"ind": "Photo & video studio",
+"brand": "Kissa Studio",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Dekho mat, bas chalo",
+"Best photo tab aati hai",
+"\"Camera mat dekhna\" bolna humara aadha kaam hai."
+],
+[
+"ty",
+"Sirf 5 photo chahiye thi",
+"Ab 1,200 mein se chuno",
+"Dulhan log, sach batana kitne din lage select karne mein."
+],
+[
+"ls",
+"Photographer se ye poochho",
+"Poori shaadi ka album dikhao;Photo kab milegi, likhit mein;Backup kahan rakhte ho",
+"Sirf Instagram dekh kar book mat karna. Hamara bhi nahi."
+],
+[
+"of",
+"Do camera, ek bhi pal nahi chhootta",
+"Card bhi do",
+"Technology fail ho sakti hai. Isliye sab do do hai."
+],
+[
+"sp",
+"Print karwao yaar",
+"Phone mein dab jaati hai",
+"Aakhri baar photo haath mein kab pakdi thi?"
+],
+[
+"ct",
+"Detail jo aap bhool jaoge",
+"Hum nahi bhoolte",
+"Mehndi, chitthi, dadi ki choodi. Sab yaad rahega."
+]
+],
+"reels": [
+{
+"t": "Photo ke peeche ki photo",
+"h": "Aise li thi",
+"s": [
+"Photographer zameen par leta hua",
+"Camera screen",
+"Shutter ki awaaz",
+"Final photo, 2 second ruko"
+],
+"e": "Aapki date?"
+},
+{
+"t": "Shaadi ka 1 minute",
+"h": "Sab ne yahan roya",
+"s": [
+"Vidaai, family ki permission lekar",
+"Close-up, natural sound",
+"Hansi par cut",
+"Wide, music khatam"
+],
+"e": "Kahani aapki"
+},
+{
+"t": "Awkward couple tips",
+"h": "Haath kahan rakhein?",
+"s": [
+"Couple confused",
+"Walk karte hue",
+"Hansi asli aati hai",
+"Final shot"
+],
+"e": "Pre-wedding ideas"
+}
+],
+"bio": [
+"Weddings, pre-wedding, products",
+"Date check WhatsApp par"
+],
+"ad": [
+"Date fix ho gayi? Photographer bhi fix karo. Poora album dekho, sirf highlights nahi. Date bhejo.",
+"Check your date"
+],
+"who": [
+"Poora state, wedding cities",
+"22 to 35, recently engaged"
+],
+"chat": [
+"14 Feb shaadi hai, available ho?",
+"Mubarak! 14 Feb check kar raha hoon. Kitne functions hain?",
+"Haldi, mehndi, shaadi",
+"14 Feb khaali hai. Ek poori shaadi ka album bhej raha hoon taaki aap sahi andaaza laga sako. Kal 6 baje call?"
+],
+"gc": "Photographer",
+"gu": "A full wedding album is up in photos, start to end.",
+"gq": [
+"wedding photographer near me",
+"pre wedding shoot",
+"product photography",
+"drone video"
+],
+"fest": [
+"Patang wali candid",
+"Parade day, black and white",
+"Couple shoot, bina pose",
+"Holi shoot, cover wale camera"
+],
+"sw": "https://photo-studio-oneview-demo.vercel.app",
+"web": "https://photographer-website-virtelon.vercel.app"
+},
+{
+"slug": "manufacturing",
+"ind": "Factory & manufacturing",
+"brand": "Loha Works",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Chingaari se part tak",
+"Shift A, subah 8 baje",
+"Aap jo part use karte ho, wo aise shuru hota hai."
+],
+[
+"ty",
+"Sample theek, bulk alag?",
+"Hum bhi is dard ko jaante hain",
+"Isliye har batch se part nikaal kar aapki drawing se milate hain."
+],
+[
+"ls",
+"Supplier badalne se pehle poochho",
+"Batch report milegi?;Tool kiska hoga?;Late hua to kaun batayega?",
+"Purchase team ke saath share karo."
+],
+[
+"of",
+"Tolerance ki baat",
+"Naap kar, bol kar nahi",
+"Andaaze se part nahi bante. Gauge se bante hain."
+],
+[
+"sp",
+"Dispatch din",
+"Label, photo, LR number",
+"Truck nikalne se pehle aapke WhatsApp par photo."
+],
+[
+"ct",
+"Drawing bhejo, sawaal hum poochhenge",
+"Quote se pehle samajhna",
+"Sabse sasta quote wo hai jismein baad mein surprise na ho."
+]
+],
+"reels": [
+{
+"t": "Part kaise banta hai",
+"h": "Loha andar",
+"s": [
+"Raw bar, machine start ki awaaz",
+"Coolant, macro shot",
+"Gauge, inspector",
+"Pack, label"
+],
+"e": "Aapka part kaunsa hai?"
+},
+{
+"t": "Quality wale bhaiya",
+"h": "Inka kaam hai mana karna",
+"s": [
+"QC inspector intro",
+"Part tray mein",
+"Red bin",
+"Dispatch, complaint nahi"
+],
+"e": "QC report dekho"
+},
+{
+"t": "Dispatch 6 baje",
+"h": "6 baje gaadi nikalni hai",
+"s": [
+"Clock, energy high",
+"Forklift, fast cuts",
+"Phone screen",
+"Truck gate se bahar"
+],
+"e": "Bulk order?"
+}
+],
+"bio": [
+"Precision parts, bulk orders",
+"Drawing bhejo, reply usi din"
+],
+"ad": [
+"Purana supplier phone nahi utha raha? Drawing ya photo bhejo. Feasibility aur time seedha batayenge.",
+"Send your drawing"
+],
+"who": [
+"Industrial area, poora India",
+"Purchase managers, factory owners, dealers"
+],
+"chat": [
+"Is part ka 5000 piece rate?",
+"Drawing mil gayi. Material grade aur surface finish confirm kar dijiye. Monthly hai ya ek baar?",
+"Monthly, EN8",
+"Dhanyavaad. Pehle 10 sample bana kar bhejte hain, approve hone par bulk. Quote kal 12 baje tak."
+],
+"gc": "Manufacturer",
+"gu": "Factory visits for buyers, Monday to Friday.",
+"gq": [
+"parts manufacturer near me",
+"cnc machining",
+"bulk supplier",
+"fabrication unit"
+],
+"fest": [
+"Vishwas ke saath naya quarter",
+"Made in India, sach mein",
+"Machine ki puja, kaam ka din",
+"Holi ki chhutti, dispatch pehle"
+],
+"sw": "https://shree-shyam-crm-demo.vercel.app",
+"web": "https://manufacturer-website-virtelon.vercel.app"
+},
+{
+"slug": "exporter",
+"ind": "Exporter & masala brand",
+"brand": "Malabar Trail",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Rang asli hai, filter nahi",
+"Fresh lot sorted today",
+"Which one goes in your kitchen first?"
+],
+[
+"ty",
+"Haldi mein kya dekhte ho?",
+"Rang ya khushboo?",
+"Buyers ask for colour. Good buyers ask for the test report."
+],
+[
+"ls",
+"Before you place a bulk order",
+"Ask for a lot sample;Ask for a lab report;Agree packing in writing",
+"Save this, whoever you buy from."
+],
+[
+"of",
+"Private label",
+"Your name on the pack",
+"Send your logo. We send back a pack design on your pouch size."
+],
+[
+"sp",
+"Khet se port tak",
+"Har lot ka number",
+"Every bag carries a lot number, so you can trace it back."
+],
+[
+"ct",
+"One table, many cuisines",
+"Blend made to your recipe",
+"Tell us the dish, we suggest the blend."
+]
+],
+"reels": [
+{
+"t": "Ek lot ka safar",
+"h": "This left Kerala",
+"s": [
+"Market shot, natural sound",
+"Close-up, haath",
+"Pouch sealing",
+"Port, drone"
+],
+"e": "Ask for a sample"
+},
+{
+"t": "Asli ya milawat",
+"h": "Ghar par test karo",
+"s": [
+"Paani ka glass, chammach",
+"Dheere neeche jaati hai",
+"Do glass saath mein",
+"Report dikhao"
+],
+"e": "Kisi ko bhejo"
+},
+{
+"t": "Private label in 4 cuts",
+"h": "Your logo here",
+"s": [
+"Blank pouch",
+"Mixing bowl",
+"Printed pouch",
+"Container door closes"
+],
+"e": "Start with a sample"
+}
+],
+"bio": [
+"Whole spices, blends, private label",
+"Samples for bulk buyers"
+],
+"ad": [
+"Looking for a spice supplier who answers before the container leaves? Tell us the product, grade and port.",
+"Request a sample"
+],
+"who": [
+"UAE, UK, USA, aur Indian metros",
+"Importers, distributors, restaurant chains"
+],
+"chat": [
+"Need cumin, 1 container, Dubai",
+"Thank you. Which grade, and what packing size do you need?",
+"25 kg bags, 99% purity",
+"Noted. Sending the sample courier details and lab report format. Quotation with port terms by tomorrow noon."
+],
+"gc": "Spice exporter",
+"gu": "New season cumin samples are ready.",
+"gq": [
+"spice exporter india",
+"private label masala",
+"bulk spices supplier",
+"whole spices wholesale"
+],
+"fest": [
+"Til season is here",
+"From India, to the world",
+"Haldi ka rang, Basant ka din",
+"Colours we grow"
+],
+"sw": "https://handicraft-export-oneview-demo.vercel.app",
+"web": "https://spice-exporter-website-virtelon.vercel.app"
+},
+{
+"slug": "events",
+"ind": "Event management",
+"brand": "Dhoom Events",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Light band, awaaz shuru",
+"Event se 5 second pehle",
+"Ye wala second hi asli event hai."
+],
+[
+"ty",
+"Sab kuch last minute",
+"Hamara roz ka din",
+"Client: \"Simple rakhna.\" Ek ghante baad: \"Drone bhi ho sakta hai?\""
+],
+[
+"ls",
+"Event se pehle pakka karo",
+"Guest count, sach wala;Bijli ka backup;Ek hi insaan final decision le",
+"Teesra wala sabse mushkil hai. Hume pata hai."
+],
+[
+"of",
+"Return gift ka tension",
+"List do, pack hum karenge",
+"Bachchon wale alag, bado wale alag."
+],
+[
+"sp",
+"Table number bhi design hota hai",
+"Chhoti cheez, badi photo",
+"Guest pehle table ki photo leta hai, phir baithta hai."
+],
+[
+"ct",
+"Pehla birthday, 100 photo",
+"Bachcha soya rahega",
+"Theme, gubbare aur ek chair jahan mummy baith sake."
+]
+],
+"reels": [
+{
+"t": "Setup timelapse",
+"h": "4 ghante, 20 second mein",
+"s": [
+"Tripod ek jagah",
+"Team chalti hui",
+"Upar jaate hue",
+"Same angle, bhara hua hall"
+],
+"e": "Aapka event kab?"
+},
+{
+"t": "Client ka reaction",
+"h": "Aankh mat kholna",
+"s": [
+"Client aankh band",
+"POV",
+"Confetti",
+"Bas reaction, permission lekar"
+],
+"e": "Aisa kiske liye karein?"
+},
+{
+"t": "Event wale ki zindagi",
+"h": "Phone har 2 minute",
+"s": [
+"Manager do phone ke saath",
+"Fast cut",
+"Fast cut",
+"Client gale lagta hai"
+],
+"e": "Tension humari"
+}
+],
+"bio": [
+"Birthday, corporate, sangeet, launch",
+"Budget batao, plan hum banayenge"
+],
+"ad": [
+"Event ki date hai par plan nahi? Occasion, guest count aur jagah bhejo. Do theme bana kar dikhate hain.",
+"Plan my event"
+],
+"who": [
+"30 km",
+"Parents, HR teams, families, 25 to 50"
+],
+"chat": [
+"Beti ka 1st birthday hai, 60 log",
+"Bahut bahut badhai! Date aur jagah? Koi theme pasand hai?",
+"10 Feb, ghar ki chhat, jungle theme",
+"Super. Chhat ki ek photo bhejiye. Kal tak jungle theme ke 2 design bhejta hoon, bijli aur tent ke saath."
+],
+"gc": "Event planner",
+"gu": "A jungle theme setup, start to finish, in photos.",
+"gq": [
+"birthday planner near me",
+"event management",
+"balloon decoration",
+"corporate event"
+],
+"fest": [
+"Patang theme party",
+"Office mein tiranga setup",
+"Surprise ka kaam hum par",
+"Holi party, safai ke saath"
+],
+"sw": "https://tent-house-oneview-demo.vercel.app",
+"web": "https://wedding-planner-website-virtelon.vercel.app"
+},
+{
+"slug": "logistics",
+"ind": "Transport & packers movers",
+"brand": "Raftaar Logistics",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Dabba gina hua, naam likha hua",
+"Pack hone se pehle list",
+"Har dabbe par number. Naye ghar mein kitchen ka dabba bedroom mein nahi milega."
+],
+[
+"ty",
+"Saamaan kahan pahuncha?",
+"Ye sawaal band karte hain",
+"Har stop par location aati hai. Poochhna nahi padta."
+],
+[
+"ls",
+"Shifting se ek din pehle",
+"Fridge khaali aur band;Zewar aur kaagaz apne paas;Charger aur chai ka dabba alag",
+"Pehli raat chai na mile to naya ghar apna nahi lagta."
+],
+[
+"of",
+"Kaanch ka saamaan",
+"Do parat, ek nishaan",
+"Shaadi ka dinner set salaamat pahunchega."
+],
+[
+"sp",
+"Part load bhi, full load bhi",
+"Dukaan se factory tak",
+"10 dabbe hain? Poora truck lene ki zaroorat nahi."
+],
+[
+"ct",
+"Naya ghar, wahi sofa",
+"Darwaze se naap kar",
+"Sofa andar jaayega ya nahi, pehle naapte hain."
+]
+],
+"reels": [
+{
+"t": "Ghar pack hota hua",
+"h": "3 ghante mein khaali",
+"s": [
+"Bhara kamra, tripod",
+"Tape ki awaaz, fast cuts",
+"Truck bharta hua",
+"Same sofa, nayi deewar"
+],
+"e": "Kahan shift ho rahe ho?"
+},
+{
+"t": "Driver bhaiya ka din",
+"h": "Raat 2 baje, highway",
+"s": [
+"Dashboard, permission lekar",
+"Dhaba",
+"Phone par",
+"Unload, signature"
+],
+"e": "Respect"
+},
+{
+"t": "Glass test",
+"h": "Ye kaanch giraayein?",
+"s": [
+"Pack kiya hua glass",
+"Girta hai, slow motion",
+"Tape kat-ti hai",
+"Glass saaf"
+],
+"e": "Packing aise hoti hai"
+}
+],
+"bio": [
+"Ghar shifting, part load, full truck",
+"Gaadi ki location WhatsApp par"
+],
+"ad": [
+"Ghar badal rahe ho? Kamron ki video bana kar bhejo. List hum bana denge aur gaadi ka size bata denge.",
+"Get a moving plan"
+],
+"who": [
+"Shehar aur 5 bade routes",
+"25 to 50, kirayedar, dukaandar, factories"
+],
+"chat": [
+"Patna se Noida shift karna hai, 2 BHK",
+"Ji. Kis date ko, aur kaunsi manzil? Lift hai?",
+"28 tareekh, 2nd floor, lift nahi",
+"Theek hai. Har kamre ki chhoti video bhej dijiye. List aur gaadi ka size aaj shaam tak bata dunga."
+],
+"gc": "Moving company",
+"gu": "Moving this month? Ask for our room-by-room list.",
+"gq": [
+"packers and movers near me",
+"house shifting",
+"part load transport",
+"mini truck"
+],
+"fest": [
+"Patang se tez delivery",
+"Raaste khule, gaadi taiyaar",
+"Naya ghar, do log",
+"Holi se pehle pahuncha denge"
+],
+"sw": "https://packers-movers-oneview-demo.vercel.app",
+"web": "https://packers-movers-website-virtelon.vercel.app"
+},
+{
+"slug": "software",
+"ind": "IT & software company",
+"brand": "Codewala Labs",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Excel se software tak",
+"Bina staff ko darraaye",
+"Pehle hafte dono saath chalte hain. Phir Excel khud band ho jaata hai."
+],
+[
+"ty",
+"Final v7 last final (2).xlsx",
+"Ye file sabke paas hai",
+"Apni sabse lambi file ka naam comment karo."
+],
+[
+"ls",
+"Software lene se pehle poochho",
+"Data mera rahega?;Net band ho to?;Staff ko kaun sikhayega?",
+"Kisi se bhi lo, ye teen sawaal likhit mein poochho."
+],
+[
+"of",
+"Demo aaj, faisla kab bhi",
+"Aapke hi data jaisa",
+"Screen dekho, button dabao, phir baat karte hain."
+],
+[
+"sp",
+"Meeting kam, kaam zyada",
+"Har Friday demo",
+"Har hafte kuch chalta hua dikhate hain, slide nahi."
+],
+[
+"ct",
+"Dukaan ka hisaab phone par",
+"Ghar baithe dekho",
+"Aaj ki bikri dekhne ke liye dukaan jaana zaroori nahi."
+]
+],
+"reels": [
+{
+"t": "Register vs software",
+"h": "Pichhle mahine ka bill dhoondho",
+"s": [
+"Do log, race shuru",
+"Panna palat-ta hua",
+"Search, screen recording",
+"Funny ending"
+],
+"e": "Aap kis taraf ho?"
+},
+{
+"t": "Client ki bhasha",
+"h": "\"Bas chhota sa change\"",
+"s": [
+"Client smile",
+"Slow zoom",
+"Khaali office, raat",
+"Freeze frame"
+],
+"e": "Developer ko tag karo"
+},
+{
+"t": "Feature 20 second mein",
+"h": "Payment reminder khud jaata hai",
+"s": [
+"Screen recording",
+"Phone par finger",
+"One tap",
+"Customer ka reply aata hai"
+],
+"e": "Apne kaam ke liye?"
+}
+],
+"bio": [
+"Websites, apps, billing software",
+"Demo pehle, baat baad mein"
+],
+"ad": [
+"Bill copy mein, stock dimaag mein, udhaar diary mein? Business batao, usi jaisa demo dikhate hain.",
+"See a demo"
+],
+"who": [
+"Shehar aur industrial area",
+"Business owners, 28 to 55"
+],
+"chat": [
+"Cloth wholesale ka software chahiye",
+"Ji. Kitne log use karenge, aur abhi Tally ya register?",
+"4 log, register",
+"Samajh gaya. Cloth wholesale ka demo bhej raha hoon. Dekh lijiye, phir aapke stock ke hisaab se baat karte hain."
+],
+"gc": "Software company",
+"gu": "New demo: stock and billing for wholesalers.",
+"gq": [
+"software company near me",
+"billing software",
+"website developer",
+"app developer"
+],
+"fest": [
+"Naye saal, naya system",
+"Made in India software",
+"Nayi copy nahi, naya app",
+"Hisaab saaf, phir Holi"
+]
+},
+{
+"slug": "agri",
+"ind": "Agri inputs & farming",
+"brand": "Khet Saathi",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Suraj se pehle khet mein",
+"Ye photo aapke liye hai, kisan bhai",
+"Apne khet ki subah ki photo bhejo, page par lagayenge."
+],
+[
+"ty",
+"Baarish kab hogi?",
+"Sabse bada sawaal",
+"Har subah mausam ki story dekhna mat bhoolna."
+],
+[
+"ls",
+"Beej lene se pehle",
+"Packet par date dekho;Bill zaroor lo;Lot number ki photo rakho",
+"Bill hai to shikayat sambhav hai. Bina bill ke kuch nahi."
+],
+[
+"of",
+"Nursery ka samay",
+"Chhota paudha, badi mehnat",
+"Paani subah ya shaam. Dopahar mein nahi."
+],
+[
+"sp",
+"Mitti ki jaanch",
+"Khad se pehle",
+"Mitti ko kya chahiye, wo jaanch batati hai, padosi nahi."
+],
+[
+"ct",
+"Mandi ke liye taiyaar",
+"Chhant kar, bhaav badhta hai",
+"Size ke hisaab se alag karo. Mandi mein baat alag hoti hai."
+]
+],
+"reels": [
+{
+"t": "Patte ki bimaari pehchano",
+"h": "Ye daag kya hai?",
+"s": [
+"Patta haath mein, close-up",
+"Khet mein baat, permission lekar",
+"Expert simple bhasha mein",
+"Salah, packet ka label padhna"
+],
+"e": "Fasal ki photo bhejo"
+},
+{
+"t": "Khet ka ek din",
+"h": "Subah 4 baje",
+"s": [
+"Andhera, torch",
+"Haath, mitti",
+"Med par baith kar",
+"Tokri bhari hui"
+],
+"e": "Kisan ko salaam"
+},
+{
+"t": "Khad daalne ka sahi time",
+"h": "Khad kab daalein?",
+"s": [
+"Dukaandar khet mein",
+"Cross mark",
+"Mitti dikhao",
+"Label close-up"
+],
+"e": "Save kar lo"
+}
+],
+"bio": [
+"Beej, khad, dawai aur salah",
+"Fasal ki photo bhejo"
+],
+"ad": [
+"Fasal mein kuch gadbad lag rahi hai? Patte ki saaf photo bhejo. Dekh kar batayenge ki kya karna hai.",
+"Send a photo of your crop"
+],
+"who": [
+"40 km ke gaon",
+"Kisan, 21 to 65, Hindi"
+],
+"chat": [
+"(photo) Gehu ke patte peele ho rahe",
+"Ram Ram ji. Bowai kab ki thi, aur paani kab diya?",
+"40 din, paani 10 din pehle",
+"Ek photo jad ki bhi bhejiye. Dekh kar bataunga paani ki dikkat hai ya khad ki. Bina dekhe dawai mat daaliye."
+],
+"gc": "Agricultural store",
+"gu": "Bring a soil sample. We will tell you where to test it.",
+"gq": [
+"khad beej dukaan",
+"seeds near me",
+"kisan seva kendra",
+"fertilizer shop"
+],
+"fest": [
+"Nayi fasal ka tyohaar",
+"Jai jawan, jai kisan",
+"Sarson ke peele khet",
+"Holi aur nayi gehu ki baali"
+],
+"sw": "https://khad-beej-oneview-demo.vercel.app"
+},
+{
+"slug": "pizza",
+"ind": "Pizza, burger & fast food",
+"brand": "Cheese Chowk",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Aakhri slice kiska?",
+"Dosti ki asli pariksha",
+"Jo pehle \"tu le le\" bolta hai, wahi sabse zyada chahta hai."
+],
+[
+"ty",
+"Diet kal se",
+"Aaj cheese hai",
+"Kal bhi yahi bolenge. Hum yahin milenge."
+],
+[
+"ls",
+"Pizza garam kaise karein",
+"Tawa lo, microwave nahi;Dheemi aanch, dhakkan band;Do boond paani kinare par",
+"Base phir se karara ho jaata hai. Save kar lo, raat 11 baje kaam aayega."
+],
+[
+"of",
+"Burger, dono haathon se",
+"Chamach mana hai",
+"Fork aur knife maange to hum dukhi ho jaate hain."
+],
+[
+"sp",
+"Fries akele nahi aate",
+"Bas ek, bolkar poora dabba",
+"\"Mujhe nahi chahiye\" bolne wala dost, 4 second baad."
+],
+[
+"ct",
+"Match wali raat",
+"Hum bana rahe hain, tum dekho",
+"Pehli innings mein order, doosri mein khaana."
+]
+],
+"reels": [
+{
+"t": "Cheese pull test",
+"h": "Kitna lamba khinchega?",
+"s": [
+"Slice dheere uthao, close-up",
+"Oven se nikalta pizza",
+"Slow motion pull",
+"Staff ka reaction"
+],
+"e": "Khud try karo"
+},
+{
+"t": "Burger aise banta hai",
+"h": "Neeche se upar tak",
+"s": [
+"Bun tawe par",
+"Haath se rakhte hue",
+"Tapakta hua shot",
+"Haath se press, crunch ki awaaz"
+],
+"e": "Pehla bite tumhara"
+},
+{
+"t": "3 type ke dost",
+"h": "\"Bhai ek fry\"",
+"s": [
+"Haath doosre ki plate mein",
+"Crust ka dher",
+"Topping hata raha hai",
+"Khaali kursi"
+],
+"e": "Usko tag karo"
+}
+],
+"bio": [
+"Pizza, burger, fries aur ek paper napkin",
+"Order WhatsApp par"
+],
+"ad": [
+"Bhookh lagi hai aur ghar par lauki bani hai? Pizza oven mein jaane ko taiyaar hai. Bas topping bata do.",
+"Order a hot pizza tonight"
+],
+"who": [
+"5 km",
+"16 to 35, students aur families"
+],
+"chat": [
+"Bhaiya pizza kitni der mein milega?",
+"Oven garam hai. Area bata dijiye, sahi time bata deta hoon",
+"Station road",
+"Aadha ghanta lagega. Veg ya paneer? Mirchi kam ya normal?"
+],
+"gc": "Fast food restaurant",
+"gu": "Fresh dough every evening. Order on WhatsApp.",
+"gq": [
+"pizza near me",
+"burger near me",
+"best fries",
+"late night food"
+],
+"fest": [
+"Til ke laddoo baad mein, pizza pehle",
+"Tricolour topping, sirf aaj",
+"Aadha tera, aadha mera",
+"Rang chhudao, phir slice uthao"
+],
+"web": "https://pizza-website-virtelon.vercel.app"
+},
+{
+"slug": "juice",
+"ind": "Juice & shake bar",
+"brand": "Ras Junction",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Santra. Bas santra.",
+"Paani nahi, baraf poochh kar",
+"Phal saamne katega, glass saamne bharega."
+],
+[
+"ty",
+"Coffee se jhagda ho gaya?",
+"Hum hain na",
+"Subah ki nayi aadat, straw ke saath."
+],
+[
+"ls",
+"Kab kaunsa piyein",
+"Subah santra ya mausambi;Dopahar mein tarbooz;Shaam ko banana shake",
+"Pasand apni apni. Diabetes ho to doctor se pooch kar piyein."
+],
+[
+"of",
+"Aam wala mausam",
+"Jab tak hai, tab tak hai",
+"Season gaya to agle saal tak yaadein."
+],
+[
+"sp",
+"Berry ka gussa",
+"Rang asli hai",
+"Jeebh laal ho jaaye to photo bhejo."
+],
+[
+"ct",
+"Mix batao, hum banayenge",
+"Teen phal chuno",
+"Comment mein apna combination likho. Sabse ajeeb wala hum bana kar video dalenge."
+]
+],
+"reels": [
+{
+"t": "10 second mein glass",
+"h": "Suno awaaz",
+"s": [
+"Santra kat-ta hua, asli sound",
+"Upar se girte hue",
+"Mixer close-up",
+"Pehla ghoont"
+],
+"e": "Aaj kaunsa?"
+},
+{
+"t": "Cheeni daalu ya nahi?",
+"h": "Bina cheeni?",
+"s": [
+"Customer se sawaal",
+"Aam kaat-te hue",
+"Chhota taster",
+"Reaction shot"
+],
+"e": "Bina cheeni try karo"
+},
+{
+"t": "Ajeeb combination",
+"h": "Aam plus mirchi?",
+"s": [
+"Shaq wali nazar",
+"Phal girte hue",
+"Dost ko glass dena",
+"Asli reaction"
+],
+"e": "Agla combo tum batao"
+}
+],
+"bio": [
+"Saamne nikla juice",
+"Cheeni poochh kar daalte hain"
+],
+"ad": [
+"Dhoop mein ghoom rahe ho? Do minute ruk jao. Santra saamne katega, glass mein seedha tumhare liye.",
+"Fresh juice, made in front of you"
+],
+"who": [
+"3 km",
+"15 to 45, office, college, gym"
+],
+"chat": [
+"Office ke liye 12 glass chahiye",
+"Bilkul. Kaunsa juice, aur kitne baje?",
+"8 santra, 4 anaar, 4 baje",
+"Ho jayega. Cheeni aur baraf alag se rakh doon? Address bhej dijiye."
+],
+"gc": "Juice shop",
+"gu": "Seasonal fruit board changes every morning.",
+"gq": [
+"juice near me",
+"mango shake",
+"fresh juice",
+"smoothie"
+],
+"fest": [
+"Patang upar, santra andar",
+"Tricolour juice, teen layer",
+"Do straw, ek glass",
+"Rang khelo, paani peete raho"
+],
+"web": "https://juice-bar-website-virtelon.vercel.app"
+},
+{
+"slug": "tiffin",
+"ind": "Tiffin & cloud kitchen",
+"brand": "Dabba Didi",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Aaj ka dabba",
+"Menu roz badalta hai",
+"Kal wali sabzi aaj nahi aayegi. Vaada."
+],
+[
+"ty",
+"Mummy: khaana khaya?",
+"Ab sach bol sakte ho",
+"Hostel wale, ye post mummy ko bhej do."
+],
+[
+"ls",
+"Dabba taaza kaise rakhein",
+"Dhakkan pehle 2 minute khula;Salad alag dabbe mein;Dopahar tak dhoop se door",
+"Chhoti baatein, bada farak."
+],
+[
+"of",
+"Halka wala dabba",
+"Pet bhara, neend nahi",
+"Meeting ke baad aankhein khuli rehni chahiye."
+],
+[
+"sp",
+"Rasoi dekhni hai?",
+"Aa jaiye, darwaza khula hai",
+"Topi pehenni padegi. Rule sabke liye ek."
+],
+[
+"ct",
+"Kal kya banega?",
+"Vote karo",
+"Rajma ya kadhi. Jhagda comments mein, dabba dopahar mein."
+]
+],
+"reels": [
+{
+"t": "Subah 6 baje ki rasoi",
+"h": "Tum so rahe ho, hum nahi",
+"s": [
+"Kitchen light on",
+"Fast chopping",
+"Ek line mein dabbe",
+"Delivery ka shot"
+],
+"e": "1 baje pahunch jayega"
+},
+{
+"t": "Akele rehne wale ka fridge",
+"h": "Andar kya hai?",
+"s": [
+"Fridge kholta hua, acting",
+"Bas yahi",
+"Dabba khulta hai",
+"Khaali dabba"
+],
+"e": "Kal se shuru karein?"
+},
+{
+"t": "Dabbe mein kya hai",
+"h": "Guess karo",
+"s": [
+"Band dabba hilao",
+"Salad reveal",
+"Sabzi reveal",
+"Sabse khaas"
+],
+"e": "Comment mein batao"
+}
+],
+"bio": [
+"Ghar jaisa khaana, roz ka menu",
+"Menu subah WhatsApp par"
+],
+"ad": [
+"Roz bahar ka khaakar pet naraaz hai? Kal ka menu WhatsApp par dekho aur pasand aaye to dabba bhej dete hain.",
+"See tomorrow's menu"
+],
+"who": [
+"6 km",
+"20 to 45, office, students, akele rehne wale"
+],
+"chat": [
+"Monthly dabba lagwana hai",
+"Ji. Veg ya non veg? Ek time ya dono?",
+"Veg, sirf lunch",
+"Theek hai. Koi cheez jo nahi khaate? Pehle ek din try kar lijiye, phir mahina shuru karte hain."
+],
+"gc": "Tiffin service",
+"gu": "Menu posted every morning at 8.",
+"gq": [
+"tiffin service near me",
+"home food delivery",
+"office lunch",
+"monthly mess"
+],
+"fest": [
+"Khichdi aur dahi wala din",
+"Tricolour pulao dabba",
+"Peele chawal, aaj ke dabbe mein",
+"Gujiya dabbe ke saath"
+],
+"sw": "https://tiffin-service-oneview-demo.vercel.app",
+"web": "https://tiffin-service-website-virtelon.vercel.app"
+},
+{
+"slug": "catering",
+"ind": "Catering service",
+"brand": "Pangat Caterers",
+"grp": "food",
+"posts": [
+[
+"ph",
+"Mehmaan kya yaad rakhte hain?",
+"Khaana. Bas khaana.",
+"Dulhan ka lehenga do din, paneer do saal."
+],
+[
+"ty",
+"Phoophaji khush to sab khush",
+"Humara asli target",
+"Har shaadi mein ek hote hain. Hum unki plate pehle lagate hain."
+],
+[
+"ls",
+"Caterer se ye 3 baat poochho",
+"Guest badh gaye to kya hoga;Khaana kab banega;Bacha hua kahan jayega",
+"Jawaab seedhe mile to theek jagah aaye ho."
+],
+[
+"of",
+"Tasting pehle",
+"Booking baad mein",
+"Chaar log aao, khao, phir ghar jaakar faisla karo."
+],
+[
+"sp",
+"Baith kar khilane wali pangat",
+"Order leke parosenge",
+"Buffet ki line se mummy papa ko chhutti."
+],
+[
+"ct",
+"Live counter chahiye?",
+"Tawa, chaat, jalebi",
+"Jahan awaaz aati hai, wahin bheed lagti hai."
+]
+],
+"reels": [
+{
+"t": "Shaadi ka kitchen",
+"h": "300 log, ek kitchen",
+"s": [
+"Asli kitchen, wide",
+"Dhakkan uthta hai",
+"Trays nikalti hui",
+"Shaant table"
+],
+"e": "Aapki date kya hai?"
+},
+{
+"t": "Buffet mein log",
+"h": "Sirf salad se shuru",
+"s": [
+"Aunty acting",
+"Uncle, bina sharmaaye",
+"Phone pehle, khaana baad mein",
+"Chupke se"
+],
+"e": "Aap kaunse ho?"
+},
+{
+"t": "Menu kaise bante hain",
+"h": "Pehle sunte hain",
+"s": [
+"Family ke saath baat",
+"Tasting plates",
+"List par pen",
+"Print hota hua"
+],
+"e": "Apna menu banao"
+}
+],
+"bio": [
+"Shaadi, pooja, office, ghar ki party",
+"Tasting ke baad hi booking"
+],
+"ad": [
+"Ghar mein function hai aur khaane ki tension? Guest count aur date bhejo. Tasting ke baad hi haan bolna.",
+"Book a food tasting"
+],
+"who": [
+"35 km",
+"28 to 60, families, offices"
+],
+"chat": [
+"20 Feb ko sagai hai, 150 log",
+"Badhai ho. Ghar par hai ya hall mein? Veg?",
+"Hall mein, pure veg",
+"Do menu bhejta hoon. Is hafte tasting rakh lete hain, ghar se 3 log aa jaiye."
+],
+"gc": "Caterer",
+"gu": "February function dates are open for tasting.",
+"gq": [
+"caterers near me",
+"wedding catering",
+"party caterers",
+"veg caterers"
+],
+"fest": [
+"Dahi chuda, badi pangat ke liye",
+"Office flag hoisting ka naashta",
+"Pooja ka bhog, samay par",
+"Gujiya live counter"
+],
+"sw": "https://events-oneview-demo.vercel.app",
+"web": "https://catering-website-virtelon.vercel.app"
+},
+{
+"slug": "footwear",
+"ind": "Shoes & footwear",
+"brand": "Kadam Shoes",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Kapde simple, joote shor machayein",
+"Naya colour aaya hai",
+"Black t-shirt sabke paas hai. Ye sabke paas nahi."
+],
+[
+"ty",
+"Naye joote mein pehla daag",
+"Dard alag hi hota hai",
+"Dost jo bolta hai \"party do\" aur pair rakh deta hai."
+],
+[
+"ls",
+"Sahi size kaise lein",
+"Shaam ko naapo, pair phoolte hain;Moza pehen kar try karo;Ungli ke aage thodi jagah",
+"Online wapas karne se achha, do minute yahan chal ke dekho."
+],
+[
+"of",
+"Heels jo shaadi jhel lein",
+"Baraat test pass",
+"Do ghante naachna hai to pehle dukaan mein naach ke dekho."
+],
+[
+"sp",
+"Interview wale joote",
+"Awaaz aani chahiye, tak tak",
+"Joota kamre mein pehle pahunchta hai, CV baad mein."
+],
+[
+"ct",
+"Purane utaro, naye pehno",
+"Dabba yahin chhod jao",
+"Sab yahi karte hain. Hum jaante hain."
+]
+],
+"reels": [
+{
+"t": "Outfit wahi, joote alag",
+"h": "Same jeans",
+"s": [
+"Pair par focus",
+"Jump cut, naya joota",
+"Jump cut",
+"Aakhri, sabse bold"
+],
+"e": "Kaunsa tumhara?"
+},
+{
+"t": "Dukaan mein log",
+"h": "\"Bas dekh rahe hain\"",
+"s": [
+"Andar aate hue",
+"Sheesha dekhna",
+"Dabbon ka dher",
+"Staff ki smile"
+],
+"e": "Hum gusse nahi hote"
+},
+{
+"t": "Safed joote saaf karo",
+"h": "Toothpaste nahi",
+"s": [
+"Bada cross",
+"Brush gol gol",
+"Sukhate hue",
+"Before after"
+],
+"e": "Save kar lo"
+}
+],
+"bio": [
+"Sneakers, heels, office, school",
+"Size WhatsApp par pucho"
+],
+"ad": [
+"Shaadi ka outfit ready, joote? Photo bhejo, matching pair ka photo hum bhejte hain. Size try karke hi lena.",
+"Match shoes to your outfit"
+],
+"who": [
+"8 km",
+"18 to 45, families"
+],
+"chat": [
+"Ye pink wale 7 number mein hain?",
+"Ji, 6 se 9 tak. Pair chauda hai ya normal?",
+"Thoda chauda",
+"To 8 bhi nikaal ke rakhta hoon. Shaam ko aa jaiye, dono try kar lena."
+],
+"gc": "Shoe store",
+"gu": "New sneakers in. Sizes 3 to 11.",
+"gq": [
+"shoe shop near me",
+"sneakers",
+"heels for wedding",
+"school shoes"
+],
+"fest": [
+"Chhat par grip wale joote",
+"School parade ke safed joote",
+"Date par pair nahi dukhna chahiye",
+"Holi mein purane, baad mein naye"
+],
+"web": "https://footwear-website-virtelon.vercel.app"
+},
+{
+"slug": "optical",
+"ind": "Optical & eyewear",
+"brand": "Nazar Opticals",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Chashma sar par hai",
+"Sab jagah dhoondh liya?",
+"Mummy ka chashma bhi yahin tha."
+],
+[
+"ty",
+"Padh pa rahe ho?",
+"Phone thoda paas laaya na",
+"Agar haan, to ek baar aankh check karwa lo."
+],
+[
+"ls",
+"Chehre se frame chuno",
+"Gol chehra, chaukor frame;Chaukor chehra, gol frame;Confuse ho, to photo bhejo",
+"Rule hai, kanoon nahi. Sheesha jo bole wahi sahi."
+],
+[
+"of",
+"Dhoop se dushmani",
+"Style se dosti",
+"Bike chalate ho to pehle ye, phir gaana."
+],
+[
+"sp",
+"Frame halka hona chahiye",
+"Naak par nishaan nahi",
+"Fitting free mein tight karte hain. Purana bhi le aao."
+],
+[
+"ct",
+"Raat ko padhne wale",
+"Aankhon ko break do",
+"Har thodi der mein door dekho. Kitaab bhaag nahi rahi."
+]
+],
+"reels": [
+{
+"t": "Frame badla, aadmi badla",
+"h": "Pehle",
+"s": [
+"Bina chashme",
+"Mota frame",
+"Gol sunglass",
+"Kaala chashma, dheema turn"
+],
+"e": "Tum kaunse ho?"
+},
+{
+"t": "Chashma saaf karne ka sahi tareeka",
+"h": "Kurte se mat karo",
+"s": [
+"Shirt se ragadta hua",
+"Nal ke neeche",
+"Gol gol",
+"Duniya HD"
+],
+"e": "Kapda hum denge"
+},
+{
+"t": "Doorse padh lo challenge",
+"h": "Ye padh sakte ho?",
+"s": [
+"Text bahut chhota",
+"Thoda bada",
+"Aur bada",
+"Optician smile"
+],
+"e": "Aankh check karwao"
+}
+],
+"bio": [
+"Chashma jo chehre par baithe",
+"Frame ki photo bhejo, hum bata denge"
+],
+"ad": [
+"Phone door karke padhna pad raha hai? Ek baar aankh check karwao, phir araam se frame chuno. Hum jaldi nahi karte.",
+"Book an eye check"
+],
+"who": [
+"7 km",
+"18 to 65"
+],
+"chat": [
+"Mere chehre par kaunsa frame jachega?",
+"Seedhi roshni mein ek photo bhej dijiye. Power hai?",
+"Haan, minus 2",
+"To patle lens aur halka frame achha rahega. 4 frame nikaal raha hoon, shaam ko try kar lijiye."
+],
+"gc": "Optician",
+"gu": "Free frame tightening, any day.",
+"gq": [
+"optical shop near me",
+"sunglasses",
+"eye test",
+"spectacle repair"
+],
+"fest": [
+"Patang dekho, dhoop se bachkar",
+"Parade saaf dikhni chahiye",
+"Nazar mili? Frame bhi milao",
+"Rang se pehle chashma utaar lo"
+],
+"sw": "https://optical-store-oneview-demo.vercel.app",
+"web": "https://new-hind-opticals.vercel.app"
+},
+{
+"slug": "cosmetics",
+"ind": "Cosmetics & beauty store",
+"brand": "Lipi Beauty",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Bas ek lipstick lene aayi thi",
+"Haan haan",
+"Bill dekh kar khud bhi hans dena."
+],
+[
+"ty",
+"Ye shade mere paas hai",
+"Nahi, ye thoda alag hai",
+"Sirf hum samajhte hain ki dono alag hain."
+],
+[
+"ls",
+"Foundation shade aise chuno",
+"Haath par nahi, jaw line par;Din ki roshni mein dekho;Das minute ruk kar faisla",
+"Galat shade wapas nahi hota, isliye pehle test."
+],
+[
+"of",
+"Skin pehle, makeup baad mein",
+"Naya product? Patch test",
+"Kaan ke peeche lagao, ek din ruko. Phir chehre par."
+],
+[
+"sp",
+"Do boond kaafi hain",
+"Zyada lagane se jaldi nahi hota",
+"Serum hai, sarson ka tel nahi."
+],
+[
+"ct",
+"Get ready with me",
+"Tumhari baari",
+"Apna look bhejo aur hume tag karo. Poochh kar hi share karenge."
+]
+],
+"reels": [
+{
+"t": "1 lipstick, 4 look",
+"h": "Same shade",
+"s": [
+"Lipstick khulti hai",
+"Halka sa",
+"Matte",
+"Poora drama"
+],
+"e": "Shade ka naam chahiye?"
+},
+{
+"t": "Makeup bag ki sachchai",
+"h": "Kholo, daro mat",
+"s": [
+"Bag ulta",
+"Close-up",
+"Ek line mein",
+"Moisturiser"
+],
+"e": "Apna bag dikhao"
+},
+{
+"t": "Expiry check karo",
+"h": "Ye kab khola tha?",
+"s": [
+"Purana mascara",
+"Dabbe ka symbol",
+"Dustbin",
+"Saaf shelf"
+],
+"e": "Save kar lo"
+}
+],
+"bio": [
+"Lipstick, skin, nails, brushes",
+"Shade photo se match karte hain"
+],
+"ad": [
+"Shaadi ka lehenga ready, shade match nahi ho raha? Kapde ki photo bhejo, dukaan mein aakar din ki roshni mein try karo.",
+"Find your shade"
+],
+"who": [
+"6 km",
+"16 to 45, women"
+],
+"chat": [
+"Maroon lehenge ke saath kaunsi lipstick?",
+"Lehenge ki photo bhejiye. Gold work hai ya silver?",
+"Gold hai",
+"Deep berry ya brick red. 3 shade nikaal rahi hoon, aakar haath nahi honth par try kariye, tester ek baar wala hai."
+],
+"gc": "Cosmetics store",
+"gu": "New lip shades on the counter. Try before you buy.",
+"gq": [
+"cosmetic shop near me",
+"lipstick shades",
+"bridal makeup products",
+"skin care"
+],
+"fest": [
+"Sardi, honth aur balm",
+"Tricolour nail art kit",
+"Lipstick jo date tak tike",
+"Holi se pehle tel, baad mein cleanser"
+],
+"web": "https://cosmetics-website-virtelon.vercel.app"
+},
+{
+"slug": "perfume",
+"ind": "Perfume, attar & candles",
+"brand": "Khushbu Ghar",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Khushbu yaad ban jaati hai",
+"Naana ji ki almari wali",
+"Ek boond aur seedha 1998."
+],
+[
+"ty",
+"Lift mein kaun tha?",
+"Khushbu abhi tak hai",
+"Accha perfume wahi, jo jaane ke baad baat kare."
+],
+[
+"ls",
+"Perfume kahan lagayein",
+"Kalai aur gardan;Ragadna nahi, sookhne do;Kapde se pehle, nahane ke baad",
+"Do spray. Bees nahi. Office wale dua denge."
+],
+[
+"of",
+"Candle jalao, phone rakho",
+"Shaam apni",
+"Bijli ho tab bhi jalao."
+],
+[
+"sp",
+"Attar, bina alcohol",
+"Boond boond chalta hai",
+"Chhoti sheeshi, lambi kahani."
+],
+[
+"ct",
+"Gift samajh nahi aa raha?",
+"Unki pasand batao",
+"Meetha, phoolon wala ya lakdi wala? Teen sawaal, ek sheeshi."
+]
+],
+"reels": [
+{
+"t": "Khushbu ko dekho",
+"h": "Aankh band karo",
+"s": [
+"Dheemi roshni",
+"Boondein",
+"Sheeshi par roshni",
+"Mom jalti hui"
+],
+"e": "Aapki yaad kaunsi hai?"
+},
+{
+"t": "Attar ya perfume?",
+"h": "Farak samjho",
+"s": [
+"Do sheeshi",
+"Spray slow motion",
+"Kalai par boond",
+"Shaam ka shot"
+],
+"e": "Dono try karo"
+},
+{
+"t": "Gift wrap ASMR",
+"h": "Bolna mana hai",
+"s": [
+"Kagaz ki awaaz",
+"Dabba band",
+"Kainchi se curl",
+"Mom ke paas"
+],
+"e": "Kiske liye?"
+}
+],
+"bio": [
+"Attar, perfume, candle",
+"Pehle soongho, phir chuno"
+],
+"ad": [
+"Unka birthday hai aur dimaag khaali? Teen sawaal ka jawaab do, khushbu hum chun denge. Pack bhi.",
+"Get help choosing a gift"
+],
+"who": [
+"10 km, aur courier",
+"20 to 55"
+],
+"chat": [
+"Papa ke liye attar chahiye",
+"Badhiya. Wo halka pasand karte hain ya tez?",
+"Halka, roz lagane wala",
+"Khus ya chandan le jaiye. Aap aakar dono soongh lijiye, jo achha lage wahi pack karenge."
+],
+"gc": "Perfume store",
+"gu": "Come and smell before you choose.",
+"gq": [
+"attar shop near me",
+"perfume shop",
+"scented candles",
+"gift for men"
+],
+"fest": [
+"Til, gud aur chandan",
+"Desi khushbu, desi din",
+"Ek khushbu, do log",
+"Holi ke baad gulab"
+],
+"web": "https://attar-website-virtelon.vercel.app"
+},
+{
+"slug": "mobile",
+"ind": "Mobile & electronics shop",
+"brand": "Signal Mobiles",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Metro mein sabse zaroori cheez",
+"Baat mat karo mode",
+"Headphone lage hain, matlab nahi sunna."
+],
+[
+"ty",
+"1 percent battery",
+"Aur tab maa ka call",
+"Charger le jao, izzat bach jayegi."
+],
+[
+"ls",
+"Naya phone lene se pehle",
+"Kaam kya hai, wo likho;Purana backup karo;Bill aur box sambhalo",
+"Sabse mehnga sabse achha nahi hota. Aapke kaam ka hona chahiye."
+],
+[
+"of",
+"Naya phone, purane contact",
+"Data hum shift karenge",
+"Aap chai piyo. Photo, chat, sab saath aayega."
+],
+[
+"sp",
+"Repair saamne hota hai",
+"Parda nahi, table hai",
+"Kaunsa part badla, wo haath mein denge."
+],
+[
+"ct",
+"College ke liye laptop?",
+"Course batao",
+"Coding, design ya sirf Netflix? Sach batao, sahi laptop milega."
+]
+],
+"reels": [
+{
+"t": "Phone ka box kholo",
+"h": "Bas awaaz suno",
+"s": [
+"Seal katti hai",
+"Dheere uthta hai",
+"Accessories",
+"Desk shot"
+],
+"e": "Agla box tumhara"
+},
+{
+"t": "Paani mein gira phone",
+"h": "Chawal mein mat daalo",
+"s": [
+"Bada cross",
+"Power off",
+"Cable hatao",
+"Repair table"
+],
+"e": "Save karo, kaam aayega"
+},
+{
+"t": "Customer aur wallpaper",
+"h": "Wallpaper se insaan pehchano",
+"s": [
+"Phone line mein",
+"Papa type",
+"Mummy type",
+"Daraavna insaan"
+],
+"e": "Tumhara kaunsa?"
+}
+],
+"bio": [
+"Phone, laptop, headphone, repair",
+"Purana data hum nahi dekhte"
+],
+"ad": [
+"Phone hang ho raha hai ya aap usse? Aa jao. Pehle dekhenge ki repair se kaam chalega ya nahi, phir naye ki baat.",
+"Ask before you buy"
+],
+"who": [
+"7 km",
+"16 to 50"
+],
+"chat": [
+"Screen toot gayi, aaj ho jayegi?",
+"Model bata dijiye. Touch chal raha hai?",
+"Chal raha hai, Redmi hai",
+"Model number bhej do, part check karta hoon. Aane se pehle backup le lena, warna yahan kar denge."
+],
+"gc": "Mobile shop",
+"gu": "Data transfer done while you wait.",
+"gq": [
+"mobile shop near me",
+"screen repair",
+"headphones",
+"laptop shop"
+],
+"fest": [
+"Patang ki reel, stable camera se",
+"Speaker ready, parade ready",
+"Uska playlist, tumhara headphone",
+"Holi mein phone ko cover pehnao"
+],
+"sw": "https://mobile-shop-oneview-demo.vercel.app",
+"web": "https://mobile-cover-website-virtelon.vercel.app"
+},
+{
+"slug": "kids",
+"ind": "Kids wear & toys",
+"brand": "Chhutku Store",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Bas ek khilona, bola tha",
+"Counter par saat hain",
+"Papa haar gaye. Hamesha haarte hain."
+],
+[
+"ty",
+"Phone do, chup rahega",
+"Blocks do, busy rahega",
+"Dono mein shaanti hai. Ek mein dimaag bhi chalta hai."
+],
+[
+"ls",
+"Umar ke hisaab se khilona",
+"1 saal: bada aur naram;3 saal: jodna, todna;6 saal: puzzle aur ghar ghar",
+"Chhote part teen saal se chhote bachchon se door rakhein."
+],
+[
+"of",
+"Teddy ke andar bachcha",
+"Sardi wali collection",
+"Itna pyaara ki chhutti maangne ka mann kare."
+],
+[
+"sp",
+"Raat ko pair ke neeche",
+"Har maa baap jaanta hai",
+"Dard ka naam: ek chhota block."
+],
+[
+"ct",
+"Birthday kal hai?",
+"Return gift ready",
+"Kitne bachche, kya umar. Bas itna bata do."
+]
+],
+"reels": [
+{
+"t": "Bachcha dukaan mein",
+"h": "\"Sirf dekhenge\"",
+"s": [
+"Mummy ki warning",
+"Bachcha pakad leta hai",
+"Papa sharminda",
+"Balloon ke saath bahar"
+],
+"e": "Kiske saath hua hai?"
+},
+{
+"t": "Newborn gift, kya lein?",
+"h": "Kambal number 9 mat dena",
+"s": [
+"Kambal ka dher",
+"Haath se dabao",
+"Baby jaldi badhta hai",
+"Chhota note"
+],
+"e": "Gift chunne mein madad"
+},
+{
+"t": "Block tower challenge",
+"h": "Kitna ooncha?",
+"s": [
+"Pehla block",
+"Haath kaanpta hua",
+"Danger music",
+"Slow motion girna"
+],
+"e": "Ghar par try karo"
+}
+],
+"bio": [
+"Khilone, kapde, naya baby",
+"0 se 12 saal"
+],
+"ad": [
+"Birthday kal hai aur gift yaad aaj aaya? Umar aur pasand batao, teen option photo mein bhej dete hain. Pack karke rakhenge.",
+"Get three gift ideas"
+],
+"who": [
+"6 km",
+"25 to 45, parents, naana naani"
+],
+"chat": [
+"4 saal ki ladki, birthday gift",
+"Pyaari baat. Use drawing pasand hai ya kitchen set?",
+"Drawing",
+"Colour set aur ek easel bhejti hoon photo mein. Naam bata dijiye, card par likh denge."
+],
+"gc": "Toy store",
+"gu": "Return gift packs made to your count.",
+"gq": [
+"toy shop near me",
+"kids clothes",
+"baby gifts",
+"birthday return gifts"
+],
+"fest": [
+"Chhoti patang, chhote haath",
+"Tricolour wali frock",
+"Pehla akshar, peele kapdon mein",
+"Pichkari aa gayi hai"
+],
+"web": "https://toy-shop-website-virtelon.vercel.app"
+},
+{
+"slug": "books",
+"ind": "Books & stationery",
+"brand": "Panna Palat Books",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Bas ghoomne aaye ho?",
+"Ghoomo. Kursi bhi hai.",
+"Yahan koi nahi poochhta \"kya chahiye\"."
+],
+[
+"ty",
+"Kharidi 5, padhi 1",
+"Phir bhi agli chahiye",
+"Ise bimari nahi, shauk kehte hain."
+],
+[
+"ls",
+"Padhne ki aadat",
+"Roz das panne;Phone doosre kamre mein;Boring lage to badal do",
+"Kitaab chhodna gunaah nahi hai."
+],
+[
+"of",
+"Coffee, chashma, kitaab",
+"Aur koi call nahi",
+"Sunday ka plan yahi hai."
+],
+[
+"sp",
+"Agli kaunsi?",
+"Pichhli batao",
+"Jo achhi lagi uska naam bolo. Hum usi mood ki doosri nikaalenge."
+],
+[
+"ct",
+"School list ready?",
+"Photo bhej do",
+"Ek ek cheez dhoondhne ka kaam humara. Aap bas utha lena."
+]
+],
+"reels": [
+{
+"t": "Kitaab chuno aankh band karke",
+"h": "Bas ungli rakho",
+"s": [
+"Aankhon par patti",
+"Shelf par haath",
+"Cover reveal",
+"Pehla panna"
+],
+"e": "Tumhari baari"
+},
+{
+"t": "Pen test karne wale",
+"h": "Sab kya likhte hain?",
+"s": [
+"Khaali kagaz",
+"90 percent log",
+"Phir kaat dete hain",
+"Bas gol gol"
+],
+"e": "Tum kya likhte ho?"
+},
+{
+"t": "Naya session shopping",
+"h": "Naye panne ki khushbu",
+"s": [
+"Copy naak ke paas",
+"Best handwriting",
+"Thoda kam",
+"Doctor ban gaye"
+],
+"e": "Sach hai na?"
+}
+],
+"bio": [
+"Kitaab, copy, pen aur shaanti",
+"School list bhejo, bag ready"
+],
+"ad": [
+"School ki list lambi hai aur time kam? Photo WhatsApp karo. Sab nikaal kar ek bag mein rakh denge.",
+"Send your school list"
+],
+"who": [
+"8 km",
+"Parents, students, 12 to 55"
+],
+"chat": [
+"Class 6 ki list hai, sab mil jayega?",
+"Photo bhej dijiye, dekh kar batata hoon",
+"Ye rahi",
+"2 kitaab kal aayengi, baaki sab hai. Copy par cover chadha doon? Shaam tak bag ready."
+],
+"gc": "Book store",
+"gu": "Send your school list on WhatsApp.",
+"gq": [
+"book shop near me",
+"stationery",
+"school books",
+"novels"
+],
+"fest": [
+"Patang ka kagaz yahin milta hai",
+"Samvidhan padha hai kabhi?",
+"Kitaab par haldi, mann mein padhai",
+"Rang wali copy, asli rang alag"
+],
+"sw": "https://stationery-books-oneview-demo.vercel.app",
+"web": "https://book-shop-website-virtelon.vercel.app"
+},
+{
+"slug": "boutique",
+"ind": "Ladies boutique & readymade",
+"brand": "Nakhra Label",
+"grp": "shop",
+"posts": [
+[
+"ph",
+"Kuch pehenne ko nahi hai",
+"Almari bhari hui hai",
+"Do baatein, dono sach."
+],
+[
+"ty",
+"Pocket hai!",
+"Dress mein. Sach mein.",
+"Sabse badi khabar jo koi ladki doosri ko deti hai."
+],
+[
+"ls",
+"Ek kurti, teen din",
+"Jeans ke saath office;Palazzo ke saath pooja;Belt ke saath dinner",
+"Kam kapde, zyada look. Rack se poochh lo."
+],
+[
+"of",
+"Thursday ko naya rack",
+"Pehle dekho, phir socho",
+"Jo achha lage uski photo bhejo, side mein rakh denge."
+],
+[
+"sp",
+"Trial room mein selfie",
+"Dost ko bheji na?",
+"Uska reply aane tak ruk sakti ho. Kursi hai."
+],
+[
+"ct",
+"Styling mein help?",
+"Ek cheez laao",
+"Jo almari mein padi hai use le aao. Uske saath kya jachega, hum batayenge."
+]
+],
+"reels": [
+{
+"t": "Rack se look tak",
+"h": "Teen cheez uthao",
+"s": [
+"Hanger ki awaaz",
+"Snap transition",
+"Snap transition",
+"Ghoom kar"
+],
+"e": "Tum kya uthati?"
+},
+{
+"t": "Shopping ke 4 stage",
+"h": "\"Bas 10 minute\"",
+"s": [
+"Pati bench par",
+"Trial room",
+"Pati so gaya",
+"Bags ke saath bahar"
+],
+"e": "Kise bench par bithaogi?"
+},
+{
+"t": "Fitting ki sachchai",
+"h": "Size number hai bas",
+"s": [
+"Tag dikhao",
+"Seam par ungli",
+"Kursi par",
+"Khush chehra"
+],
+"e": "Alteration yahin hota hai"
+}
+],
+"bio": [
+"Naye rack har Thursday",
+"Size S se 3XL"
+],
+"ad": [
+"Function hai aur kuch nahi mil raha? Occasion aur size bhejo. Teen look ki photo aayegi, pasand aaye to try karne aana.",
+"Get three looks on WhatsApp"
+],
+"who": [
+"8 km",
+"18 to 45, women"
+],
+"chat": [
+"Friend ki sagai hai, kuch simple sa",
+"Din mein ya shaam ko? Aur size?",
+"Shaam, L",
+"Teen photo bhej rahi hoon. Wine wala shaam mein sabse achha khulega. Kal tak hold kar doon?"
+],
+"gc": "Boutique",
+"gu": "New rack every Thursday evening.",
+"gq": [
+"boutique near me",
+"kurti shop",
+"party wear",
+"ladies readymade"
+],
+"fest": [
+"Peela, naarangi aur dhoop",
+"White kurti, tricolour dupatta",
+"Laal pehno ya mat pehno",
+"Safed kurti jise kharab hona hai"
+],
+"sw": "https://saga-store-demo.vercel.app",
+"web": "https://lehenga-website-virtelon.vercel.app"
+},
+{
+"slug": "spa",
+"ind": "Spa & wellness centre",
+"brand": "Sukoon Spa",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Phone locker mein",
+"Ek ghanta duniya ruk jayegi",
+"Email wahin rahenge. Kahin nahi jaate."
+],
+[
+"ty",
+"Kandhe kaan ke paas hain",
+"Neeche karo. Haan, aise.",
+"Ye padhte hi sabne kandhe girae."
+],
+[
+"ls",
+"Spa se pehle",
+"Bhaari khaana nahi;Das minute pehle aao;Dard ya allergy batao",
+"Pregnancy ya koi bimari ho to pehle doctor se poochh lein."
+],
+[
+"of",
+"Tel garam, awaaz dheemi",
+"Bas saans lo",
+"Baat karne ki zaroorat nahi. Neend aa jaaye to aur achha."
+],
+[
+"sp",
+"Shaadi se ek hafta pehle",
+"Function ke din nahi",
+"Naya facial hamesha pehle try karo."
+],
+[
+"ct",
+"Mummy ko bhejo",
+"Wo kabhi khud nahi aayengi",
+"\"Paise kyun barbaad kiye\" bolengi. Phir har mahine poochhengi."
+]
+],
+"reels": [
+{
+"t": "Awaaz band karo duniya ki",
+"h": "Traffic",
+"s": [
+"Darwaza band hota hai",
+"Mom jalti hai",
+"Slow motion",
+"Paani par roshni"
+],
+"e": "Ek ghanta apna"
+},
+{
+"t": "Desk job wali gardan",
+"h": "Kitni der se jhuke ho?",
+"s": [
+"Laptop posture",
+"Therapist dikhata hai",
+"Gardan par",
+"Reaction"
+],
+"e": "Gardan ko chhutti do"
+},
+{
+"t": "Pehli baar aaye ho?",
+"h": "Ajeeb lagega kya?",
+"s": [
+"Reception par",
+"Baithna",
+"Consultation",
+"Towel, bell"
+],
+"e": "Sawaal pucho"
+}
+],
+"bio": [
+"Ek ghanta, phone band",
+"Therapist certified, family friendly"
+],
+"ad": [
+"Weekend par sone ka plan hai? Usse behtar hai ek ghanta, garam tel aur phone band. Slot WhatsApp par chuno.",
+"Pick an hour for yourself"
+],
+"who": [
+"10 km",
+"25 to 60"
+],
+"chat": [
+"Couple ke liye Saturday ko?",
+"Ji, do therapist saath mein mil jayenge. Koi allergy ya injury?",
+"Nahi",
+"Saturday 5 baje khaali hai. Das minute pehle aa jaiye, chai peekar shuru karenge."
+],
+"gc": "Spa",
+"gu": "Weekday mornings are the quietest.",
+"gq": [
+"spa near me",
+"head massage",
+"facial",
+"body massage"
+],
+"fest": [
+"Til ke tel wala din",
+"Chhutti hai, aaram karo",
+"Do log, ek ghanta, zero phone",
+"Holi ke baad skin ko sukoon"
+],
+"web": "https://spa-website-virtelon.vercel.app"
+},
+{
+"slug": "hospital",
+"ind": "Hospital & nursing home",
+"brand": "Aarogya Hospital",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Saaf ward, shaant raat",
+"Family ke liye bhi jagah",
+"Jo saath aata hai, thakta wo bhi hai."
+],
+[
+"ty",
+"Google se ilaaj mat karo",
+"Sar dard ko tumour bana deta hai",
+"Shaq ho to doctor ko dikhao, search ko nahi."
+],
+[
+"ls",
+"OPD mein kya laayein",
+"Purani parchi aur report;Chal rahi dawaiyon ke naam;Sawaal likh kar",
+"Doctor ka time bhi bachega, aapka bhi."
+],
+[
+"of",
+"OPD ka time WhatsApp par",
+"Doctor kab baithenge",
+"Aane se pehle pucho, line mein kam baitho."
+],
+[
+"sp",
+"Report phone par",
+"Dobara chakkar nahi",
+"Print chahiye to wo bhi milega."
+],
+[
+"ct",
+"Lab yahin hai",
+"Baahar nahi bhagna",
+"Sample yahin, report yahin, doctor yahin."
+]
+],
+"reels": [
+{
+"t": "Emergency gate ka tour",
+"h": "Raat ko kahan se aana hai?",
+"s": [
+"Gate, raat ka shot",
+"Triage nurse",
+"OT, khaali",
+"Corridor walk"
+],
+"e": "Number save kar lo"
+},
+{
+"t": "Doctor ke 3 jawaab",
+"h": "Khaali pet kab?",
+"s": [
+"Sawaal text mein",
+"Doctor samjhata hai",
+"Lab staff",
+"Seedhi baat"
+],
+"e": "Agla sawaal bhejo"
+},
+{
+"t": "Raat ki duty",
+"h": "2 baje raat",
+"s": [
+"Bahar se, chehre nahi",
+"Khaali OT, light on",
+"Chai ka cup",
+"Team photo, permission lekar"
+],
+"e": "Unhe ek thank you"
+}
+],
+"bio": [
+"OPD, emergency, lab, pharmacy",
+"Emergency mein phone karein, DM nahi"
+],
+"ad": [
+"Ghar ke bade ki purani report file mein padi hai? Le aaiye. OPD ka sahi time WhatsApp par pata karein.",
+"Check OPD timings"
+],
+"who": [
+"25 km",
+"28 to 65, families"
+],
+"chat": [
+"Haddi wale doctor kab baithte hain?",
+"Aaj shaam 5 se 8. Chot lagi hai ya purana dard?",
+"Papa ke ghutne mein dard",
+"Purana X-ray ho to laaiye. 5:30 ke aas paas aa jaiye, neeche wheelchair mil jayegi."
+],
+"gc": "Hospital",
+"gu": "OPD timing for each doctor is updated every morning.",
+"gq": [
+"hospital near me",
+"emergency hospital",
+"orthopaedic doctor",
+"OPD timing"
+],
+"fest": [
+"Patang manjhe se haath bachayein",
+"Rakt daan, desh ke naam",
+"Naye saal ki pehli jaanch",
+"Rang aankh mein jaaye to paani se dhoyein"
+],
+"sw": "https://hospital-management-20-bed-demo.vercel.app"
+},
+{
+"slug": "medical",
+"ind": "Medical store & pharmacy",
+"brand": "Dawa Dost",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Parchi ki photo bhejo",
+"Dawa nikaal kar rakhenge",
+"Doctor ki handwriting hum padh lete hain. Superpower hai."
+],
+[
+"ty",
+"Bhai wali dawa mat khao",
+"Uska dard alag tha",
+"Dawa doctor se, salaah padosi se nahi."
+],
+[
+"ls",
+"Dawa ghar par kaise rakhein",
+"Thandi, sookhi jagah;Bachchon se door;Expiry har teen mahine dekho",
+"Bathroom ki almari sabse galat jagah hai."
+],
+[
+"of",
+"Papa ki monthly dawa",
+"Khatam hone se pehle yaad",
+"Date bata do, hum message kar denge."
+],
+[
+"sp",
+"BP machine lena hai?",
+"Chalana sikha denge",
+"Dabba kholkar, aapke saamne, do baar."
+],
+[
+"ct",
+"Bachi hui dawa",
+"Agle bukhaar ke liye mat rakho",
+"Course poora karo. Purani dawa ka kya karein, yahan poochh lo."
+]
+],
+"reels": [
+{
+"t": "Handwriting challenge",
+"h": "Ye kya likha hai?",
+"s": [
+"Zoom parchi, naam chhupa kar",
+"Dost confuse",
+"Cool walk",
+"Shelf se seedha"
+],
+"e": "Salute karo"
+},
+{
+"t": "Ghar ki dawa peti",
+"h": "Aaj kholo",
+"s": [
+"Purana dabba",
+"Peeche zoom",
+"Alag rakho",
+"Marker se"
+],
+"e": "Save kar lo"
+},
+{
+"t": "Khaane se pehle ya baad?",
+"h": "Farak padta hai",
+"s": [
+"Do glass paani",
+"Ghadi",
+"Plate",
+"Counter shot"
+],
+"e": "Poochhna free hai"
+}
+],
+"bio": [
+"Dawa, baby care, BP machine",
+"Parchi ki photo bhejo"
+],
+"ad": [
+"Papa ki dawa har mahine aakhri din yaad aati hai? Parchi bhejo, agli baar hum yaad dila denge.",
+"Send your prescription"
+],
+"who": [
+"4 km",
+"25 to 70, families"
+],
+"chat": [
+"Ye parchi hai, sab mil jayega?",
+"Dekh raha hoon. 4 mein se 3 abhi hain",
+"Chauthi?",
+"Shaam 5 tak aa jayegi. Doctor se poochhe bina badal nahi dunga. Ghar bhej doon ya aap aayenge?"
+],
+"gc": "Pharmacy",
+"gu": "Open till late. Send a photo of your prescription.",
+"gq": [
+"medical store near me",
+"pharmacy open now",
+"baby care",
+"BP machine"
+],
+"fest": [
+"Patang pakdo, bandage bhi rakho",
+"First aid box, ghar ghar",
+"Mausam badla, khayal rakhein",
+"Holi se pehle aankh aur skin ka dhyaan"
+],
+"sw": "https://medical-store-oneview-demo.vercel.app",
+"web": "https://medical-store-website-virtelon.vercel.app"
+},
+{
+"slug": "lab",
+"ind": "Pathology lab & diagnostics",
+"brand": "Saaf Report Lab",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Aapka sample, ye haath",
+"Naam do baar check",
+"Ek baar aap se, ek baar label se."
+],
+[
+"ty",
+"Sui se darr lagta hai?",
+"Hum bhi udhar dekhte hain",
+"Bas ek saans. Ho gaya. Sach mein ho gaya."
+],
+[
+"ls",
+"Khaali pet test se pehle",
+"Raat ko halka khaana;Paani pee sakte hain;Chai nahi, haan chai bhi nahi",
+"Aapke test ke liye kya zaroori hai, booking par bata denge."
+],
+[
+"of",
+"Ghar se sample",
+"Pyjama mein bhi chalega",
+"Subah ka time chuno. Chai hum nahi piyenge, aap baad mein pee lena."
+],
+[
+"sp",
+"Report phone par",
+"Doctor ko bhi bhej do",
+"Samajh doctor se, Google se nahi."
+],
+[
+"ct",
+"Mummy papa ka saal bhar ka check",
+"Unse poochho kab karwaya tha",
+"Jawaab hoga \"karwa lenge\". Aap book kar do."
+]
+],
+"reels": [
+{
+"t": "Sample ka safar",
+"h": "Yahan se shuru",
+"s": [
+"Tube par naam",
+"Rack mein",
+"Pipette close-up",
+"Phone par ping"
+],
+"e": "Ghar se sample"
+},
+{
+"t": "Chai pee li, ab?",
+"h": "Khaali pet bola tha",
+"s": [
+"Nurse ka look",
+"Mareez acting",
+"Smile ke saath",
+"Cup door hataya"
+],
+"e": "Kisne kiya hai?"
+},
+{
+"t": "Report kaise padhein",
+"h": "Laal nishaan matlab?",
+"s": [
+"Ghabraya chehra",
+"Text samjhata hai",
+"Do report",
+"Seedhi baat"
+],
+"e": "Ghabrao mat"
+}
+],
+"bio": [
+"Blood test, ghar se sample",
+"Report WhatsApp par"
+],
+"ad": [
+"Papa ki sugar aakhri baar kab check hui thi? Subah ghar se sample le lenge, report unke phone par.",
+"Book a home sample"
+],
+"who": [
+"15 km",
+"30 to 65"
+],
+"chat": [
+"Ghar se blood sample ho jayega?",
+"Ji. Doctor ki parchi hai?",
+"Haan, bhej raha hoon",
+"Do test khaali pet hain. Kal 7:15 par aa jayein? Raat 10 ke baad sirf paani."
+],
+"gc": "Diagnostic lab",
+"gu": "Home collection starts at 6:30 every morning.",
+"gq": [
+"blood test near me",
+"home sample collection",
+"sugar test",
+"pathology lab"
+],
+"fest": [
+"Til gud khaya? Sugar check bhi",
+"Swasth desh, swasth ghar",
+"Dil ki baat, dil ka test",
+"Thandai ke baad check up"
+],
+"sw": "https://diagnostic-lab-oneview-demo.vercel.app",
+"web": "https://path-lab-website-virtelon.vercel.app"
+},
+{
+"slug": "barber",
+"ind": "Barber & men's salon",
+"brand": "Ustra Club",
+"grp": "health",
+"posts": [
+[
+"ph",
+"Raja wali kursi",
+"15 minute ke liye",
+"Phone rakho, gardan peeche. Baaki hum dekhte hain."
+],
+[
+"ty",
+"\"Bas thoda chhota\"",
+"Aur phir army cut",
+"Yahan pehle poochhte hain, photo dekhte hain, phir kaatte hain."
+],
+[
+"ls",
+"Daadhi ka khayal",
+"Hafte mein do baar dhona;Tel, do boond;Gardan ki line khud mat banao",
+"Aakhri wali baat sabse zaroori hai. Humne haadse dekhe hain."
+],
+[
+"of",
+"Garam towel shave",
+"Naani ki lori se achha",
+"Pehle towel, phir jhaag, phir khamoshi."
+],
+[
+"sp",
+"Har baar naya blade",
+"Aapke saamne khulega",
+"Na dikhe to tok dena."
+],
+[
+"ct",
+"Shaadi hai?",
+"Do din pehle aana",
+"Usi din nahi. Baal ko bhi settle hone ka time chahiye."
+]
+],
+"reels": [
+{
+"t": "Fade in 10 second",
+"h": "Pehle",
+"s": [
+"Jungle wala look",
+"Trimmer ki awaaz",
+"Ustra close-up",
+"Kursi ghoomti hai"
+],
+"e": "Kaunsa fade?"
+},
+{
+"t": "Champi ASMR",
+"h": "Headphone lagao",
+"s": [
+"Aankh band",
+"Haath par",
+"Asli awaaz",
+"Har baar"
+],
+"e": "Tum bhi soge"
+},
+{
+"t": "Barber ko ye mat bolo",
+"h": "\"Jaisa theek lage\"",
+"s": [
+"Khatarnak smile",
+"Actor ka baal, aapka nahi",
+"Kainchi rukti hai",
+"Sahi tareeka"
+],
+"e": "Photo bhejo"
+}
+],
+"bio": [
+"Fade, beard, champi",
+"Ustra har baar naya blade"
+],
+"ad": [
+"Kal interview hai aur baal kehte hain \"nahi\"? Aaj shaam ka slot dekho. Photo laana, andaza nahi.",
+"Book a chair"
+],
+"who": [
+"5 km",
+"16 to 45, men"
+],
+"chat": [
+"Aaj 7 baje khaali ho?",
+"7 baje bhara hai, 7:30 chalega? Baal ya beard?",
+"Dono",
+"7:30 pakka. Jo style chahiye uski photo bhej do, 40 minute rakhta hoon."
+],
+"gc": "Barber shop",
+"gu": "Evenings fill up. Book a chair on WhatsApp.",
+"gq": [
+"barber near me",
+"beard trim",
+"fade haircut",
+"mens salon"
+],
+"fest": [
+"Chhat par hawa, baal set",
+"Fauji cut, aaj ke liye",
+"Date se pehle trim",
+"Rang nikaalne wala shampoo ready"
+],
+"web": "https://barber-shop-website-virtelon.vercel.app"
+},
+{
+"slug": "kitchen",
+"ind": "Modular kitchen & bathroom",
+"brand": "Nal & Slab",
+"grp": "home",
+"posts": [
+[
+"ph",
+"Dabba kahan hai?",
+"Ab sabko pata hoga",
+"Har cheez ki jagah. Mummy ke alawa bhi kisi ko mil jayega."
+],
+[
+"ty",
+"Corner mein kya hai?",
+"2014 se koi nahi jaanta",
+"Kone wala cabinet kholo. Ya hume bulao."
+],
+[
+"ls",
+"Kitchen banwane se pehle",
+"Aapki lambai ke hisaab se slab;Plug point pehle ginno;Dustbin ki jagah sochna",
+"Ye teen baad mein badalna sabse mehnga padta hai."
+],
+[
+"of",
+"Subah ki line khatam",
+"Glass, jagah, roshni",
+"Bathroom chhota hai to bhi chalega. Naap bhejo."
+],
+[
+"sp",
+"Naya basin, purani jagah",
+"Do din, kam dhool",
+"Toda kya jayega aur kya bachega, pehle likh kar denge."
+],
+[
+"ct",
+"Saath mein banana",
+"Jagah do logon ki",
+"Ek kaatega, ek chakhega. Kitchen dono ke liye design hoga."
+]
+],
+"reels": [
+{
+"t": "Ek drawer, poora sach",
+"h": "Kholo",
+"s": [
+"Saaf kitchen, wide",
+"Drawer slide",
+"Haath bina jhuke",
+"Soft close"
+],
+"e": "Aapke kitchen ka naap?"
+},
+{
+"t": "Purana bathroom, naya",
+"h": "Pehle",
+"s": [
+"Client ka asli, permission lekar",
+"Close-up",
+"Fitting timelapse",
+"Light on"
+],
+"e": "Pehle wali photo bhejo"
+},
+{
+"t": "Slab ki oonchai galat hai?",
+"h": "Kamar dukhti hai?",
+"s": [
+"Jhuk kar kaam",
+"Naap ka demo",
+"Line dikhao",
+"Aaram se"
+],
+"e": "Save kar lo"
+}
+],
+"bio": [
+"Kitchen, bathroom, fittings",
+"Naap lene ghar aate hain"
+],
+"ad": [
+"Kitchen mein do log khade nahi ho paate? Ek photo aur moti moti naap bhejo. Pehla sketch dekhkar baat aage badhegi.",
+"Send a photo of your kitchen"
+],
+"who": [
+"25 km",
+"28 to 60, naya ghar, renovation"
+],
+"chat": [
+"8 by 10 ka kitchen hai, modular chahiye",
+"Photo bhej dijiye. Khidki kis taraf hai? Chimney lagegi?",
+"Khidki saamne, chimney haan",
+"L shape achha baithega. Friday ko naap lene aa jaun? Uske baad sketch bhejunga."
+],
+"gc": "Kitchen remodeler",
+"gu": "Site measurement visits on weekends too.",
+"gq": [
+"modular kitchen near me",
+"bathroom fittings",
+"sanitary shop",
+"kitchen design"
+],
+"fest": [
+"Naya chulha, pehli khichdi",
+"Ghar ka kaam, chhutti ke din",
+"Naye ghar ka pehla kamra",
+"Rang se pehle slab dhak lo"
+],
+"sw": "https://furniture-oneview-demo.vercel.app",
+"web": "https://modular-kitchen-website-virtelon.vercel.app"
+},
+{
+"slug": "homeservice",
+"ind": "Home services & repair",
+"brand": "Ghar Fix",
+"grp": "home",
+"posts": [
+[
+"ph",
+"Khud mat chhuo",
+"YouTube wala electrician mat bano",
+"Main switch band karo, phir hume bulao."
+],
+[
+"ty",
+"Tap tap tap",
+"Raat 3 baje sirf nal bolta hai",
+"Subah tak ruk jaao. Pehla slot aapka."
+],
+[
+"ls",
+"Mistri bulane se pehle",
+"Video bana lo;Neeche se saamaan hatao;Main valve kahan hai, dekh lo",
+"Kaam jaldi hota hai, chai bhi garam rehti hai."
+],
+[
+"of",
+"Diwali tak mat ruko",
+"Safai kabhi bhi ho sakti hai",
+"Pankhe ke upar dekha hai? Mat dekho. Hum dekh lenge."
+],
+[
+"sp",
+"Aane wale ka naam pehle",
+"Photo aur number ke saath",
+"Darwaza kholne se pehle pata hona chahiye kaun hai."
+],
+[
+"ct",
+"Chhota kaam bhi kaam hai",
+"Ek keel bhi thokenge",
+"Photo frame 6 mahine se zameen par hai. Hum jaante hain."
+]
+],
+"reels": [
+{
+"t": "Papa jugaad vs Ghar Fix",
+"h": "Tape laga do",
+"s": [
+"Papa confident",
+"Paani hi paani",
+"Bag khulta hai",
+"Papa: main yahi karne wala tha"
+],
+"e": "Papa ko tag karo"
+},
+{
+"t": "Switch garam ho raha hai?",
+"h": "Ruko",
+"s": [
+"Switch par laal gola",
+"MCB neeche",
+"Seedhi baat",
+"Tester ke saath"
+],
+"e": "Save aur share karo"
+},
+{
+"t": "Sofa ke neeche kya mila",
+"h": "Taiyaar ho?",
+"s": [
+"Sofa uthta hai",
+"2019 wala",
+"Ek line mein",
+"Fast cut"
+],
+"e": "Tumhare sofa mein?"
+}
+],
+"bio": [
+"Electrician, plumber, cleaning",
+"Aane se pehle phone zaroor"
+],
+"ad": [
+"Nal tapak raha hai, switch chatak raha hai, aur Sunday phir nikal gaya? Video bhejo. Aane wale ka naam aur time turant.",
+"Send a video of the problem"
+],
+"who": [
+"10 km",
+"25 to 65, ghar wale"
+],
+"chat": [
+"Kitchen ka nal leak kar raha hai",
+"Neeche se ya upar se? Ek chhota video bhej dijiye",
+"Neeche se, ye raha",
+"Washer ka kaam lag raha hai. Ramesh 4 baje aa sakte hain. Neeche ka saamaan hata dijiye."
+],
+"gc": "Home repair service",
+"gu": "Same day visits when a slot is open.",
+"gq": [
+"electrician near me",
+"plumber near me",
+"home cleaning",
+"tap repair"
+],
+"fest": [
+"Chhat saaf, patang ready",
+"Jhanda lagane mein madad",
+"Peela rang, naya kamra",
+"Holi ke baad ki safai, abhi book"
+],
+"sw": "https://ac-ro-lift-service-oneview-demo.vercel.app",
+"web": "https://electrician-website-virtelon.vercel.app"
+},
+{
+"slug": "hardware",
+"ind": "Hardware, paint & electricals",
+"brand": "Pakka Hardware",
+"grp": "home",
+"posts": [
+[
+"ph",
+"Padosi ki drill wapas karo",
+"Apni le lo",
+"Uska gussa jaayaz hai. 8 mahine ho gaye."
+],
+[
+"ty",
+"Ek keel kam pad gayi",
+"Hamesha ek hi kam padti hai",
+"Isliye hum do extra daal dete hain."
+],
+[
+"ls",
+"Paint kitna lagega?",
+"Deewar ki lambai gunaa oonchai;Darwaze khidki ghatao;Do coat ke hisaab se lo",
+"Naap bhej do, hum hisaab laga denge."
+],
+[
+"of",
+"Shade card mat dekho",
+"Deewar par dekho",
+"Chhota patch lagao, din aur raat dono mein dekho. Phir balti lo."
+],
+[
+"sp",
+"Sahi tool, aadha kaam",
+"Galat tool, poora din",
+"Kya karna hai batao. Tool hum batayenge."
+],
+[
+"ct",
+"Mistri ne list di hai?",
+"Seedha bhej do",
+"Samajh na aaye to bhi bhej do. Hum mistri se baat kar lenge."
+]
+],
+"reels": [
+{
+"t": "Paint roller satisfying",
+"h": "Bas dekho",
+"s": [
+"Roller upar neeche",
+"Tape line",
+"Dheere dheere",
+"Khush malik"
+],
+"e": "Kaunsa rang?"
+},
+{
+"t": "Dukaan ki bhaasha",
+"h": "\"Wo lambi wali cheez\"",
+"s": [
+"Customer haath se",
+"Dukaandaar",
+"Doosra piece",
+"Dono khush"
+],
+"e": "Naam nahi pata? Photo bhejo"
+},
+{
+"t": "Sahi bit, sahi deewar",
+"h": "Teeno alag hain",
+"s": [
+"Close-up",
+"Lakdi mein drill",
+"Dheemi speed",
+"Hammer mode"
+],
+"e": "Save kar lo"
+}
+],
+"bio": [
+"Paint, pipe, wire, tools",
+"Mistri ki list bhejo"
+],
+"ad": [
+"Mistri bola \"ye saamaan la do\" aur aap Google par? List ki photo bhejo. Nikaal kar rakhenge, site par bhi bhej denge.",
+"Send your material list"
+],
+"who": [
+"15 km",
+"25 to 60, ghar malik, mistri, contractor"
+],
+"chat": [
+"Ek kamra paint karna hai, 12 by 10",
+"Chhat bhi? Purana paint kaisa hai, ukhad raha hai?",
+"Chhat nahi, thoda ukhda hai",
+"To pehle putty. Rang aur saamaan ki list bana deta hoon. Shade card dekhne aa jaiye."
+],
+"gc": "Hardware store",
+"gu": "Site delivery on bulk orders.",
+"gq": [
+"hardware shop near me",
+"paint shop",
+"electrical shop",
+"pipe fittings"
+],
+"fest": [
+"Manjha nahi, rassi hai",
+"Jhande ka danda, sahi size",
+"Naye kamre ka naya rang",
+"Deewar ka rang pakka, Holi ka kachcha"
+],
+"sw": "https://hardware-paint-oneview-demo.vercel.app"
+},
+{
+"slug": "hostel",
+"ind": "Hostel, PG & co-living",
+"brand": "Dusra Ghar",
+"grp": "travel",
+"posts": [
+[
+"ph",
+"Upar wala bed mera",
+"Pehle aao, pehle pao",
+"Isi par saal bhar ki dosti tay hoti hai."
+],
+[
+"ty",
+"Maggi kiske paas hai?",
+"Raat 1 baje ka group message",
+"Jiske paas hai wo chup rahega."
+],
+[
+"ls",
+"PG dekhte waqt check karo",
+"Nal khol kar dekho;Raat ko light kaisi hai;Wahan rehne wale se poochho",
+"Humare yahan bhi yahi karna. Bura nahi maanenge."
+],
+[
+"of",
+"Apna kona, apni light",
+"Roommate so sakta hai",
+"Raat ko padhna hai? Uski neend, tumhara marks."
+],
+[
+"sp",
+"Common room, asli office",
+"Assignment aur gossip",
+"Dono saath mein submit hote hain."
+],
+[
+"ct",
+"Mummy papa ko laao",
+"Unke sawaal zyada hain",
+"Warden se mil lo, kitchen dekh lo, khaana chakh lo."
+]
+],
+"reels": [
+{
+"t": "Room tour, bina filter",
+"h": "Sach mein aisa hai",
+"s": [
+"Darwaza kholo",
+"Switch dabao",
+"Chai ke saath",
+"Speed dikhao"
+],
+"e": "Khud dekhne aao"
+},
+{
+"t": "Pehla din vs pehla mahina",
+"h": "\"Hello, main Rahul\"",
+"s": [
+"Dono sharma rahe",
+"Saath khaana",
+"Uski t-shirt pehni hai",
+"Raat ki baatein"
+],
+"e": "Roommate ko tag karo"
+},
+{
+"t": "Khaane ka menu reveal",
+"h": "Aaj kya hai?",
+"s": [
+"Notice board",
+"Didi ka wave",
+"Line lambi",
+"Kaun roka"
+],
+"e": "Khaana chakhne aao"
+}
+],
+"bio": [
+"Room, khaana, wifi, dost",
+"Visit karke hi book karo"
+],
+"ad": [
+"Naya sheher, naya college, kamra kahan? Aao, dekho, khaana chakho, wahan rehne walon se baat karo. Phir decide.",
+"Visit before you book"
+],
+"who": [
+"Poora sheher, aur bahar se aane wale",
+"17 to 28, aur parents"
+],
+"chat": [
+"Single room milega?",
+"Ek khaali hai, 1 tareekh se. College ya job?",
+"College, first year",
+"Papa mummy ke saath Sunday ko aa jaiye. Kamra aur khaana dono dekh lena. Gate 10 baje band hota hai."
+],
+"gc": "Hostel",
+"gu": "Visits open every day till 7 PM.",
+"gq": [
+"PG near me",
+"hostel for students",
+"girls PG",
+"rooms on rent"
+],
+"fest": [
+"Hostel ki chhat, sabki patang",
+"Flag hoisting, phir jalebi",
+"Single log, common room mein",
+"Holi ghar par? Bag pack karo"
+],
+"sw": "https://hostel-pg-oneview-demo.vercel.app"
+},
+{
+"slug": "camping",
+"ind": "Camping & adventure",
+"brand": "Tambu Tales",
+"grp": "travel",
+"posts": [
+[
+"ph",
+"Alarm nahi, dhoop jagati hai",
+"Zip kholo, pahaad dekho",
+"Snooze button yahan kaam nahi karta."
+],
+[
+"ty",
+"Network nahi hai",
+"Isi ke to paise hain",
+"Out of office laga do. Sach mein out of office."
+],
+[
+"ls",
+"Bag mein ye daalo",
+"Do jodi moze, extra;Torch, phone wali nahi;Ek garam layer zyada",
+"Hair dryer mat laana. Kisi ne laaya tha."
+],
+[
+"of",
+"Aag ke paas ka sach",
+"Teen baje tak baatein",
+"Jo office mein nahi bolte, yahan bolte hain."
+],
+[
+"sp",
+"Pehla trek?",
+"Dheere chalna bhi chalna hai",
+"Guide sabse aage nahi, sabse peeche chalta hai."
+],
+[
+"ct",
+"Aakhri chadhai",
+"Bas wo mod, hamesha",
+"\"Bas paanch minute aur\". Jhooth hai, par kaam karta hai."
+]
+],
+"reels": [
+{
+"t": "Tent lagane ki race",
+"h": "Kitni der?",
+"s": [
+"Timer shuru",
+"Hansi",
+"Guide aata hai",
+"Andar se view"
+],
+"e": "Team banao"
+},
+{
+"t": "Subah ka reveal",
+"h": "Zip suno",
+"s": [
+"Andhera, awaaz",
+"Zip dheere",
+"Suraj nikalta hai",
+"Dhuan, cup"
+],
+"e": "Agli subah tumhari"
+},
+{
+"t": "Sheher vs pahaad",
+"h": "Monday",
+"s": [
+"Log aag ke paas, voiceover traffic ka",
+"Pair, pagdandi",
+"Barf, khamoshi",
+"Van ke bahar"
+],
+"e": "Kiske saath jaoge?"
+}
+],
+"bio": [
+"Tent, trek, aag aur taare",
+"Agla batch DM karo"
+],
+"ad": [
+"Teen din chhutti aur phir wahi mall? Tent, aag aur taare ready hain. Kya laana hai, list hum bhejenge.",
+"See the next batch"
+],
+"who": [
+"100 km ke bade sheher",
+"20 to 40, friends, office groups"
+],
+"chat": [
+"6 log hain, weekend camping",
+"Mast. Pehli baar hai? Koi health issue?",
+"Do log pehli baar, issue nahi",
+"To aasaan wala trek, 3 ghante. Saamaan ki list bhej raha hoon. Mausam kharab hua to date badal denge."
+],
+"gc": "Adventure camp",
+"gu": "Packing list sent to every group.",
+"gq": [
+"camping near me",
+"weekend trek",
+"bonfire camp",
+"group trip"
+],
+"fest": [
+"Pahaad par patang",
+"Tricolour, choti par",
+"Do log, ek tent, hazaar taare",
+"Holi, bina bheed ke"
+],
+"web": "https://camping-website-virtelon.vercel.app"
+},
+{
+"slug": "bus",
+"ind": "Bus, cab & tour rental",
+"brand": "Safar Setu Travels",
+"grp": "travel",
+"posts": [
+[
+"ph",
+"Khidki wali seat meri",
+"Bachpan se yahi ladai",
+"Bus badi hai. Khidki sabko milegi. Lagbhag."
+],
+[
+"ty",
+"Papa ki packing",
+"Subah 4 baje, 11 bag",
+"Dickey badi hai. Phir bhi ek bag god mein aayega."
+],
+[
+"ls",
+"Gaadi book karte waqt",
+"Kitne log, kitna saamaan;Toll aur parking kiska;Driver raat ko kahan rukega",
+"Sab likha hua mil jaaye to raaste mein behes nahi."
+],
+[
+"of",
+"Dosto wali trip",
+"Group se bahar nikli",
+"Whatsapp group 2 saal se plan bana raha hai. Gaadi hum bhej dete hain."
+],
+[
+"sp",
+"Driver jo raasta jaanta hai",
+"Aur dhaba bhi",
+"Naam aur number ek din pehle milega."
+],
+[
+"ct",
+"Baraat 5 baje, pahunchi 9",
+"Humari galti nahi thi",
+"Naachne ka time bhi jodkar chalte hain."
+]
+],
+"reels": [
+{
+"t": "Road trip ke log",
+"h": "DJ banne wala",
+"s": [
+"Aux cable ke liye ladai",
+"Map ulta",
+"Muh khula",
+"Har das minute"
+],
+"e": "Tum kaunse ho?"
+},
+{
+"t": "Nikalne se pehle check",
+"h": "Tyre",
+"s": [
+"Hawa check",
+"Driver andar",
+"File dikhao",
+"Engine start"
+],
+"e": "Apna safar batao"
+},
+{
+"t": "Khidki se",
+"h": "Bas baithe raho",
+"s": [
+"Khet, haath bahar nahi",
+"Soft music",
+"Rang badalta aasman",
+"Sab utarte hue"
+],
+"e": "Kahan jaana hai?"
+}
+],
+"bio": [
+"Bus, tempo, cab, baraat",
+"Driver ka number pehle"
+],
+"ad": [
+"18 log, 3 din, ek gaadi. Kaun chalayega ki behes chhodo. Date aur jagah bhejo, gaadi aur driver hum bhejenge.",
+"Get a vehicle for your trip"
+],
+"who": [
+"40 km",
+"25 to 60, families, schools, offices"
+],
+"chat": [
+"14 log, Rajgir, do din",
+"Date bata dijiye. Raat wahan rukna hai?",
+"10 aur 11, haan rukenge",
+"Tempo traveller theek rahega. Kilometre, toll aur driver ka kharcha alag alag likh kar bhej raha hoon."
+],
+"gc": "Vehicle rental",
+"gu": "Driver details shared a day before you leave.",
+"gq": [
+"bus on rent",
+"tempo traveller",
+"taxi service",
+"car for wedding"
+],
+"fest": [
+"Mela jaana hai? Gaadi ready",
+"Parade dekhne, sab saath",
+"Long drive, driver ke bina ya saath",
+"Holi par ghar chalo"
+],
+"sw": "https://bus-operator-oneview-demo.vercel.app",
+"web": "https://bus-travel-website-virtelon.vercel.app"
+},
+{
+"slug": "sports",
+"ind": "Sports academy & turf",
+"brand": "Maidan Academy",
+"grp": "edu",
+"posts": [
+[
+"ph",
+"Shaam 5 baje",
+"Phone ghar par",
+"Ghutne gande honge. Yahi to chahiye."
+],
+[
+"ty",
+"Papa ko bhi khelna hai",
+"Bachche ke bahane",
+"Bench par baithna mana nahi hai. Khelna bhi mana nahi hai."
+],
+[
+"ls",
+"Pehle din kya laayein",
+"Paani ki bottle;Sahi joote;Haarne ki himmat",
+"Baaki sab yahin milega."
+],
+[
+"of",
+"Smash ka raaz",
+"Kalai, taakat nahi",
+"Coach ek baar dikhata hai. Phir haath khud yaad rakhta hai."
+],
+[
+"sp",
+"Paani se dosti",
+"Pehle saans, phir tairna",
+"Trainer paani ke andar rehta hai, bahar se cheekhta nahi."
+],
+[
+"ct",
+"Turf khaali hai?",
+"Team laao",
+"Office vs office. Haarne wala nimbu paani pilayega."
+]
+],
+"reels": [
+{
+"t": "Ek din academy mein",
+"h": "Seeti",
+"s": [
+"Coach, close-up",
+"Fast cuts",
+"Slow motion",
+"Thaka, khush chehra"
+],
+"e": "Ek din khel kar dekho"
+},
+{
+"t": "Coach ki 1 tip",
+"h": "Nazar kahan hai?",
+"s": [
+"Ball haath mein",
+"Pair ka angle",
+"Demo",
+"Result"
+],
+"e": "Save karo, kal try karo"
+},
+{
+"t": "Sunday match",
+"h": "Office ke sher",
+"s": [
+"Pet andar karte hue",
+"Haanfte hue",
+"Sab bolte hain",
+"Celebration"
+],
+"e": "Team tag karo"
+}
+],
+"bio": [
+"Football, cricket, badminton, swimming",
+"Pehle ek din khel kar dekho"
+],
+"ad": [
+"Bachcha poora din screen par? Ek shaam maidan bhejo. Kaunsa khel pasand hai, wo khud bata dega.",
+"Book a trial day"
+],
+"who": [
+"7 km",
+"28 to 48, parents, aur khelne wale"
+],
+"chat": [
+"Beta 9 saal ka hai, football",
+"Badhiya umar hai. Pehle khela hai?",
+"Sirf gali mein",
+"Wahi best hota hai. Saturday 5 baje trial. Joote normal chalenge, paani laana. Koi allergy?"
+],
+"gc": "Sports academy",
+"gu": "Evening batches for kids and adults.",
+"gq": [
+"football academy near me",
+"turf booking",
+"swimming classes",
+"badminton coaching"
+],
+"fest": [
+"Patang bhi khel hai",
+"Republic Day tournament",
+"Mixed doubles?",
+"Rang ke baad pool band, turf khula"
+],
+"web": "https://cricket-academy-website-virtelon.vercel.app"
+},
+{
+"slug": "library",
+"ind": "Library & study room",
+"brand": "Chup Chaap Library",
+"grp": "edu",
+"posts": [
+[
+"ph",
+"Shhh",
+"Bas itna hi rule hai",
+"Baaki do rule bhi dheere se batayenge."
+],
+[
+"ty",
+"Ghar par padhai?",
+"\"Beta zara gate khol do\"",
+"Har 12 minute mein. Isliye library."
+],
+[
+"ls",
+"4 ghante baithne ka tareeka",
+"45 minute padho, 10 chalo;Phone bag mein, silent;Kal ka topic aaj likho",
+"Zyada nahi, roz."
+],
+[
+"of",
+"Seat number aapka",
+"Roz wahi kona",
+"Kitaab wahin chhod jao. Koi nahi hilayega."
+],
+[
+"sp",
+"Raat wali batch",
+"Jab sheher sota hai",
+"Chai ka counter bhi jaagta hai."
+],
+[
+"ct",
+"Break room alag hai",
+"Yahan bolna allowed hai",
+"Dosto ko yahin milo, andar nahi."
+]
+],
+"reels": [
+{
+"t": "Study with me",
+"h": "45 minute, saath mein",
+"s": [
+"Timer on",
+"Panna palat-ta",
+"Timelapse",
+"Chai"
+],
+"e": "Kal saath padhein?"
+},
+{
+"t": "Library ke log",
+"h": "Highlighter wali",
+"s": [
+"Poora page peela",
+"Kitaab takiya",
+"Roz pehle aata hai",
+"Hamesha break"
+],
+"e": "Tum kaunse ho?"
+},
+{
+"t": "Subah 6 se raat tak",
+"h": "6 baje",
+"s": [
+"Light on hoti hai",
+"Sab jhuke hue",
+"Chai, neend",
+"Aakhri banda"
+],
+"e": "Mehnat dikhti hai"
+}
+],
+"bio": [
+"Seat, light, wifi, shaanti",
+"Seat dekhne kabhi bhi aao"
+],
+"ad": [
+"Exam paas hai aur ghar par TV chal raha hai? Ek din aakar baith kar dekho. Jam jaaye to seat le lena.",
+"Try a seat for a day"
+],
+"who": [
+"5 km",
+"17 to 32, competition, college, office exam"
+],
+"chat": [
+"Raat ki batch hai?",
+"Ji. Kaunse exam ki tayyari hai?",
+"SSC",
+"Shaant wala kona doonga. Kal ek din baith kar dekho. Charger aur paani laana, locker milega."
+],
+"gc": "Library",
+"gu": "Come and sit for a day before you join.",
+"gq": [
+"library near me",
+"study room",
+"reading room",
+"24 hour library"
+],
+"fest": [
+"Ek din patang, phir padhai",
+"Samvidhan, asli wala padho",
+"Kitaab, kalam aur ek nayi seat",
+"Holi do din. Seat wahin rahegi"
+],
+"sw": "https://study-library-oneview-demo.vercel.app",
+"web": "https://library-website-virtelon.vercel.app"
+},
+{
+"slug": "bike",
+"ind": "Bike & scooter showroom",
+"brand": "Kickstart Motors",
+"grp": "auto",
+"posts": [
+[
+"ph",
+"Raasta lamba lo",
+"Google map ko mana karo",
+"Seedha raasta gaadi ke liye. Lamba bike ke liye."
+],
+[
+"ty",
+"Papa maan gaye",
+"Shart: helmet",
+"Hum papa ke saath hain is baat mein."
+],
+[
+"ls",
+"Pehli bike chunte waqt",
+"Pair zameen tak pahunche;Roz kitna chalana hai;Service kahan hogi",
+"Dost ki pasand sabse aakhri mein."
+],
+[
+"of",
+"Baith kar dekho",
+"Phir engine start karo",
+"Photo mein sab achhi lagti hai. Haath mein alag baat hai."
+],
+[
+"sp",
+"Test ride chalo",
+"Licence le aana",
+"Bas ek round bolkar teen round lagate hain sab."
+],
+[
+"ct",
+"Service ka message",
+"Date hum yaad dilayenge",
+"Chain sookhi hai to awaaz tumse pehle pahunchti hai."
+]
+],
+"reels": [
+{
+"t": "Nayi bike ki delivery",
+"h": "Kapda hatao",
+"s": [
+"Reveal",
+"Zaroori hai",
+"Engine ki awaaz",
+"Road par"
+],
+"e": "Agli tumhari"
+},
+{
+"t": "Chain ka khayal",
+"h": "Khad khad?",
+"s": [
+"Awaaz suno",
+"Brush, haath",
+"Boond boond",
+"Smooth ride"
+],
+"e": "Save kar lo"
+},
+{
+"t": "Helmet nikaalne ke bahane",
+"h": "\"Baal kharab\"",
+"s": [
+"Rider acting",
+"Colony ka mod",
+"Seedha camera",
+"Click ki awaaz"
+],
+"e": "Dost ko bhejo"
+}
+],
+"bio": [
+"Bike, scooter, service, helmet",
+"Test ride ke baad baat"
+],
+"ad": [
+"Roz bus ke peeche bhaagna kab tak? Ek test ride lo. Pair pahunche aur dil bhi, tab kaagaz ki baat.",
+"Book a test ride"
+],
+"who": [
+"20 km",
+"18 to 45"
+],
+"chat": [
+"Daily 30 km chalana hai, kaunsi lu?",
+"Akele ya koi peeche baithega? Height?",
+"Akele, 5'6",
+"Do option hain, dono par pair pahunchega. Kal test ride rakhein? Licence saath laana."
+],
+"gc": "Motorcycle dealer",
+"gu": "Test rides every day. Bring your licence.",
+"gq": [
+"bike showroom near me",
+"scooter",
+"test ride",
+"bike service"
+],
+"fest": [
+"Manjhe se gale ko bachao",
+"Rider rally, tricolour ke saath",
+"Peeche wali seat reserve hai",
+"Rang ke baad bike wash"
+],
+"sw": "https://virtelon-dealership-os.vercel.app",
+"web": "https://harsh-samraat-hero-demo.vercel.app"
+},
+{
+"slug": "workshop",
+"ind": "Car & bike service centre",
+"brand": "Garage Guru",
+"grp": "auto",
+"posts": [
+[
+"ph",
+"Ye haath engine sun lete hain",
+"Tak tak kahan se aa rahi hai",
+"Aap bolo \"aisi awaaz aati hai\" aur muh se nikaalo. Hum samajh jayenge."
+],
+[
+"ty",
+"Laal batti jal rahi hai",
+"Tape mat lagao us par",
+"Dashboard jhooth nahi bolta."
+],
+[
+"ls",
+"Lambi drive se pehle",
+"Hawa, stepney ki bhi;Oil aur coolant;Wiper aur light",
+"Das minute yahan, ya do ghante highway par."
+],
+[
+"of",
+"Oil badla ya nahi?",
+"Aapke saamne khulega",
+"Dabba, seal, sab dikha kar. Aap khade raho."
+],
+[
+"sp",
+"Jo badla, wo dikhayenge",
+"Purana part dabbe mein",
+"Ghar le jao ya yahin chhod do."
+],
+[
+"ct",
+"Gaadi chalti hai to theek hai?",
+"Rukne se pehle dikhao",
+"Chhoti awaaz chhota kaam. Badi awaaz, aap jaante ho."
+]
+],
+"reels": [
+{
+"t": "Awaaz pehchano",
+"h": "Ye kya hai?",
+"s": [
+"Sirf engine sound",
+"Mechanic jhukta hai",
+"Torch se",
+"Chhota sa part"
+],
+"e": "Apni awaaz bhejo"
+},
+{
+"t": "Service mein hota kya hai",
+"h": "Andar chalo",
+"s": [
+"Gaadi gate par",
+"Dhaar slow motion",
+"Purana vs naya",
+"Wapas haath mein"
+],
+"e": "Slot chahiye?"
+},
+{
+"t": "Mechanic ke dialogue",
+"h": "\"Ye kisne chhua?\"",
+"s": [
+"Classic look",
+"Chhotu bhaagta hai",
+"Haath ponchhte hue",
+"Thapki bonnet par"
+],
+"e": "Sahi hai na?"
+}
+],
+"bio": [
+"Service, repair, checkup",
+"Purana part haath mein denge"
+],
+"ad": [
+"Gaadi se nayi awaaz aa rahi hai aur music tez kar diya? Ek video bhejo. Pehle sunenge, phir bulayenge.",
+"Send us the sound"
+],
+"who": [
+"12 km",
+"22 to 60, car aur bike wale"
+],
+"chat": [
+"Brake lagane par seeti bajti hai",
+"Aage se ya peeche se? Kab service hui thi?",
+"Aage se, saal ho gaya",
+"Pad dekhna padega. Kal 11 baje laaiye, khol kar dikhaunga, phir bataunga kya badalna hai."
+],
+"gc": "Car repair",
+"gu": "Pre trip checks take a few minutes.",
+"gq": [
+"car service near me",
+"bike mechanic",
+"oil change",
+"brake repair"
+],
+"fest": [
+"Mela jaane se pehle check",
+"Highway par, light on",
+"Date par gaadi dhakka na maange",
+"Holi ke rang, gaadi se bahar"
+],
+"sw": "https://car-workshop-oneview-demo.vercel.app",
+"web": "https://car-wash-website-virtelon.vercel.app"
+},
+{
+"slug": "printing",
+"ind": "Printing, flex & T-shirt",
+"brand": "Chhapaai Press",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Garma garam nikla",
+"Ungli mat lagana",
+"Do minute ruko. Phir tasveer kheencho."
+],
+[
+"ty",
+"Logo thoda bada",
+"Har client, har baar",
+"Hum pehle se bada bana kar rakhte hain."
+],
+[
+"ls",
+"File bhejne se pehle",
+"PDF bhejo, screenshot nahi;Phone number do baar padho;Naam ki spelling, teen baar",
+"1000 card chhapne ke baad yaad aata hai."
+],
+[
+"of",
+"Team ki T-shirt",
+"Size list bhejo",
+"Kaun L hai aur kaun khud ko M samajhta hai, wo aap dekho."
+],
+[
+"sp",
+"Ek line, ek T-shirt",
+"Dost ka dialogue chhapwao",
+"Jo wo roz bolta hai. Birthday par pehnao."
+],
+[
+"ct",
+"Shaadi ka card",
+"Pehle sample, phir hazaar",
+"Chacha ji ka naam sahi jagah hai? Ghar mein sabko dikhao."
+]
+],
+"reels": [
+{
+"t": "Print hota dekho",
+"h": "Suno",
+"s": [
+"Machine ki awaaz",
+"Close-up",
+"Cutter",
+"Customer ko dena"
+],
+"e": "Kya chhapwana hai?"
+},
+{
+"t": "Client ke 4 badlaav",
+"h": "\"Bas ek change\"",
+"s": [
+"Designer smile",
+"Smile kam",
+"Aankh fadakti hai",
+"Deewar ko dekhna"
+],
+"e": "Designer ko tag karo"
+},
+{
+"t": "Safed T-shirt ka safar",
+"h": "Khaali",
+"s": [
+"Plain tee",
+"Screen par",
+"Heat press, dhuan",
+"Khush team"
+],
+"e": "Apni team ke liye"
+}
+],
+"bio": [
+"Card, flex, T-shirt, box",
+"File nahi hai? Hum bana denge"
+],
+"ad": [
+"Dukaan khul rahi hai aur board, card, T-shirt sab baaki? Naam aur number bhejo. Pehla design dekh kar haan bolna.",
+"Get a design to look at"
+],
+"who": [
+"20 km",
+"22 to 60, dukaan, office, school, shaadi wale"
+],
+"chat": [
+"200 visiting card chahiye",
+"Design hai ya bana dein?",
+"Bana do, dukaan ka naam Shree Traders",
+"Phone, address aur ek line kaam ki bhej dijiye. Do design aaj bhejta hoon, spelling aap check karenge."
+],
+"gc": "Print shop",
+"gu": "Sample first, full print after your yes.",
+"gq": [
+"visiting card printing",
+"flex banner",
+"t-shirt printing",
+"wedding card"
+],
+"fest": [
+"Patang par naam chhapwao",
+"Tricolour badge aur T-shirt",
+"Uski photo, tumhara mug",
+"Holi party T-shirt, safed wali"
+],
+"sw": "https://printing-oneview-demo.vercel.app",
+"web": "https://printing-press-website-virtelon.vercel.app"
+},
+{
+"slug": "dj",
+"ind": "DJ, sound & recording studio",
+"brand": "Dhak Dhak Sound",
+"grp": "biz",
+"posts": [
+[
+"ph",
+"Ye gaana mat rokna",
+"Dance floor bhar gaya hai",
+"Uncle bhi aa gaye. Ab koi nahi rok sakta."
+],
+[
+"ty",
+"\"Bhai ek request\"",
+"Raat ke 41ve request",
+"Naagin aayega. Sabr rakho."
+],
+[
+"ls",
+"DJ book karte waqt",
+"Venue ka size batao;Bijli ka point dekho;Kitne baje band karna hai",
+"Rule har sheher ke alag hain. Time pehle pata ho."
+],
+[
+"of",
+"Pehla gaana record karo",
+"Bathroom singer welcome",
+"Bathroom mein echo free hai, yahan mic achha hai."
+],
+[
+"sp",
+"Podcast shuru karna hai?",
+"Mic yahan, baatein aapki",
+"Do log, ek topic, ek ghanta."
+],
+[
+"ct",
+"Dulhan ki entry",
+"Second tak set",
+"Gaana, light aur dhuan. Teeno ek saath, warna mazaa nahi."
+]
+],
+"reels": [
+{
+"t": "Drop se pehle",
+"h": "Ruko",
+"s": [
+"Haath hawa mein",
+"Knob ghoomta hai",
+"Sab chup",
+"Light, sab uchhalte hain"
+],
+"e": "Next party kab?"
+},
+{
+"t": "Sound check ka jaadu",
+"h": "Khaali hall",
+"s": [
+"Cable, box",
+"Classic",
+"Mixer close-up",
+"Bhara hua floor"
+],
+"e": "Sound humari zimmedari"
+},
+{
+"t": "Awaaz ka asar",
+"h": "Phone par record",
+"s": [
+"Kharab audio",
+"Saaf audio",
+"Dono saath",
+"Khaali mic"
+],
+"e": "Demo sunna hai?"
+}
+],
+"bio": [
+"DJ, sound, light, studio",
+"Sound check pehle, party baad mein"
+],
+"ad": [
+"Party ki date fix, gaane ki list bhi, bas speaker ka pata nahi? Venue aur guest count bhejo. Sound check hum karenge.",
+"Check your party date"
+],
+"who": [
+"40 km",
+"20 to 45, party, shaadi, creators"
+],
+"chat": [
+"14 Feb ko DJ khaali hai?",
+"Shaam ko khaali hai. Venue andar hai ya khule mein?",
+"Terrace, 80 log",
+"Theek. Terrace par awaaz ka time dekhna padega. Bijli ka point ki photo bhejo, setup batata hoon."
+],
+"gc": "DJ service",
+"gu": "Every booking gets a sound check first.",
+"gq": [
+"dj near me",
+"sound on rent",
+"recording studio",
+"party lights"
+],
+"fest": [
+"Chhat, patang aur speaker",
+"Desh bhakti playlist, subah se",
+"Slow gaana, dheemi light",
+"Holi set, waterproof wala"
+],
+"sw": "https://dj-sound-light-oneview-demo.vercel.app",
+"web": "https://dj-sound-website-virtelon.vercel.app"
+},
+{
+"slug": "tractor",
+"ind": "Tractor & farm machinery",
+"brand": "Kisan Shakti Motors",
+"grp": "auto",
+"posts": [
+[
+"ph",
+"Pehla tractor",
+"Poora gaon dekhne aata hai",
+"Laddoo pehle, chaabi baad mein."
+],
+[
+"ty",
+"Mausam ne phir jhooth bola",
+"Kisan phir bhi taiyaar",
+"Baarish kab aayegi, dadaji ke ghutne ko pata hai."
+],
+[
+"ls",
+"Buai se pehle tractor check",
+"Oil aur paani;Tyre mein hawa;Clutch aur brake",
+"Khet mein khada tractor sabse mehnga padta hai."
+],
+[
+"of",
+"Subah 5 baje ka office",
+"AC nahi, hawa hai",
+"Boss khud, time khud, mehnat bhi khud."
+],
+[
+"sp",
+"Beej se fasal tak",
+"Mashine beech ka kaam hai",
+"Zameen kitni hai aur kya ugate ho, wahan se baat shuru."
+],
+[
+"ct",
+"Khet par demo",
+"Showroom mein mitti nahi hoti",
+"Apni mitti mein chalakar dekho, phir faisla."
+]
+],
+"reels": [
+{
+"t": "Chaabi wala din",
+"h": "Aaj wo din hai",
+"s": [
+"Subah, tayyari",
+"Tractor saja hua",
+"Permission lekar",
+"Poora parivaar saath"
+],
+"e": "Aapke ghar kab?"
+},
+{
+"t": "Khet ka demo",
+"h": "Mitti kaisi hai?",
+"s": [
+"Haath mein mitti",
+"Tractor chalta hua",
+"Close-up",
+"Kisan ki raay, permission lekar"
+],
+"e": "Apne khet mein dekho"
+},
+{
+"t": "Service season",
+"h": "Kab karwaoge?",
+"s": [
+"Gaay bhi dekh rahi hai",
+"Tractor gate par",
+"Line lambi",
+"Subah ka khaali workshop"
+],
+"e": "Number lagao"
+}
+],
+"bio": [
+"Tractor, rotavator, service",
+"Khet par demo"
+],
+"ad": [
+"Zameen aapki, mitti aapki, to demo showroom mein kyun? Gaon ka naam bhejo, tractor khet par aayega.",
+"Ask for a field demo"
+],
+"who": [
+"50 km",
+"25 to 65, kisan parivaar"
+],
+"chat": [
+"6 bigha hai, kaunsa tractor theek rahega?",
+"Kya ugate hain? Trolley bhi kheenchni hai?",
+"Gehu, dhaan. Trolley haan",
+"To rotavator bhi saath mein dekh lijiye. Gaon ka naam bataiye, is hafte khet par demo rakhte hain."
+],
+"gc": "Tractor dealer",
+"gu": "Field demos in nearby villages every week.",
+"gq": [
+"tractor showroom near me",
+"rotavator",
+"tractor service",
+"farm equipment"
+],
+"fest": [
+"Nayi fasal, naya saal",
+"Jai jawan, jai kisan",
+"Sarson peeli, khet taiyaar",
+"Fasal pakki, Holi pakki"
+],
+"sw": "https://tractor-dealer-oneview-demo.vercel.app"
+}
+]
+}

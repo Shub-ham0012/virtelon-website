@@ -3182,6 +3182,15 @@
    "shot": "skin-hair-clinic-oneview-demo"
   },
   {
+   "g": "svc",
+   "ic": "🏛️",
+   "t": "Supreme Court advocate (AoR) chamber",
+   "s": "Diary numbers, registry defects, cause list, limitation dates, enquiries, fee notes",
+   "u": "https://supreme-court-aor-oneview-demo.vercel.app",
+   "shot": "supreme-court-aor-oneview-demo",
+   "k": "Supreme Court advocate (AoR) chamber software"
+  },
+  {
    "g": "web",
    "ic": "🏨",
    "t": "Hotel website",
