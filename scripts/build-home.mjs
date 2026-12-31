@@ -87,7 +87,7 @@ for (const g of GK) must(IND[g], 'no industry page data for group ' + g);
 // One page per demo: /solutions/<slug>. The page name (d.k) is the search phrase, made from the demo title; "k" in demos.json overrides it.
 const SUFFIX = /\b(software|crm|erp|platform|dashboard|online store|online shop|e-commerce)\b|\b(tool|app|system)$/i;
 const slugify = t => t.toLowerCase().replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const SOL = ALL.filter(d => /\.vercel\.app/.test(d.u));
+const SOL = ALL.filter(d => /\.(vercel\.app|workers\.dev)/.test(d.u));
 { const seen = new Set();
   for (const d of SOL) {
     const base = d.t.replace(/\s*\([^)]*\)/g, '').replace(/\s*\/\s*/g, ' & ').trim();
