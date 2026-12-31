@@ -84,8 +84,8 @@
    "ic": "🧯",
    "t": "Fire safety, uPVC & glass company",
    "s": "Site projects, factory job cards, AMC, warranty",
-   "u": "https://steelium-oneview-demo.vercel.app",
-   "shot": "steelium-oneview-demo"
+   "u": "https://virtelon-demos-6.virtelon.workers.dev/fire-safety/",
+   "shot": "fire-safety-oneview-demo"
   },
   {
    "g": "mfg",
@@ -1740,8 +1740,8 @@
    "ic": "🚿",
    "t": "Pipes, bathroom fittings & sanitaryware",
    "s": "Counter billing, dealer orders, plumber points, godown stock, Tally export",
-   "u": "https://pipes-sanitary-oneview-demo.vercel.app",
-   "shot": "pipes-sanitary-oneview-demo"
+   "u": "https://virtelon-demos-6.virtelon.workers.dev/pipes/",
+   "shot": "pipes-oneview-demo"
   },
   {
    "g": "trade",
@@ -2273,8 +2273,8 @@
    "ic": "💒",
    "t": "Resort & banquet",
    "s": "VenueOS for weddings and room stays",
-   "u": "https://raj-darbar-venueos-demo.vercel.app",
-   "shot": "raj-darbar-venueos-demo",
+   "u": "https://virtelon-demos-6.virtelon.workers.dev/resort/",
+   "shot": "resort-venueos-demo",
    "k": "Resort & wedding venue software"
   },
   {
@@ -2282,8 +2282,8 @@
    "ic": "🎉",
    "t": "Banquet hall",
    "s": "VenueOS for halls and floors",
-   "u": "https://sky-mansion-demo.vercel.app",
-   "shot": "sky-mansion-demo"
+   "u": "https://virtelon-demos-6.virtelon.workers.dev/banquet/",
+   "shot": "banquet-venueos-demo"
   },
   {
    "g": "hosp",
@@ -2404,7 +2404,8 @@
    "ic": "📝",
    "t": "Coaching institute",
    "s": "Batches, fees, tests, student progress",
-   "u": "https://virtelon-coaching-os.vercel.app"
+   "u": "https://virtelon-demos-6.virtelon.workers.dev/coaching/",
+   "shot": "coaching-os-demo"
   },
   {
    "g": "svc",
