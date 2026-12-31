@@ -704,6 +704,8 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
 
 
 
+
+
 <div class="vign"></div><div class="grain"></div><div class="cursor" id="cursor"></div>
 
 <!-- NAV -->
@@ -830,9 +832,9 @@ function applySEO(id){
       {"@type":"BreadcrumbList","@id":breadcrumbId,"itemListElement":crumbs}
     ];
     if(id==='work')graph.push({
-      "@type":"ItemList","@id":abs+'#product-systems',"name":"Virtelon product systems portfolio","numberOfItems":9,
+      "@type":"ItemList","@id":abs+'#product-systems',"name":"Virtelon product systems portfolio","numberOfItems":8,
       "itemListElement":[
-        ["VenueOS","https://virtelon-venue-os.vercel.app"],["Resort & Spa CRM","https://resort-spa-crm.vercel.app"],["Hostel GrowthOS","https://hostel-growth-os.vercel.app"],["Boutique StayOS","https://virtelon-demos-7.virtelon.workers.dev/hill-homestay/"],["Food Manufacturing Operations CRM","https://virtelon-demos-9.virtelon.workers.dev/"],["Distribution OneView CRM","https://virtelon-demos-7.virtelon.workers.dev/small-business/"],["InteriorOS","https://virtelon-interior-os.vercel.app"],["Solar FieldOps","https://solar-fieldops.vercel.app"],["Hospital Management System","https://hospital-management-20-bed-demo.vercel.app"]
+        ["VenueOS","https://virtelon-venue-os.vercel.app"],["Hostel GrowthOS","https://hostel-growth-os.vercel.app"],["Boutique StayOS","https://virtelon-demos-7.virtelon.workers.dev/hill-homestay/"],["Food Manufacturing Operations CRM","https://virtelon-demos-9.virtelon.workers.dev/"],["Distribution OneView CRM","https://virtelon-demos-7.virtelon.workers.dev/small-business/"],["InteriorOS","https://virtelon-interior-os.vercel.app"],["Solar FieldOps","https://solar-fieldops.vercel.app"],["Hospital Management System","https://hospital-management-20-bed-demo.vercel.app"]
       ].map((x,i)=>({"@type":"ListItem","position":i+1,"name":x[0],"url":x[1]}))
     });
     ldPage.textContent=JSON.stringify({

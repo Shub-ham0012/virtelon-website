@@ -537,8 +537,12 @@ for (const d of SOL) {
   const I = IND[d.g], web = d.g === 'web', url = 'https://virtelon.com' + d.page, same = SOL.filter(x => x.g === d.g), at = same.indexOf(d);
   const rel = []; for (let i = 1; i < same.length && rel.length < 8; i++) rel.push(same[(at + i) % same.length]);
   const pts = d.s.split(/,\s+/).map(cap1), low = d.s.charAt(0).toLowerCase() + d.s.slice(1);
-  let title = d.k + ' with Live Demo | Virtelon'; if (title.length > 70) title = d.k + ' | Virtelon';
-  let desc = web ? `${d.k} by Virtelon: ${low}. Open the live sample site, then get one made for your own business.` : `${d.k} by Virtelon: ${low}. Open the live demo with sample data, then get it set up for your business.`;
+  // Search Console (31 Dec 2026): people search "<industry> software demo", so the title carries the word demo next to the name.
+  const tk = d.k.replace(/\s+demo$/i, '');
+  let title = web ? d.k + ': Live Sample | Virtelon' : tk + ' Demo: Try It Live | Virtelon';
+  if (title.length > 70) title = web ? d.k + ' | Virtelon' : tk + ' Demo | Virtelon';
+  if (title.length > 70) title = d.k + ' | Virtelon';
+  let desc = web ? `${d.k} by Virtelon: ${low}. Open the live sample site, then get one made for your own business.` : `${tk} demo by Virtelon: ${low}. Try it live with sample data, then get it set up for your business.`;
   if (desc.length > 190) desc = `${d.k} by Virtelon: ${low}. Open the live demo.`;
   if (desc.length > 190) desc = desc.slice(0, 186).replace(/[,\s]+\S*$/, '') + '...';
   must(title.length <= 75, 'solution title too long: ' + title);
@@ -547,7 +551,7 @@ for (const d of SOL) {
     : `This is a working demo of ${d.k.toLowerCase()} made by Virtelon, filled with sample data. It covers ${low}. Open it, click through the screens, and tell us what is different in your business. We then set up your own names, steps, rates and reports on top of it.`;
   const fq = (web
     ? [[`Can you make a ${d.t.toLowerCase()} like this for my business?`, `Yes. The live sample shows the layout and features. We make yours with your own brand, photos, services, prices if you want them shown, and enquiry or booking on WhatsApp.`], ['Will the website work well on phones and show up on Google?', 'Yes. Every site we build is made for phones first, loads fast, and has the page titles, descriptions and structured data that search engines read.']]
-    : [[`Is this ${d.k.toLowerCase()} ready-made or custom made?`, `The demo is a working base with sample data. For your business we change the screens, steps, roles and reports to match how you already work, so your team does not have to change its process.`], [`What does the ${d.t.replace(/\s*\([^)]*\)/g, '').toLowerCase()} demo cover?`, `It covers ${low}. If you need something that is not in the demo, tell us and we add it to your setup.`]]).concat(I.faq.slice(0, 1), web ? [] : [faqs[2]], [faqs[4]]);
+    : [[`Can I try the ${tk.toLowerCase()} demo right now?`, `Yes. The demo on this page opens in your browser on a phone or a laptop and is filled with sample data. Nothing to download and nothing to pay.`], [`Is this ${d.k.toLowerCase()} ready-made or custom made?`, `The demo is a working base with sample data. For your business we change the screens, steps, roles and reports to match how you already work, so your team does not have to change its process.`], [`What does the ${d.t.replace(/\s*\([^)]*\)/g, '').toLowerCase()} demo cover?`, `It covers ${low}. If you need something that is not in the demo, tell us and we add it to your setup.`]]).concat(I.faq.slice(0, 1), web ? [] : [faqs[2]], [faqs[4]]);
   const lds = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://virtelon.com/' }, { '@type': 'ListItem', position: 2, name: I.nav, item: 'https://virtelon.com/industries/' + I.slug }, { '@type': 'ListItem', position: 3, name: d.k, item: url }] },
     { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#service', name: d.k, serviceType: web ? 'Website design and development' : 'Custom business software development', description: desc, url, provider: { '@id': 'https://virtelon.com/#organization' }, areaServed: { '@type': 'Country', name: 'India' }, ...(d.shot ? { image: 'https://virtelon.com/assets/demos/shots/' + d.shot + '.webp' } : {}) },
