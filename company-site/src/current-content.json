@@ -160,8 +160,8 @@
   ],
   "work": [
     {
-      "title": "MakeoverU — luxury salon presence",
-      "category": "Beauty & Wellness — Muzaffarpur, India",
+      "title": "Luxury salon — website & WhatsApp booking",
+      "category": "Beauty & Wellness — India",
       "blocks": [
         {
           "label": "Problem",
@@ -176,8 +176,8 @@
       "status": "Live client build"
     },
     {
-      "title": "Comfort Zone — AC service booking",
-      "category": "Home Services — Muzaffarpur, India",
+      "title": "AC repair service — online booking",
+      "category": "Home Services — India",
       "blocks": [
         {
           "label": "Problem",
@@ -192,7 +192,7 @@
       "status": "Live client build"
     },
     {
-      "title": "Milky Island — dessert café",
+      "title": "Dessert café — brand website",
       "category": "Food & Beverage — India",
       "blocks": [
         {

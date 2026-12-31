@@ -738,7 +738,40 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
   <section class="phead"><div class="wrap">
     <span class="eyebrow">Selected work</span>
     <h1>Not just websites.<br>Revenue <em>systems.</em></h1>
-    <p>Every build below is a mobile-first, WhatsApp-converting system made to bring the business more customers — not just a page that looks nice. Where work is under NDA or still in progress, we show the concept clearly, never invented metrics.</p>
+    <p>Every build below is a mobile-first, WhatsApp-converting system made to bring the business more customers — not just a page that looks nice. We show what we built and what it does, never client names, client data or invented numbers.</p>
+  </div></section>
+
+<style>
+.built-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-bottom:10px}
+.built{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:24px;color:var(--bone)}
+.built-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.built-meta{font-family:'IBM Plex Mono';font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.built-st{flex:none;font-family:'IBM Plex Mono';font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:100px;border:1px solid rgba(126,211,151,.4);background:rgba(126,211,151,.1);color:#9BE0B0}
+.built-st.wip{border-color:rgba(244,187,98,.35);background:var(--lime-soft);color:var(--lime)}
+.built h3{font-family:'Manrope';font-weight:700;font-size:21px;line-height:1.2;letter-spacing:-.02em;margin-bottom:10px}
+.built p{font-size:14.5px;line-height:1.65;color:var(--bone-2)}
+.built p+p{margin-top:8px}
+.built p b{color:var(--bone);font-weight:600}
+.built a{color:var(--lime);text-decoration:none;font-family:'IBM Plex Mono';font-size:12px;margin-top:auto;padding-top:16px}
+.built a:hover{text-decoration:underline}
+.built-note{color:var(--muted-2);font-family:'IBM Plex Mono';font-size:12.5px;margin-top:22px}
+</style>
+  <section class="section" style="padding-top:50px;padding-bottom:40px"><div class="wrap">
+    <div class="system-intro rev">
+      <div><span class="eyebrow">Built by us</span><h2>Software we have<br><em>actually built.</em></h2></div>
+      <p>Real systems, listed by trade. Live means a business uses it today. In build means we are still building it. We do not show client names or client data here.</p>
+    </div>
+    <div class="built-grid rev">
+      <div class="built"><div class="built-top"><span class="built-meta">Laundry &amp; dry cleaning</span><span class="built-st">Live</span></div><h3>Laundry shop software and website</h3><p>Counter orders, printed cloth tags, rack numbers, pickup and delivery, packages and recharges, one payment for many bills, daily cash closing and one-tap WhatsApp updates to customers.</p><p>The shop website takes pickup bookings and every customer can track an order by link. In daily use since December 2026.</p></div>
+      <div class="built"><div class="built-top"><span class="built-meta">Garment manufacturing</span><span class="built-st wip">Live + in build</span></div><h3>Factory operations software</h3><p><b>Live:</b> quotations with print-ready PDFs, customer and item masters, and the fabric store.</p><p><b>In build:</b> store locations with QR stickers, production floor, packing, dispatch, payments and follow-ups, released in phases.</p></div>
+      <div class="built"><div class="built-top"><span class="built-meta">Wedding venue &amp; resort</span><span class="built-st">Live</span></div><h3>Quotation and billing app</h3><p>Wedding packages, a one-page quotation PDF shared straight to WhatsApp, GST bills, payment instalments, a venue calendar and client profiles.</p><p>Runs as an installed app on the owner's tablet.</p></div>
+      <div class="built"><div class="built-top"><span class="built-meta">Retail shops</span><span class="built-st">Live</span></div><h3>CounterRaja, our own shop billing app</h3><p>Fast billing with barcode scan, GST bills, udhaar khata, purchases and cloud backup for kirana stores and supermarkets.</p><p>Our own product, open for any shop to try.</p><a href="https://counterraja.vercel.app/demo" target="_blank" rel="noopener">Open the demo ↗</a></div>
+      <div class="built"><div class="built-top"><span class="built-meta">Sales teams</span><span class="built-st">Live</span></div><h3>Virtelon Desk, our own sales CRM</h3><p>Leads from ads and WhatsApp, follow-ups, a daily call queue, phone alerts before calls, proposals and a client project portal.</p><p>We run our own company on it every day.</p></div>
+      <div class="built"><div class="built-top"><span class="built-meta">Health &amp; nutrition</span><span class="built-st">Live</span></div><h3>Clinic and academy website</h3><p>Service and city pages, team profiles, a workshop page and patient reviews that the clinic manages on its own.</p></div>
+      <div class="built"><div class="built-top"><span class="built-meta">Education</span><span class="built-st wip">In build</span></div><h3>Student platform</h3><p>Counselling, events, skills, internships and hostel or PG discovery in one web app.</p><p>Sign-in and roles are done. The counselling flow is being built now.</p></div>
+      <div class="built"><div class="built-top"><span class="built-meta">Every trade</span><span class="built-st">Live</span></div><h3>790 working demos</h3><p>A working software or website demo for almost every trade, from restaurants to factories. Each one runs on sample data only.</p><a href="/solutions">See all demos ↗</a></div>
+    </div>
+    <p class="built-note rev">Client names and testimonials appear here only with the client's permission.</p>
   </div></section>
 
   <section class="section" style="padding-top:50px"><div class="wrap">
@@ -783,7 +816,7 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
     <div class="shead rev" style="margin-bottom:36px"><span class="eyebrow">Client-facing builds</span><h2>Web experiences built<br>to move customers.</h2></div>
     <div class="rev">
     <div class="pcase">
-      <div class="pb"><div class="ptag"><b>Beauty &amp; Wellness</b> — Muzaffarpur, India</div><h3>MakeoverU — luxury salon presence</h3>
+      <div class="pb"><div class="ptag"><b>Beauty &amp; Wellness</b> — India</div><h3>Luxury salon — website &amp; WhatsApp booking</h3>
         <div class="pblk"><div class="l">Problem</div><div class="t">A premium salon with no digital presence to match its in-store experience, and no easy way for clients to book.</div></div>
         <div class="pblk"><div class="l">What we built</div><div class="t">A conversion-first, mobile-first site in a refined white &amp; rose-gold identity, with WhatsApp-led booking front and centre.</div></div>
         <div class="pstack"><span>Next.js</span><span>Responsive</span><span>WhatsApp CTA</span><span>SEO</span></div></div>
@@ -791,13 +824,13 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
     </div>
     <div class="pcase rev-l">
       <div class="pv"><div class="pbadge">Live client build</div><div class="mw ac"><div class="mt"><i></i><i></i><i></i></div><div class="mb"><div class="ar"><div class="s"></div>AC Installation<em>Book →</em></div><div class="ar"><div class="s"></div>Repair &amp; Service<em>Book →</em></div><div class="ar"><div class="s"></div>Annual Maintenance<em>Book →</em></div><div class="ab"></div></div></div></div>
-      <div class="pb"><div class="ptag"><b>Home Services</b> — Muzaffarpur, India</div><h3>Comfort Zone — AC service booking</h3>
+      <div class="pb"><div class="ptag"><b>Home Services</b> — India</div><h3>AC repair service — online booking</h3>
         <div class="pblk"><div class="l">Problem</div><div class="t">A local AC repair business running on word-of-mouth, invisible to customers searching online.</div></div>
         <div class="pblk"><div class="l">What we built</div><div class="t">A fast, premium single-page service site inspired by modern on-demand brands, with clear service tiles and instant call/WhatsApp booking.</div></div>
         <div class="pstack"><span>HTML/CSS/JS</span><span>Single-file</span><span>Click-to-book</span><span>Local SEO</span></div></div>
     </div>
     <div class="pcase">
-      <div class="pb"><div class="ptag"><b>Food &amp; Beverage</b> — India</div><h3>Milky Island — dessert café</h3>
+      <div class="pb"><div class="ptag"><b>Food &amp; Beverage</b> — India</div><h3>Dessert café — brand website</h3>
         <div class="pblk"><div class="l">Problem</div><div class="t">A dessert café that needed a website as memorable as its product, to stand out in a crowded local F&amp;B scene.</div></div>
         <div class="pblk"><div class="l">What we built</div><div class="t">Two directions — an award-style scroll-driven experience and a clean premium version — so the owner could choose their ambition level.</div></div>
         <div class="pstack"><span>Scroll storytelling</span><span>Motion</span><span>Mobile-first</span><span>Brand UI</span></div></div>
@@ -817,7 +850,7 @@ body>nav,body>header,.mob-menu,body>footer{display:none!important}
         <div class="pstack"><span>Shopify</span><span>B2B storefront</span><span>Paid ads</span><span>Monthly retainer</span></div></div>
       <div class="pv"><div class="pbadge">Delivered client build</div><div class="mw"><div class="mt"><i></i><i></i><i></i></div><div class="mb"><div class="pph"><div class="nt"></div><div class="pb"><div class="pc"><div class="av"></div><div class="l"></div><div class="l s"></div></div><div class="pc"><div class="av"></div><div class="l"></div><div class="l s"></div></div></div></div></div></div></div>
     </div>
-    <p style="text-align:center;color:var(--muted-2);font-family:'IBM Plex Mono';font-size:12.5px;margin-top:20px">More builds in progress across coaching &amp; manufacturing — shown once clients approve. <a data-page="start" class="lime" href="/start">Ask to see relevant examples →</a></p>
+    <p style="text-align:center;color:var(--muted-2);font-family:'IBM Plex Mono';font-size:12.5px;margin-top:20px">Client names are shown only with permission. <a data-page="start" class="lime" href="/start">Ask to see relevant examples →</a></p>
   </div></div></section>
 
   <section class="final"><div class="wrap"><div class="rev">
