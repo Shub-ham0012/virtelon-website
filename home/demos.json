@@ -70,14 +70,16 @@
    "ic": "🥫",
    "t": "Food products company",
    "s": "Orders, production, distributors",
-   "u": "https://maipra-foods-operations-crm-demo.vercel.app"
+   "u": "https://virtelon-demos-9.virtelon.workers.dev/",
+   "shot": "food-products-oneview-sample"
   },
   {
    "g": "mfg",
    "ic": "⚙️",
    "t": "Industrial manufacturer",
    "s": "Dealers, orders and production in one place",
-   "u": "https://shree-shyam-crm-demo.vercel.app"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/industrial/",
+   "shot": "industrial-sample"
   },
   {
    "g": "mfg",
@@ -1698,8 +1700,8 @@
    "ic": "🛵",
    "t": "Mart online shop & delivery",
    "s": "Add to cart, online payment, order desk, rider screen",
-   "u": "https://kiyan-mart-demo.vercel.app",
-   "shot": "kiyan-mart-demo",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/online-mart/",
+   "shot": "online-mart-sample",
    "k": "Mart online ordering & delivery app"
   },
   {
@@ -1810,8 +1812,9 @@
    "ic": "🌼",
    "t": "Small business OneView",
    "s": "Leads, orders, team and payments",
-   "u": "https://phular-oneview-crm-demo.vercel.app",
-   "k": "Small business CRM"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/small-business/",
+   "k": "Small business CRM",
+   "shot": "small-business-sample"
   },
   {
    "g": "trade",
@@ -2208,31 +2211,34 @@
    "ic": "👗",
    "t": "Boutique online store",
    "s": "Collections, cart, orders",
-   "u": "https://saga-store-demo.vercel.app",
-   "k": "Boutique online store"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/boutique/",
+   "k": "Boutique online store",
+   "shot": "boutique-sample"
   },
   {
    "g": "fashion",
    "ic": "✂️",
    "t": "Design your own outfit",
    "s": "Customer picks fabric, style, size",
-   "u": "https://saga-store-demo.vercel.app/design",
-   "k": "Design-your-own outfit tool for boutiques"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/boutique/design",
+   "k": "Design-your-own outfit tool for boutiques",
+   "shot": "boutique-design-sample"
   },
   {
    "g": "fashion",
    "ic": "🗂️",
    "t": "Boutique CRM",
    "s": "Orders, fittings, customers",
-   "u": "https://saga-store-demo.vercel.app/desk"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/boutique/desk",
+   "shot": "boutique-desk-sample"
   },
   {
    "g": "fashion",
    "ic": "🎽",
    "t": "Design your own uniform",
    "s": "Pick garment, colours, logo, live preview",
-   "u": "https://essay-uniform-designer.vercel.app",
-   "shot": "essay-uniform-designer",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/uniform-designer/",
+   "shot": "uniform-designer-sample",
    "k": "Uniform designer tool"
   },
   {
@@ -2240,8 +2246,9 @@
    "ic": "🛍️",
    "t": "Online shop",
    "s": "Product catalogue and cart",
-   "u": "https://tattoo-lovers-shop.vercel.app",
-   "k": "Online shop for merchandise"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/online-shop/",
+   "k": "Online shop for merchandise",
+   "shot": "online-shop-sample"
   },
   {
    "g": "fashion",
@@ -2341,16 +2348,9 @@
    "ic": "⛰️",
    "t": "Hill homestay StayOS",
    "s": "Bookings, rooms, guests",
-   "u": "https://rangbul-la-stayos.vercel.app",
-   "k": "Hill homestay booking software"
-  },
-  {
-   "g": "hosp",
-   "ic": "🎬",
-   "t": "VenueOS walkthrough",
-   "s": "6 min demo video",
-   "u": "https://drive.google.com/file/d/1RClBJ24CT0td0FtIkmIBfKG3I7MTy3MX/view",
-   "ext": 1
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/hill-homestay/",
+   "k": "Hill homestay booking software",
+   "shot": "hill-homestay-sample"
   },
   {
    "g": "hosp",
@@ -2412,8 +2412,8 @@
    "ic": "📖",
    "t": "UPSC / exam prep platform",
    "s": "Study plan, tests, mentor, progress",
-   "u": "https://upsc-os-final.vercel.app",
-   "shot": "upsc-os-final",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/exam-prep/",
+   "shot": "exam-prep-sample",
    "k": "Exam prep platform"
   },
   {
@@ -2421,8 +2421,8 @@
    "ic": "🧺",
    "t": "Laundry & dry cleaning",
    "s": "Pickups, orders, rider route, plans",
-   "u": "https://navyyo-oneview-demo.vercel.app",
-   "shot": "navyyo-oneview-demo",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/laundry/",
+   "shot": "laundry-sample",
    "k": "Laundry & dry cleaning software"
   },
   {
@@ -2438,7 +2438,8 @@
    "ic": "🐒",
    "t": "Studio membership CRM",
    "s": "Members, classes, renewals",
-   "u": "https://blissful-monkey-studio-crm.vercel.app"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/studio/",
+   "shot": "studio-sample"
   },
   {
    "g": "svc",
@@ -2455,7 +2456,8 @@
    "ic": "🧳",
    "t": "Group trips CRM",
    "s": "Enquiries, trips, travellers, payments",
-   "u": "https://easenix-travel-crm-demo.vercel.app"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/group-trips/",
+   "shot": "group-trips-sample"
   },
   {
    "g": "svc",
@@ -2483,9 +2485,9 @@
    "g": "svc",
    "ic": "🧺",
    "t": "Laundry & dry cleaning CRM",
-   "s": "Pickup boy app, damage photos, stages with WhatsApp, 2 stores",
-   "u": "https://navyyo-crm.vercel.app",
-   "shot": "navyyo-crm",
+   "s": "Pickup requests, order stages, boy tracking, 2 centres",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/laundry-crm/",
+   "shot": "laundry-crm-sample",
    "k": "Laundry CRM with pickup app"
   },
   {
@@ -3203,8 +3205,8 @@
    "ic": "🛶",
    "t": "Riverside resort website",
    "s": "Stays, experiences, booking",
-   "u": "https://the-boat-house-demo.vercel.app",
-   "shot": "the-boat-house-demo"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/resort-website/",
+   "shot": "resort-website-sample"
   },
   {
    "g": "web",
@@ -3218,14 +3220,16 @@
    "ic": "🏔️",
    "t": "Hill homestay website",
    "s": "Rooms, local experiences",
-   "u": "https://rangbul-la-website.vercel.app"
+   "u": "https://virtelon-demos-8.virtelon.workers.dev/",
+   "shot": "hill-homestay-website-sample"
   },
   {
    "g": "web",
    "ic": "🌳",
    "t": "Wedding resort website",
-   "s": "Lawns, rooms, gallery, enquiry",
-   "u": "https://green-heritage-resort.vercel.app"
+   "s": "Lawn, hall, rooms, photos, check your date",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/wedding-website/",
+   "shot": "wedding-website-sample"
   },
   {
    "g": "web",
@@ -3280,7 +3284,8 @@
    "ic": "🧠",
    "t": "Educator / mentor website",
    "s": "Courses, talks, booking",
-   "u": "https://think-with-dr-rahul-public.vercel.app"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/educator-website/",
+   "shot": "educator-website-sample"
   },
   {
    "g": "web",
@@ -3295,22 +3300,24 @@
    "ic": "🦷",
    "t": "Dental clinic website",
    "s": "Treatments, doctor, appointment",
-   "u": "https://nakoda-dental-raipur.vercel.app"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/dental-website/",
+   "shot": "dental-website-sample"
   },
   {
    "g": "web",
    "ic": "💅",
    "t": "Salon & bridal studio website",
    "s": "Services, looks, book a visit",
-   "u": "https://makeover-u-muzaffarpur.vercel.app"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/bridal-website/",
+   "shot": "bridal-website-sample"
   },
   {
    "g": "web",
    "ic": "💇",
    "t": "Unisex salon website",
    "s": "Hair, skin, makeup services",
-   "u": "https://mitusha-salon-patna.vercel.app",
-   "shot": "mitusha-salon-patna"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/salon-website/",
+   "shot": "salon-website-sample"
   },
   {
    "g": "web",
@@ -3332,7 +3339,8 @@
    "ic": "🖋️",
    "t": "Tattoo studio website",
    "s": "Portfolio, artists, booking",
-   "u": "https://patna-tattoo-sprint-virtelon-deploy.vercel.app"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/tattoo-website/",
+   "shot": "tattoo-website-sample"
   },
   {
    "g": "web",
@@ -3353,23 +3361,25 @@
    "g": "web",
    "ic": "🛵",
    "t": "Bike dealer group website",
-   "s": "Two outlets, models, service",
-   "u": "https://harsh-samraat-hero-demo.vercel.app"
+   "s": "Models, test ride, service booking",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/bike-dealer-website/",
+   "shot": "bike-dealer-website-sample"
   },
   {
    "g": "web",
    "ic": "🌾",
    "t": "Rice exporter website",
    "s": "Varieties, packing, 3-tap price on WhatsApp",
-   "u": "https://mor-rice-samples.vercel.app/a/",
-   "shot": "mor-rice-samples"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/rice-website/",
+   "shot": "rice-website-sample"
   },
   {
    "g": "web",
    "ic": "🏭",
    "t": "Uniform manufacturer website",
-   "s": "Products, bulk orders, enquiry",
-   "u": "https://essay-website-preview.vercel.app"
+   "s": "Pick garment, colours and logo, see it live, ask for a quote",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/uniform-website/",
+   "shot": "uniform-website-sample"
   },
   {
    "g": "web",
@@ -3384,18 +3394,18 @@
    "ic": "👓",
    "t": "Optical store website",
    "s": "Frames catalogue, brands, eye test booking",
-   "u": "https://new-hind-opticals.vercel.app",
-   "shot": "new-hind-opticals"
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/optical-website/",
+   "shot": "optical-website-sample"
   },
   {
    "g": "web",
    "ic": "🫧",
    "t": "Laundry pickup website",
-   "s": "3-tap pickup booking on WhatsApp, prices, plans, order tracking",
-   "u": "https://navyyo-laundry.vercel.app",
-   "shot": "navyyo-laundry",
+   "s": "Services, how it works, 3-tap pickup booking on WhatsApp",
+   "u": "https://virtelon-demos-7.virtelon.workers.dev/laundry-website/",
+   "shot": "laundry-website-sample",
    "feat": 10,
-   "d": "Book a pickup in three taps on WhatsApp, see prices and plans, track the order."
+   "d": "Services, how it works and a three-tap pickup booking on WhatsApp."
   },
   {
    "g": "web",
